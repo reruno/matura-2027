@@ -39,6 +39,7 @@
     ] },
     { id: "porady", icon: "💡", title: "Porady i triki", items: [
       { href: "#porady-wypracowanie", t: "Jak napisać wypracowanie", sub: [
+        { href: "#porady-wypracowanie/spojnik", t: "Temat z „i” / „a” (CKE 2026)" },
         { href: "#porady-wypracowanie/metoda", t: "Metoda krok po kroku" },
         { href: "#porady-wypracowanie/konteksty", t: "Jak działają konteksty" },
         { href: "#porady-wypracowanie/przyklad", t: "Przykład konspektu" },

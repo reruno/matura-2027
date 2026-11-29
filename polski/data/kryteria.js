@@ -28,12 +28,13 @@ Ocena = funkcjonalność 2 utworów (lektura + inny utwór) × poziom argumentac
 - Żaden utwór nie jest wykorzystany choćby częściowo funkcjonalnie: 0.
 Za KAŻDY błąd rzeczowy −1 pkt od wyniku KLiK (pomylone imię/nazwisko bohatera lub autora, losy postaci drugoplanowych, błędny fakt historyczny, błędny cytat w cudzysłowie, terminy epickie wobec liryki, np. „narrator wiersza”). Ten sam błąd powtórzony liczy się raz. Fragmentów z błędami nie bierze się pod uwagę przy ocenie argumentacji.
 Utwór funkcjonalny = przywołane elementy fabuły / sensy istotnie wspierają tok rozumowania. Samo streszczenie bez wniosku = niefunkcjonalny.
+Aspekty tematu (stanowisko CKE z 22.10.2026): temat ma co najmniej dwa aspekty. Przy temacie ze spójnikiem „i” utwór jest w pełni funkcjonalny tylko wtedy, gdy odnosi się do KAŻDEGO z aspektów (analiza łączna, nie rozłączna) – jeśli jeden utwór ilustruje tylko pierwszy aspekt, a drugi tylko drugi, oba są najwyżej częściowo funkcjonalne. Przy temacie „X a Y – różne postawy” wystarczy jedna postawa w utworze, ale jeśli oba utwory pokazują tę samą postawę, w pełni funkcjonalny jest tylko jeden.
 Kontekst funkcjonalny = trafnie dobrany, pogłębia i rozwija problem; kontekst częściowo funkcjonalny = tylko przywołanie informacji, bez pogłębienia.
 Bogata argumentacja = rzeczowa, pogłębiona, z trafnymi przykładami, wieloaspektowa, z refleksją; zadowalająca = rzeczowa, pogłębiona, z trafnymi przykładami; powierzchowna = uogólnienia, pobieżne obserwacje, brak przykładów, same formułki typu „moim pierwszym argumentem jest…”.
 Jeśli wynik KLiK (po odjęciu błędów) = 0 → 0 pkt za kompozycję i język.
 
 3. KOMPOZYCJA (0–7)
-3a. Struktura (0–3): 3 = treść zorganizowana problemowo (każdy akapit omawia aspekt problemu, a nie kolejny utwór), poprawny podział na wstęp–rozwinięcie–zakończenie i akapity (dopuszczalna 1 usterka); 2 = usterki w podziale ogólnym ALBO w akapitach (albo próba organizacji problemowej przy poprawnym podziale); 1 = usterki w obu (albo organizacja częściowo problemowa z usterkami); 0 = układ wyłącznie formalny („utwór po utworze”) lub brak organizacji.
+3a. Struktura (0–3): 3 = treść zorganizowana problemowo w całości lub w przeważającej części (każdy akapit omawia aspekt problemu; akapit może dotyczyć jednego utworu, jeśli zaczyna się od tezy cząstkowej, a nie od tytułu), poprawny podział na wstęp–rozwinięcie–zakończenie i akapity (dopuszczalna 1 usterka); 2 = usterki w podziale ogólnym ALBO w akapitach (albo próba organizacji problemowej przy poprawnym podziale); 1 = usterki w obu (albo organizacja częściowo problemowa z usterkami); 0 = układ wyłącznie formalny („utwór po utworze”) lub brak organizacji.
 3b. Spójność (0–3): 3 = najwyżej 2 zaburzenia spójności (logiki, uporządkowania); 2 = 3–5 zaburzeń; 1 = 6–8 zaburzeń LUB wstęp niespójny z rozwinięciem albo zakończeniem; 0 = 9+ zaburzeń LUB wstęp niespójny z rozwinięciem i zakończeniem.
 3c. Styl (0–1): 1 = styl stosowny (pisany, nie potoczny mówiony) w całości lub w przeważającej części (ok. 2/3).
 
@@ -84,7 +85,7 @@ Błąd kardynalny = nieznajomość fabuły / głównych wątków lub losów gł�
 
 KOMPOZYCJA (tej wypowiedzi, 0–2): 2 – spójna (wstęp, część zasadnicza, zakończenie tworzą logiczną całość); 1 – częściowo spójna (brak wstępu/zakończenia albo nielogiczne połączenie dwóch części, albo treści zbędne); 0 – niespójna. Jeśli merytoryka = 0, kompozycja też 0.
 
-(Na egzaminie dochodzą: zadanie 2. – 8 pkt, kompozycja zad. 2. – 2 pkt, rozmowa – 6 pkt, język – 4 pkt; razem 30, próg zdania 9 pkt.)`;
+(Na egzaminie dochodzą: zadanie 2. – 8 pkt, kompozycja zad. 2. – 2 pkt, rozmowa – 6 pkt, język – 4 pkt; razem 30, próg zdania 9 pkt. Jeśli łącznie za aspekt merytoryczny obu monologów jest 0 pkt – także rozmowa i język = 0. W rozmowie komisja może pytać o utwory i teksty kultury przywołane przez zdającego.)`;
 
 POL_CRIT.oralExtra = `Odpowiedź ucznia to zapis (lub notatki) wypowiedzi ustnej trwającej ok. 4–5 minut – oceniaj ją jako wypowiedź mówioną. Osobno napisz: (a) czy jest kontekst i czy jest choć częściowo funkcjonalny (bez kontekstu maks. 4/8!), (b) czy są konkretne sceny z lektury, (c) czy są błędy rzeczowe. Na końcu zadaj uczniowi 2 pytania, jakie mogłaby zadać komisja w rozmowie (w tym jedno o jego własne zdanie).`;
 

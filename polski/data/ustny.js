@@ -51,7 +51,7 @@ window.POL_JAWNE = {
   c: ["Dziady cz. III – Konrad w Wielkiej Improwizacji jak Prometeusz chce cierpieć za naród.", "„Dżuma” – Tarrou i Rieux poświęcają zdrowie dla innych."],
   z: "Mity pokazują, że wartości takie jak dobro ludzi czy miłość mogą być warte każdej ceny.", r: "Za jaką wartość byłbyś gotów coś poświęcić?" },
 5: { t: "W mitologii greckiej każda wina wobec bogów lub ludzi zostaje surowo ukarana – kara jest często wieczna i ma charakter przestrogi.",
-  a: ["Tantal zabił własnego syna, Pelopsa, i podał go bogom na uczcie – w Hadesie cierpi wieczny głód i pragnienie, choć woda i owoce są tuż obok.", "Syzyf oszukał bogów (śmierć) – wiecznie wtacza pod górę głaz, który stacza się w dół.", "Niobe pyszniła się liczbą dzieci wobec Latony – Apollo i Artemida zabijają jej dzieci, a ona zamienia się w skałę."],
+  a: ["Tantal m.in. zabił własnego syna, Pelopsa, i podał go bogom na uczcie (u Parandowskiego winy Tantala to też wykradanie nektaru i ambrozji i zdradzanie tajemnic bogów) – w Hadesie cierpi wieczny głód i pragnienie, choć woda i owoce są tuż obok.", "Syzyf oszukał bogów (śmierć) – wiecznie wtacza pod górę głaz, który stacza się w dół.", "Niobe pyszniła się liczbą dzieci wobec Latony – Apollo i Artemida zabijają jej dzieci, a ona zamienia się w skałę."],
   c: ["„Zbrodnia i kara” – kara wewnętrzna (sumienie) jest dotkliwsza niż zewnętrzna.", "Biblia: wygnanie Adama i Ewy z raju (Księga Rodzaju) – wina nieposłuszeństwa i kara dla całej ludzkości."],
   z: "Mity uczą, że pycha i przekraczanie granic (hybris) prowadzą do upadku.", r: "Czy kary wymierzane przez bogów wydają ci się sprawiedliwe?" },
 6: { t: "Mity greckie pokazują miłość, która chce pokonać śmierć – czasem jej się to udaje, czasem przegrywa przez ludzką słabość.",

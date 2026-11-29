@@ -16,7 +16,7 @@
         { href: "#dzien-egzaminu/dz-zabrac", t: "Co zabrać" },
         { href: "#dzien-egzaminu/dz-sala", t: "Na sali krok po kroku" },
         { href: "#dzien-egzaminu/dz-choroba", t: "Choroba albo wypadek" },
-        { href: "#dzien-egzaminu/dz-dostosowania", t: "Dostosowania (do 10.02)" },
+        { href: "#dzien-egzaminu/dz-dostosowania", t: "Dostosowania (do 7/8.02)" },
         { href: "#dzien-egzaminu/dz-wyniki", t: "Po wynikach: wgląd, poprawka" },
       ] },
     ] },
