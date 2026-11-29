@@ -1,0 +1,1294 @@
+<!doctype html>
+<html lang="pl" data-palette="pastel" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Angielski – Matura 2027</title>
+<meta name="description" content="Angielski na maturze 2027: poziom podstawowy, rozszerzony i ustny – technika, gramatyka, ćwiczenia z kluczem CKE, pisanie, arkusze z nagraniami.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/palettes.css">
+<script>(function(){var r=document.documentElement,p="pastel",t="dark";try{var sp=localStorage.getItem("m27:palette"),st=localStorage.getItem("m27:theme");if(sp!==null)p=JSON.parse(sp);if(st!==null)t=JSON.parse(st)}catch(e){}if(p)r.dataset.palette=p;else r.removeAttribute("data-palette");if(t)r.dataset.theme=t;else r.removeAttribute("data-theme")})();</script>
+<style>
+/* page-local additions for the English section */
+/* full papers (#rok-…) */
+.paper-panel .task, .karta-sum { scroll-margin-top: 250px; }
+.paper-title { margin-top: 18px; }
+.lvl-switch a[aria-current="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); font-weight: 700; }
+.lvl-switch .progress { font-size: .85rem; }
+.task .pad { padding: 4px 16px 10px; }
+.task .karta { border-top: 1px solid var(--line); padding-top: 10px; }
+.karta-h { font-weight: 700; font-size: .92rem; margin: 2px 0 4px; }
+.sheet-q.ok .qn { color: var(--a); }
+.sheet-q.no .qn { color: var(--bad); }
+.sheet-q button.wrong { text-decoration: line-through; }
+.task .exam-drill { border-top: 1px solid var(--line); padding-top: 10px; }
+.task .exam-drill .drill { margin: 8px 0; padding: 10px 12px; }
+.task .exam-writing { border-top: 1px solid var(--line); padding-top: 12px; }
+.task .exam-writing .ai { margin: 8px 16px 14px; }
+.task details.wtopic { margin: 8px 16px; }
+.task details.wtopic .ai { margin: 8px 0; }
+.task details.tr { margin: 6px 16px 12px; padding: 0; }
+.task details.tr .body { max-height: 70vh; overflow-y: auto; }
+.ctx p.tl { margin: 12px 0 2px; }
+.ctx p.src { color: var(--muted); font-size: .8rem; text-align: right; margin: 0 0 8px; }
+.paper-panel .exam-bar { top: calc(var(--hdr-h, 118px) - 1px); } /* --hdr-h set by data/exams.js (header height varies with wrapping) */
+.exam-bar .timer.over { color: var(--bad); }
+.exam-bar .timer { min-width: 4.5em; }
+.karta-sum .k-total { margin: 10px 0 4px; }
+.karta-sum tr.tot td { border-top: 2px solid var(--line); }
+@media (max-width: 520px) { .exam-bar { padding: 6px 8px; gap: 6px 10px; } .exam-bar audio { flex-basis: 100%; height: 40px; } }
+.lv { display: inline-block; font-size: .78rem; font-weight: 700; padding: 1px 7px; border-radius: 5px; vertical-align: 2px; }
+.lv.pp { color: var(--a); background: var(--a-bg); }
+.lv.pr { color: var(--b); background: var(--b-bg); }
+.lv.ust { color: var(--c); background: var(--c-bg); }
+.cols { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 12px 0; }
+.cols > .card { margin: 0; }
+.ex { font-style: italic; }
+.en { font-style: italic; color: var(--fg); }
+.wrong { text-decoration: line-through; color: var(--bad); }
+.ok-ex { color: var(--a); font-weight: 700; }
+.ctx { font-size: .95rem; }
+.ctx p { margin: 6px 0; }
+details details { margin: 8px 0; }
+details > .body .drill { margin-left: 0; margin-right: 0; }
+.setlist summary .meta { white-space: nowrap; }
+details > summary { flex-wrap: wrap; }
+details > summary .st { flex: 1 1 12em; min-width: 0; }
+h2, h3, .card, section[id], details[id], .typehead, .paper { scroll-margin-top: 132px; } /* shared style.css has no scroll-margin for details → deep links hid them under the sticky header */
+.model { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; font-size: .97rem; }
+.model p { margin: 6px 0; }
+.model .ann { color: var(--muted); font-size: .85rem; font-style: normal; }
+.task-pl { white-space: pre-line; }
+.phr li { margin: 3px 0; }
+.kbd { font-family: var(--mono); font-size: .85em; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; }
+.oral-img { display: block; margin: 8px 0; border: 1px solid var(--line); border-radius: 8px; max-width: 100%; height: auto; }
+.tbl table td, .tbl table th { min-width: 70px; }
+.tbl.tight table td, .tbl.tight table th { min-width: 0; padding: 5px 7px; }
+.drill .q b { white-space: normal; }
+.drill .q { overflow-wrap: anywhere; }
+.paper .files { margin-top: 8px; }
+.paper .meta b { color: var(--fg); }
+.toc { columns: 2 220px; padding-left: 1.1em; }
+.toc li { break-inside: avoid; }
+.disc { font-size: .88rem; color: var(--muted); margin: 4px 0 8px; }
+.typehead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: 30px; }
+.typehead h3 { margin: 0; }
+.typehead .progress { margin-left: auto; }
+@media (max-width: 520px) {
+  .tbl table { font-size: .88rem; }
+  .tbl table td, .tbl table th { padding: 6px 6px; }
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">Matura 2027 <small>materiały do nauki</small></a>
+    <nav class="subjects">
+      <a href="../">Start</a>
+      <a href="../matematyka/">Matematyka</a>
+      <a href="../polski/">Polski</a>
+      <a href="./" aria-current="page">Angielski</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ======================================================= START › JAK SIĘ UCZYĆ -->
+<section class="view" id="v-start">
+  <h1>Angielski – jak się uczyć</h1>
+  <p class="lead">Poziom podstawowy <span class="lv pp">PP</span>, rozszerzony <span class="lv pr">PR</span> i część ustna <span class="lv ust">ustny</span>. Wszystko, czego potrzebujesz, jest na tej stronie: jak wygląda egzamin, jak rozwiązywać każde zadanie, gramatyka z ćwiczeniami sprawdzanymi kluczem CKE, szablony tekstów i wszystkie oficjalne arkusze z nagraniami.</p>
+
+  <div class="cols">
+    <div class="card"><b>PP</b> – czwartek <b>6 maja 2027, 9:00</b>, 120 min, 60 pkt. Trzeba zdobyć <b>30%</b> (18 pkt).</div>
+    <div class="card"><b>PR</b> – piątek <b>7 maja 2027, 9:00</b>, 150 min, 60 pkt. Bez progu – wynik liczy się w rekrutacji na studia.</div>
+    <div class="card"><b>Ustny</b> – między 6 a 31 maja wg harmonogramu szkoły, ok. 15 min, 30 pkt. Trzeba zdobyć <b>30%</b> (9 pkt).</div>
+  </div>
+
+  <h2 id="co">Co tu jest</h2>
+  <p>Dział ma pięć części – tak samo jak <a href="../polski/">polski</a>. Menu jest po lewej (na telefonie pod przyciskiem ☰).</p>
+  <ul>
+    <li><b>Start</b> – ta strona, <a href="#egzamin">Jak wygląda egzamin</a> (co jest w arkuszu PP i PR, za co są punkty, jak wygląda ustny) i <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a> (co zabrać, karta odpowiedzi, spóźnienie, choroba, dostosowania, wgląd do pracy).</li>
+    <li><b>Zadania wg typów</b> – <a href="#cwiczenia">Środki językowe i luki</a>: <b>wszystkie zadania otwarte</b> ze wszystkich arkuszy CKE (słowotwórstwo, transformacje, luki, tłumaczenia, luki ze słuchania i czytania) – wpisujesz odpowiedź, strona sprawdza ją z oficjalnym kluczem; <a href="#pisanie-pp">Wypowiedź pisemna PP</a> i <a href="#pisanie-pr">PR</a> – wszystkie tematy z arkuszy z ramką <b>✦ Sprawdź z AI</b>; <a href="#ustny">Ustny</a> – przykładowe zestawy CKE z ramką do sprawdzenia z AI.</li>
+    <li><b>Stare arkusze</b> – <a href="#rok-2026">2026</a> · <a href="#rok-2025">2025</a> · <a href="#rok-2024">2024</a> · <a href="#rok-2023">2023</a> · <a href="#rok-inne">Inne arkusze</a>: każdy arkusz w całości na stronie – nagranie i minutnik, treść zadań, karta odpowiedzi sprawdzana automatycznie, zadania otwarte z kluczem, transkrypcje i zasady oceniania; <a href="#arkusze">Lista arkuszy</a> – wszystkie 13 arkuszy (8 PP, 5 PR) z PDF-ami, nagraniami i datą próby w domu.</li>
+    <li><b>Porady i triki</b> – <a href="#technika">jak rozwiązywać słuchanie, czytanie i środki językowe</a> (wróć tu po każdym próbnym arkuszu), <a href="#porady-pisanie">jak pisać</a> (zasady i wzory), <a href="#porady-ustny">jak przygotować ustny</a>, <a href="#bledy">najczęstsze błędy</a>, <a href="#nauka">jak się uczyć i stres</a>.</li>
+    <li><b>Ściągi i zasady</b> – <a href="#gramatyka">Gramatyka</a> – krótkie wyjaśnienia konstrukcji, które co roku wracają na maturze, a pod każdą zestaw zadań z prawdziwych arkuszy; <a href="#zwroty">Zwroty i szablony</a>; <a href="#zasady">Zasady techniczne</a> (limity wyrazów, karta odpowiedzi, kryteria).</li>
+  </ul>
+  <h2 id="jak">Od czego zacząć</h2>
+  <h3 id="klucz">Najważniejsza rzecz: to jeden przedmiot z dwoma formatami pisania</h3>
+  <p>PP i PR piszesz <b>dzień po dniu</b> i oba sprawdzają tę samą bazę: gramatykę, słownictwo, słuchanie i czytanie. Różnią się trudnością tekstów i formą wypracowania.</p>
+  <ul>
+    <li><b>Najsłabszy dział PP to zadania otwarte ze środków językowych</b> (zad. 10–11: luki, transformacje – krajowo 40–70%). Dokładnie tego samego uczą transformacje, słowotwórstwo i zdania z lukami z PR. Trening do PR automatycznie podnosi PP.</li>
+    <li>Słuchanie i czytanie PR są trudniejsze – jeśli dajesz radę z PR, PP będzie „rozgrzewką” (mediana krajowa PP to ok. 88–90%).</li>
+    <li><b>Osobno trzeba ćwiczyć tylko dwie formy pisania</b>: krótki e-mail/wpis na blogu na PP (100–150 słów, 4 podpunkty) i rozprawkę / list formalny / artykuł na PR (200–250 słów). Mają inne kryteria – jedno nie zastępuje drugiego.</li>
+  </ul>
+  <div class="note"><p><b>Cele:</b> PP ≥ 90% (bo i tak zdajesz PR), PR 80–90% (w 2026 r. 80% PR = lepiej niż 57% zdających, 90% = lepiej niż 77%).</p></div>
+  <ol class="steps">
+    <li><b>Najpierw <a href="#egzamin">Jak wygląda egzamin</a></b> – przeczytaj raz: co jest w arkuszu PP i PR, za co są punkty, jak wygląda ustny.</li>
+    <li><b><a href="#technika">Technika</a></b> – jak rozwiązywać słuchanie, czytanie i środki językowe.</li>
+    <li><b><a href="#gramatyka">Gramatyka</a> + <a href="#cwiczenia">środki językowe i luki</a></b> – 3× w tygodniu po 15 min (plan niżej).</li>
+    <li><b>Pisanie</b> – <a href="#porady-pisanie">jak pisać</a>, potem tematy z arkuszy: <a href="#pisanie-pp">PP</a> i <a href="#pisanie-pr">PR</a>.</li>
+    <li><b><a href="#ustny">Ustny</a></b> – od stycznia 1 nagranie tygodniowo (zwroty, pojedyncze zadania), od lutego 1 pełny zestaw na głos tygodniowo (<a href="#porady-ustny">jak się przygotować</a>).</li>
+    <li><b><a href="#arkusze">Stare arkusze</a></b> – pełne próbne matury na czas według kalendarza niżej.</li>
+    <li><b><a href="#nauka">Jak się uczyć i stres</a></b> i <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a> – raz teraz, drugi raz w kwietniu.</li>
+  </ol>
+  <div class="note"><p><b>Sama liczba arkuszy nie daje 90%.</b> Przy każdym czytaniu uzasadniaj odpowiedź fragmentem tekstu i mów sobie, dlaczego pozostałe opcje odpadają (to wprost zalecenie CKE). Poza arkuszami czytaj autentyczne teksty po angielsku – artykuły, książki w oryginale, fanfiki, napisy w serialach – to buduje intuicję struktur potrzebną w transformacjach. <span class="src">[CKE – sprawozdanie EN 2026, wnioski; egzaminator/nauczyciel – Macmillan, podsumowanie próbnej matury PR 2026; uczniowie – r/PolskaNaLuzie]</span></p></div>
+  <h3 id="minmax">Minimum i maksimum</h3>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th>Bezpiecznie</th><th>85–100%</th></tr></thead>
+    <tbody>
+      <tr><td><span class="lv pp">PP</span> (próg 30%)</td><td>zadania zamknięte (34 pkt) bez pustych pól + e-mail z 4 rozwiniętymi podpunktami i ≥ 80 wyrazów</td><td>zadania otwarte bez błędów pisowni, e-mail z precyzyjnymi kolokacjami, zero kalk czasów</td></tr>
+      <tr><td><span class="lv pr">PR</span> (bez progu)</td><td>słuchanie i czytanie zamknięte + wypracowanie zgodne z formą i tematem (teza ze wszystkimi elementami tematu)</td><td>środki językowe ≥ 70%, otwarte bez literówek, zakres 3/3 i spójność 2/2 w wypracowaniu</td></tr>
+      <tr><td>Ustny (próg 30%)</td><td>każdy z 12 elementów zestawu choćby „odniesiony”, mów cokolwiek, nie milknij</td><td>każdy element rozwinięty (odpowiedź → powód → przykład), swobodny zakres od rozmowy wstępnej</td></tr>
+    </tbody>
+  </table></div>
+  <p class="src">[CKE – informator i zasady oceniania; egzaminator/nauczyciel – Macmillan 2026; uczniowie – r/Polska: „te 30% idzie ustrzelić”]</p>
+  <h2 id="tydzien">Plan grudzień → maj</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Okres</th><th>Ile</th><th>Co co tydzień</th></tr></thead>
+    <tbody>
+      <tr><td><b>grudzień – styczeń</b></td><td>PP 3–4 h<br>PR ok. 1,5–2 h</td><td>
+        <ul>
+          <li>PP jako priorytet: próbne arkusze PP wg kalendarza, szablon e-maila/bloga, 1 wypowiedź PP na tydzień;</li>
+          <li>gramatyka 3× w tygodniu po 15 min (strona bierna, modalne z <i>have done</i>, tryby warunkowe + <i>wish</i>, czasownik + przyimek + <i>-ing</i>) – z działu <a href="#gramatyka">Gramatyka</a>;</li>
+          <li>słowotwórstwo: 4 luki dziennie z <a href="#cwiczenia/t-pr-slowo">ćwiczeń</a>;</li>
+          <li>od stycznia: rozprawka „za i przeciw” co 2 tygodnie, 1 artykuł (wstęp + tytuł).</li>
+        </ul></td></tr>
+      <tr><td><b>luty – kwiecień</b></td><td>PR 4–6 h<br>PP 1 h<br>ustny 1 h</td><td>
+        <ul>
+          <li><b>PR jako tor główny</b>: próbne PR wg kalendarza, wypracowanie co tydzień (rozprawka ×2, list ×1, artykuł ×1 w miesiącu);</li>
+          <li>środki językowe codziennie 15–20 min (10 transformacji dziennie + zeszyt błędów);</li>
+          <li>PP: na zmianę 1 e-mail/blog albo „mini-arkusz” z samych zadań otwartych PP (zad. 3, 5.4–5.7, 10, 11 – ok. 25 min);</li>
+          <li>ustny: 1 zestaw na głos, nagrany telefonem, z minutnikiem; w kwietniu 2× w tygodniu.</li>
+        </ul></td></tr>
+      <tr><td><b>1–5 maja</b></td><td>20–30 min dziennie</td><td>bez nowych arkuszy i nowej gramatyki: zeszyt błędów, szablony, bank zwrotów, 1 plan wypracowania (bez pisania), 1 zestaw ustny. Majówka (1–3 maja) to przede wszystkim odpoczynek – 4 maja jest polski, 5 maja matematyka.</td></tr>
+      <tr><td><b>6–7 maja</b></td><td>wieczór 6.05: ok. 20 min</td><td>Po PP (6.05) <b>nie sprawdzaj odpowiedzi w internecie</b> – odpocznij. Wieczorem tylko ok. 20 min zwrotów do wypracowania PR i sen: PR to twój trzeci egzamin w cztery dni. <a href="#nauka/nk-ostatnie">Ostatnie dni</a>. <span class="src">[zdrowy rozsądek; egzaminator/nauczyciel – E. Opalko, I. Kasperek]</span></td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Codziennie</b> 15–20 min słuchania po angielsku z transkrypcją (np. BBC Learning English <a href="https://www.bbc.co.uk/learningenglish/english/features/6-minute-english" target="_blank" rel="noopener"><i>6 Minute English</i></a>, British Council <a href="https://learnenglishteens.britishcouncil.org/" target="_blank" rel="noopener">LearnEnglish Teens</a>).</p>
+  <p><b>Codziennie</b> 15–20 min fiszek z powtórkami rozłożonymi w czasie (Anki – <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">apps.ankiweb.net</a>): słówka i kolokacje <b>w całych zdaniach</b>, blokami tematycznymi z podstawy programowej. Nie pomijaj „egzotycznych” działów: życie społeczne, świat przyrody, nauka i technika. Do talii dopisuj błędy z <a href="#bledy/zeszyt">zeszytu błędów</a>, które zrobiłeś dwa razy. Środki językowe to najsłabszy dział (PP 73%, PR 64% w 2026), a CKE pisze, że braki w słownictwie obniżają też wynik ze słuchania, czytania i pisania. <a href="#nauka/nk-przedmiot">Jak to zrobić</a>. <span class="src">[badania – Dunlosky i in. 2013; CKE – sprawozdanie EN 2026, wnioski]</span></p>
+
+  <h2 id="kalendarz">Kalendarz próbnych matur</h2>
+  <div class="note warn">
+    <p><b>Arkusze rób dopiero w dniu z kalendarza poniżej.</b> W „<a href="#cwiczenia">Środkach językowych i lukach</a>” są zadania otwarte z tych samych arkuszy. Jeśli chcesz mieć „czysty” arkusz na próbną maturę, ćwicz najpierw na arkuszach, które już zrobiłeś (np. po próbnej #1 rób ćwiczenia z grudnia 2024), a zestawy z maja 2026 zostaw na koniec.</p>
+  </div>
+
+  <p>Zasada każdej próby: <b>pełny czas</b> (PP 120 min, PR 150 min), najlepiej o 9:00, nagranie puszczone raz od początku do końca bez pauzowania (każdy tekst jest w nim już 2 razy), odpowiedzi zamknięte na kartę, długopis. Potem sprawdzasz z <b>zasadami oceniania</b> (są tam też odpowiedzi <i>nieakceptowane</i>) i dopiero wtedy czytasz transkrypcję – zaznacz zdanie, które dawało odpowiedź. Wynik zapisz w podziale na części i na zadania zamknięte/otwarte.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Kiedy</th><th><span class="lv pp">PP</span></th><th><span class="lv pr">PR</span></th></tr></thead>
+    <tbody>
+      <tr><td>30.11–6.12.2026</td><td><a href="#rok-inne/pp-2024-12">grudzień 2024 (diagn.)</a> – <b>test wyjściowy</b></td><td>–</td></tr>
+      <tr><td>14–20.12</td><td><a href="#rok-2023/pp-2023">maj 2023</a></td><td>–</td></tr>
+      <tr><td>4–10.01.2027</td><td><a href="#rok-2024/pp-2024">maj 2024</a></td><td>–</td></tr>
+      <tr><td>18–24.01</td><td><a href="#rok-2025/pp-2025">maj 2025</a> – <b>punkt kontrolny: cel ≥ 85%</b>; jeśli tak, od lutego PR jako tor główny</td><td>–</td></tr>
+      <tr><td>1–7.02</td><td>–</td><td><a href="#rok-2023/pr-2023">maj 2023</a> – pierwsza diagnoza PR</td></tr>
+      <tr><td>22–28.02</td><td><a href="#rok-inne/pp-2023-12">grudzień 2023 (diagn.)</a></td><td>–</td></tr>
+      <tr><td>1–7.03</td><td><a href="#rok-inne/pp-2026-03">marzec 2026 (próbny)</a></td><td><a href="#rok-inne/pr-2024-12">grudzień 2024 (diagn.)</a> – inny dzień tego tygodnia</td></tr>
+      <tr><td>22–28.03</td><td>–</td><td><a href="#rok-2024/pr-2024">maj 2024</a> – najtrudniejszy (średnia 62%), nie zrażaj się</td></tr>
+      <tr><td>5–11.04</td><td><a href="#rok-inne/pp-2022-03">marzec 2022 (pokazowy)</a></td><td>–</td></tr>
+      <tr><td>12–18.04</td><td>–</td><td><a href="#rok-2025/pr-2025">maj 2025</a></td></tr>
+      <tr class="exam"><td><b>czw. 29.04</b> i <b>pt. 30.04</b></td><td><a href="#rok-2026/pp-2026">maj 2026</a> – <b>generalna próba</b></td><td><a href="#rok-2026/pr-2026">maj 2026</a> – <b>następnego dnia</b>, jak 6/7 maja</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Kolejność wg planów przygotowań PP i PR: arkusze w aktualnym formacie (od 2025) zostają na koniec. Generalna próba PP + PR dzień po dniu w ostatnim tygodniu kwietnia sprawdza tempo i zmęczenie przy dwóch egzaminach z rzędu.</p>
+
+  <h2 id="postep">Twój postęp</h2>
+  <div class="kpi">
+    <div class="card"><b data-progress="ang:gram:"></b><span class="small muted">tematów gramatyki</span></div>
+    <div class="card"><b data-progress="ang:pisz-pp:"></b><span class="small muted">wypowiedzi PP</span></div>
+    <div class="card"><b data-progress="ang:pisz-pr:"></b><span class="small muted">wypowiedzi PR</span></div>
+    <div class="card"><b data-progress="ang:ust:"></b><span class="small muted">zadań ustnych</span></div>
+    <div class="card"><b data-progress="ang:arkusz:"></b><span class="small muted">próbnych matur</span></div>
+  </div>
+  <p class="small muted">Postęp zapisuje się tylko w tej przeglądarce (na tym telefonie / komputerze). Wynik ćwiczeń z kluczem: <a href="#cwiczenia">Środki językowe i luki</a>.</p>
+  <h3 id="kontrola">Kontrola postępów</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Po</th><th>Cel</th><th>Jeśli nie wychodzi</th></tr></thead>
+    <tbody>
+      <tr><td>PP maj 2025 (styczeń)</td><td>PP ≥ 85%</td><td>przesuń start PR o 2 tygodnie, ćwicz najsłabszą część PP</td></tr>
+      <tr><td>PR maj 2024 (marzec)</td><td>zadania otwarte PR ≥ 60%</td><td>przesuń 2 h tygodniowo z pisania na środki językowe</td></tr>
+      <tr><td>generalna próba</td><td>PP ≥ 90%, PR ≥ 80%</td><td>już nic nowego – tylko powtórka zeszytu błędów</td></tr>
+      <tr><td>ustny (kwiecień)</td><td>wszystkie 12 elementów zestawu rozwinięte w nagraniu</td><td>więcej zestawów na głos, gotowe zwroty</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ======================================================= START › JAK WYGLĄDA EGZAMIN -->
+<section class="view" id="v-egzamin" hidden>
+  <h1>Jak wygląda egzamin</h1>
+  <p class="lead">Część pisemna PP i PR (po 60 pkt) i ustna (30 pkt): układ arkuszy, punkty, czas, próg zdania, co jest oceniane i wyniki z lat 2023–2026.</p>
+  <p>Arkusze PP i PR mają stały układ od 2023 r. (PP ma obecny układ słuchania od 2025). Liczby poniżej pochodzą z informatora CKE, arkuszy, zasad oceniania i sprawozdań CKE 2023–2026.</p>
+
+
+  <h2 id="pp-pr">Część pisemna – PP i PR obok siebie</h2>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th><span class="lv pp">PP</span> poziom podstawowy</th><th><span class="lv pr">PR</span> poziom rozszerzony</th></tr></thead>
+    <tbody>
+      <tr><td><b>Termin 2027</b></td><td>czw. 6 maja, 9:00</td><td>pt. 7 maja, 9:00</td></tr>
+      <tr><td><b>Czas</b></td><td>120 min</td><td>150 min</td></tr>
+      <tr><td><b>Punkty</b></td><td>60 (12 zadań)</td><td>60 (10 zadań)</td></tr>
+      <tr><td><b>Próg</b></td><td><b>30% = 18 pkt</b> – obowiązkowy</td><td>brak – wystarczy przystąpić; wynik do rekrutacji</td></tr>
+      <tr><td><b>Słuchanie</b></td><td>15 pkt, zad. 1–3:<br>1 – dobieranie 5 wypowiedzi do zdań A–F (5)<br>2 – wybór ABC, 3 teksty (6)<br>3 – <b>luki w notatce, wpisujesz po angielsku</b> (4)</td><td>15 pkt, zad. 1–3:<br>1 – wybór ABC, 3 teksty (wnioski, intencje) (6)<br>2 – 5 wypowiedzi ↔ zdania A–F (5)<br>3 – <b>luki w notatce/zdaniach, po angielsku</b> (4)</td></tr>
+      <tr><td><b>Czytanie</b></td><td>20 pkt, zad. 4–7:<br>4 – nagłówki do akapitów (4)<br>5.1–5.3 – zdanie ↔ tekst A–D (3)<br>5.4–5.7 – <b>luki w wiadomości informacjami z tekstów, po angielsku</b> (4)<br>6 – tekst narracyjny, ABCD (5)<br>7 – brakujące zdania (4)</td><td>18 pkt, zad. 4–6:<br>4 – pytania do części tekstu A–D (5)<br>5 – brakujące zdania/fragmenty (5)<br>6.1–6.4 – fragment powieści, ABCD (4)<br>6.5–6.8 – <b>luki otwarte po angielsku</b> (4)</td></tr>
+      <tr><td><b>Środki językowe</b></td><td>13 pkt, zad. 8–11:<br>8 – minidialogi, ABC (3)<br>9 – ABC: wyraz do 2 zdań / parafraza / tłumaczenie (4)<br>10 – <b>luki otwarte</b>: 1 wyraz albo wyraz z ramki w odpowiedniej formie (3)<br>11 – <b>transformacje / tłumaczenie fragmentów / gramatykalizacja</b> (3)</td><td>14 pkt, zad. 7–9:<br>7 – tekst z lukami, ABCD (6)<br>8 – <b>słowotwórstwo</b> (4)<br>9 – <b>zdania z wyrazami w nawiasach</b> (2023–2025) albo <b>transformacje</b> (2026, grudzień 2024) (4)</td></tr>
+      <tr><td><b>Pisanie</b></td><td>12 pkt: <b>e-mail albo wpis na blogu</b>, 4 podpunkty, <b>100–150 wyrazów</b>, bez wyboru tematu</td><td>13 pkt: <b>rozprawka</b> (zawsze temat 1) albo <b>artykuł / list formalny</b>, 2 tematy do wyboru, <b>200–250 wyrazów</b></td></tr>
+      <tr><td><b>Kryteria pisania</b></td><td>treść 0–5, spójność 0–2, zakres 0–3, poprawność 0–2</td><td>zgodność z poleceniem 0–5, spójność 0–2, zakres 0–3, poprawność 0–3</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 id="t-czas">Podział czasu</h3>
+  <div class="cols">
+    <div class="card">
+      <h3><span class="lv pp">PP</span> 120 min</h3>
+      <ul>
+        <li>słuchanie: ok. 25–30 min (narzuca nagranie)</li>
+        <li>czytanie: 35 min</li>
+        <li>środki językowe: 15 min</li>
+        <li>wypowiedź pisemna: 30 min (5 plan, 20 pisanie, 5 kontrola)</li>
+        <li><b>odpowiedzi zamknięte przenoś na kartę po każdej części</b> (po słuchaniu, po czytaniu, po środkach)</li>
+        <li>zapas 10 min: sprawdzenie numeracji na karcie i pisowni w zadaniach otwartych</li>
+      </ul>
+      <p class="small muted">PP zwykle nie jest „na czas” – nie wychodź wcześniej, wykorzystaj zapas na sprawdzenie.</p>
+    </div>
+    <div class="card">
+      <h3><span class="lv pr">PR</span> 150 min</h3>
+      <ul>
+        <li>słuchanie: ok. 30 min (narzuca nagranie)</li>
+        <li><b>wypracowanie zaraz potem: 45–50 min</b> (5–8 wybór tematu i plan, 30–35 pisanie, 5 liczenie słów i korekta)</li>
+        <li>czytanie: 35–40 min (najpierw zamknięte, potem otwarte)</li>
+        <li>środki językowe: 25–30 min (otwarte na końcu, ale bez pustych luk)</li>
+        <li><b>kartę wypełniaj po każdej części</b>, nie na końcu</li>
+        <li>5–10 min: sprawdzenie karty (numeracja) i pisowni w lukach</li>
+      </ul>
+      <p class="small muted">Wypracowanie po słuchaniu, póki masz świeżą głowę. Na próbnych sprawdź obie kolejności i wybierz swoją.</p>
+    </div>
+  </div>
+  <div class="note warn"><p><b>Karta odpowiedzi – po każdej części, nie na końcu.</b> Oceniana jest wyłącznie karta, a przenoszenie odpowiedzi mieści się w czasie egzaminu (nie ma na nie dodatkowych minut). Na 10 minut przed końcem przewodniczący przypomni o karcie – wtedy wszystko powinno już na niej być, a ostatnie minuty to tylko sprawdzenie numeracji i pisowni w lukach. Przenoszenie na bieżąco chroni 34 pkt z zadań zamkniętych PP przed brakiem czasu. <span class="src">[CKE – Informacja o EM 2027, pkt 16.3.31 ppkt 2, 16.3.48–49; instrukcja w arkuszu, pkt 7; zdrowy rozsądek]</span></p></div>
+
+  <h2 id="ocena">Na sali i jak oceniają</h2>
+  <p>Procedury krok po kroku (spóźnienie, kompletność arkusza, nagranie, komunikat 10 min przed końcem, choroba, wgląd do pracy): <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a>.</p>
+  <p>Odpowiedzi do zadań zamkniętych przenosisz na kartę odpowiedzi (najlepiej po każdej części) – oceniana jest tylko karta; zadania otwarte i wypowiedź pisemną piszesz w arkuszu. Wypowiedź pisemna jest oceniana według czterech kryteriów (wiersz „Kryteria pisania” w tabeli wyżej). Wszystkie zasady zapisu, pisownia w zadaniach otwartych i pełne kryteria: <a href="#zasady/karta">Zasady techniczne</a>.</p>
+
+  <h2 id="ustny-skrot">Część ustna (bez poziomu)</h2>
+  <p>Obowiązkowa, ok. <b>15 minut</b>, 30 pkt, próg <b>30% (9 pkt)</b>. Rozmowa z egzaminującym (drugi członek komisji tylko słucha). Losujesz zestaw; nie przeglądasz go przed startem. Szczegóły: <a href="#porady-ustny">Jak przygotować ustny</a> · <a href="#zasady/u-kryteria">kryteria</a> · <a href="#zwroty/u-zwroty">zwroty</a> · <a href="#ustny">zestawy</a>.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Część</th><th>Czas</th><th>Co robisz</th></tr></thead>
+    <tbody>
+      <tr><td>Rozmowa wstępna</td><td>ok. 2 min</td><td>kilka pytań o Ciebie (zainteresowania, szkoła, podróże…). Nie ma za nią punktów za komunikację, ale <b>język już jest oceniany</b>.</td></tr>
+      <tr><td>Zad. 1 – rozmowa z odgrywaniem roli</td><td>do 4 min (+ ok. 30 s na przeczytanie)</td><td>sytuacja po polsku i <b>4 kwestie</b>; Ty zaczynasz; egzaminujący dopytuje, może się nie zgadzać.</td></tr>
+      <tr><td>Zad. 2 – ilustracja + 3 pytania</td><td>do 3 min</td><td>opis zdjęcia (<b>miejsce, osoby, czynności</b>) i odpowiedzi na 3 pytania.</td></tr>
+      <tr><td>Zad. 3 – wybór + 2 pytania</td><td>do 5 min (+ ok. 1 min na przygotowanie)</td><td>wybierasz jedną z 2–3 propozycji, <b>uzasadniasz wybór i mówisz, dlaczego odrzucasz pozostałe</b>, potem 2 pytania.</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Punkty:</b> sprawność komunikacyjna 3 × 0–6 (po jednym za każde zadanie) = 18, zakres środków językowych 0–4, poprawność 0–4, wymowa 0–2, płynność 0–2. Zdawalność w 2026: 98,8%.</p>
+
+  <h2 id="wyniki">Wyniki w kraju 2023–2026</h2>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th></tr></thead>
+    <tbody>
+      <tr><td>PP – średnia</td><td class="num">85%*</td><td class="num">78%</td><td class="num">78%</td><td class="num">78%</td></tr>
+      <tr><td>PP – środki językowe</td><td class="num">81%</td><td class="num">71%</td><td class="num">78%</td><td class="num">73%</td></tr>
+      <tr><td>PR – średnia</td><td class="num">69%</td><td class="num">62%</td><td class="num">64%</td><td class="num">69%</td></tr>
+      <tr><td>PR – mediana</td><td class="num">75%</td><td class="num">67%</td><td class="num">70%</td><td class="num">77%</td></tr>
+      <tr><td>PR – środki językowe</td><td class="num">56%</td><td class="num">54%</td><td class="num">46%</td><td class="num">64%</td></tr>
+      <tr><td>PR – zad. 9 (najtrudniejsze)</td><td class="num">41%</td><td class="num">40%</td><td class="num">38%</td><td class="num">46%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">* w 2023 formułę 2023 pisali tylko absolwenci liceów. Źródło: sprawozdania CKE z egzaminu maturalnego z języka angielskiego 2023–2026.</p>
+  <p><b>Centyle 2026</b> (jaki odsetek zdających miał wynik nie wyższy):</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Wynik</th><th class="num">70%</th><th class="num">80%</th><th class="num">85%</th><th class="num">90%</th><th class="num">95%</th></tr></thead>
+    <tbody>
+      <tr><td>PP</td><td class="num">27</td><td class="num">37</td><td class="num">44</td><td class="num">56</td><td class="num">77</td></tr>
+      <tr><td>PR</td><td class="num">43</td><td class="num">57</td><td class="num">66</td><td class="num">77</td><td class="num">91</td></tr>
+    </tbody>
+  </table></div>
+  <p>Wniosek: na PP przeciętny zdający ma ok. 88%, więc 90%+ to cel, nie ambicja. Na PR połowa ma ≥ 77% – na oblegane kierunki realny cel to 85–90%. <b>Na obu poziomach punkty uciekają głównie w zadaniach otwartych i w języku wypracowania</b> (zakres i poprawność), a nie w zadaniach zamkniętych.</p>
+</section>
+
+<!-- ======================================================= START › DZIEŃ EGZAMINU I PROCEDURY -->
+<section class="view" id="v-dzien-egzaminu" hidden>
+  <h1>Dzień egzaminu i procedury</h1>
+  <p class="lead">Terminy, co zabrać, co dzieje się na sali krok po kroku (nagranie, karta odpowiedzi), co zrobić w razie choroby, jak dostać dostosowanie warunków i co możesz zrobić po wynikach. Każda zasada ma źródło w dokumentach CKE na rok 2027.</p>
+  <p class="see">Zobacz też: <a href="#egzamin">Jak wygląda egzamin</a> · <a href="#egzamin/t-czas">Podział czasu</a> · <a href="#zasady/karta">Zapis odpowiedzi i pisownia</a> · <a href="#nauka/nk-ostatnie">Ostatnie dni przed egzaminem</a></p>
+  <p class="small muted">Skróty w nawiasach: <b>Informacja</b> = <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820%20EM%202027%20Informacja%20fin%20p3_261009.pdf" target="_blank" rel="noopener">Informacja o sposobie organizacji i przeprowadzania egzaminu maturalnego w roku szkolnym 2026/2027</a> (CKE, 20.08.2026, aktualizacja 5.10.2026), numer = sekcja.punkt; <b>Przybory</b>, <b>Harmonogram</b>, <b>Dostosowania</b> = komunikaty dyrektora CKE z 20.08.2026 (linki na dole).</p>
+
+  <h2 id="dz-terminy">Terminy 2026/2027</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Kiedy</th><th>Co</th><th>Źródło</th></tr></thead>
+    <tbody>
+      <tr><td><b>do 7 lutego 2027</b> (można też 8.02, bo 7.02 to niedziela)</td><td>Ostateczna deklaracja: przedmioty i poziomy (np. angielski PP + PR). Potem zmian już nie ma. Razem z nią – jeśli szkoła ich nie ma – oddajesz dokumenty do dostosowań (opinia poradni, zaświadczenie lekarskie).</td><td class="small">Informacja 7.1.3–7.1.5</td></tr>
+      <tr><td><b>do 10 lutego 2027</b></td><td>Szkoła informuje cię na piśmie, jakie dostosowania warunków ci przyznano.</td><td class="small">Informacja 8.1.22; Dostosowania pkt 19</td></tr>
+      <tr><td>do 15 lutego 2027</td><td>Oświadczasz, czy z tych dostosowań korzystasz.</td><td class="small">Informacja 8.1.23; Dostosowania pkt 20</td></tr>
+      <tr><td><b>czw 6 maja 2027, 9:00</b></td><td>Angielski PP – 120 min.</td><td class="small">Harmonogram</td></tr>
+      <tr><td><b>pt 7 maja 2027, 9:00</b></td><td>Angielski PR – 150 min.</td><td class="small">Harmonogram</td></tr>
+      <tr><td>6–31 maja, z wyjątkiem 9, 16, 23, 27 i 30 maja</td><td>Ustny angielski – dzień i godzinę ustala szkoła.</td><td class="small">Harmonogram</td></tr>
+      <tr><td>śr 2 czerwca 14:00 (PR), czw 3 czerwca 9:00 (PP); ustne 7–9 czerwca</td><td>Termin dodatkowy (tylko za zgodą dyrektora OKE – zob. <a href="#dzien-egzaminu/dz-choroba">choroba</a>).</td><td class="small">Harmonogram; Informacja 13.3.6–7</td></tr>
+      <tr><td><b>9 lipca 2027</b></td><td>Wyniki, świadectwa (wyniki także w ZIU – ziu.gov.pl).</td><td class="small">Harmonogram; Informacja 32.1</td></tr>
+      <tr><td>do 16 lipca 2027</td><td>Oświadczenie o przystąpieniu do poprawki (7 dni od wyników).</td><td class="small">Informacja 13.4.2</td></tr>
+      <tr><td>23 sierpnia (pisemny), 24 sierpnia (ustny)</td><td>Poprawka (tylko z przedmiotu obowiązkowego, czyli angielskiego PP lub ustnego); wyniki 10 września.</td><td class="small">Harmonogram; Informacja 13.4.1</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="dz-zabrac">Co zabrać (i czego nie)</h2>
+  <ul class="tips">
+    <li><b>Dokument ze zdjęciem</b> (legitymacja, dowód osobisty). Na salę wchodzisz pojedynczo, okazujesz go i losujesz numer stolika. Możesz pokazać mDowód w mObywatelu, ale telefon potem i tak musi zostać poza salą. <span class="src">[CKE – Informacja 16.2.4 i „Ważne!” pod nim]</span></li>
+    <li><b>2–3 długopisy lub pióra z czarnym tuszem.</b> Długopisy zmazywalne/ścieralne są zakazane; korektora nie używasz – błędy wyraźnie przekreślasz. <span class="src">[CKE – Przybory, Formuła 2023 pkt 1 i przypis 6; instrukcja w arkuszu]</span></li>
+    <li><b>Na angielskim nie ma słowników</b> – ani na pisemnym, ani na ustnym. Komunikat o przyborach nie przewiduje dla języków obcych nowożytnych żadnych materiałów pomocniczych (słownik dwujęzyczny dostają tylko niektórzy cudzoziemcy – i nigdy słownik języka, który zdają). <span class="src">[CKE – Przybory, Formuła 2023 pkt 2–3 i przypis 8; Informacja 22.5.5 (ustny)]</span></li>
+    <li><b>Butelka wody</b> – może stać na podłodze przy nodze stolika. <span class="src">[CKE – Informacja 16.2.3]</span></li>
+    <li><b>Leki i sprzęt medyczny</b> – możesz z nich korzystać, jeśli zgłosisz to dyrektorowi szkoły (przewodniczącemu zespołu egzaminacyjnego) <b>przed</b> egzaminem. <span class="src">[CKE – Informacja 16.2.11; Przybory pkt 4]</span></li>
+    <li><b>Telefon, smartwatch, słuchawki i każde urządzenie z łącznością zostają poza salą.</b> Wniesienie albo użycie niedozwolonych urządzeń lub materiałów to podstawa do unieważnienia egzaminu. <span class="src">[CKE – Informacja 16.2.1, 16.3.1, 16.3.31 ppkt 5]</span></li>
+    <li>Przyjdź z zapasem (np. ok. 30 min przed godziną wejścia podaną przez szkołę) i jedź znaną drogą – na angielskim nagranie rusza zaraz po rozpoczęciu. <span class="src">[zdrowy rozsądek; egzaminator/nauczyciel – I. Kasperek]</span></li>
+  </ul>
+
+  <h2 id="dz-sala">Na sali krok po kroku</h2>
+  <ol class="steps">
+    <li><b>Spóźnienie.</b> Po rozdaniu arkuszy spóźnieni nie są wpuszczani. Wyjątkowo przewodniczący zespołu nadzorującego może wpuścić spóźnionego – najpóźniej do chwili zapisania na tablicy godziny rozpoczęcia i zakończenia – ale taka osoba kończy o tej samej godzinie co wszyscy. Na angielskim nagranie startuje zaraz po zapisaniu tej godziny. <span class="src">[CKE – Informacja 16.3.33–34]</span></li>
+    <li><b>Sprawdź, czy masz właściwy arkusz</b> – Formuła 2023, język angielski, właściwy poziom (PP albo PR), symbol arkusza zgodny z naklejką. Banderolę rozrywasz dopiero na polecenie. <span class="src">[CKE – Informacja 16.3.14; strona tytułowa arkusza]</span></li>
+    <li><b>Sprawdź naklejki z numerem PESEL</b>, a po rozerwaniu banderoli – <b>czy arkusz jest kompletny</b>: liczba stron podana w instrukcji, wszystkie strony i zadania po kolei, dołączona <b>karta odpowiedzi</b>. Braki albo wadliwy druk zgłoś od razu – dostaniesz arkusz rezerwowy. <span class="src">[CKE – Informacja 16.3.9, 16.3.20–21; instrukcja w arkuszu, pkt 1]</span></li>
+    <li><b>Zakoduj arkusz:</b> PESEL i naklejka na stronie tytułowej i na karcie odpowiedzi. Nie podpisujesz się imieniem i nazwiskiem. <span class="src">[CKE – Informacja 16.3.24–25]</span></li>
+    <li><b>Nagranie:</b> rusza zaraz po zapisaniu godziny na tablicy i leci w całości – instrukcje po polsku, przerwy na przeczytanie zadań i <b>każdy tekst dwa razy</b> są w nim nagrane. Gdyby nagranie się zepsuło, przewodniczący przerywa pracę i wydłuża czas o przerwę. <span class="src">[CKE – Informacja 16.3.34–39; instrukcja w arkuszu, pkt 3]</span></li>
+    <li><b>Karta odpowiedzi:</b> zadania zamknięte oznaczone symbolem przenosisz na kartę – zamalowujesz pola, błędne zaznaczenie otaczasz kółkiem. <b>Oceniana jest wyłącznie karta</b>, a przenoszenie odbywa się w czasie egzaminu (nie ma na nie dodatkowych minut) – dlatego <b>przenoś po każdej części</b>. Zadania otwarte i wypracowanie piszesz w arkuszu; brudnopis nie jest oceniany. <span class="src">[instrukcja w arkuszu, pkt 6–8; CKE – Informacja 16.3.31 ppkt 2]</span></li>
+    <li>Zespół nadzorujący odpowiada tylko na pytania o kodowanie i instrukcję – zadań nie wyjaśnia. <span class="src">[CKE – Informacja 16.2.9]</span></li>
+    <li>Wyjść z sali można tylko w uzasadnionym przypadku – po podniesieniu ręki i za zgodą; arkusz zostaje zamknięty na stoliku, czas nieobecności jest notowany. <span class="src">[CKE – Informacja 16.2.13]</span></li>
+    <li><b>Na 10 minut przed końcem przewodniczący poda, ile czasu zostało, i przypomni o przeniesieniu odpowiedzi na kartę.</b> Odpowiedź zaznaczona na karcie jest ostateczna, niezależnie od tego, co zaznaczyłeś w arkuszu. Wtedy wszystko powinno już być na karcie – zostaje sprawdzenie numeracji i pisowni. <span class="src">[CKE – Informacja 16.3.48–49]</span></li>
+    <li>Jeśli skończysz wcześniej: podnieś rękę, zamknij arkusz, połóż go na brzegu stolika. Lepiej wykorzystać zapas na kontrolę pisowni w lukach. <span class="src">[CKE – Informacja 16.3.46; zdrowy rozsądek]</span></li>
+  </ol>
+  <p class="small">Podział czasu PP i PR: <a href="#egzamin/t-czas">Jak wygląda egzamin → Podział czasu</a>.</p>
+
+  <h2 id="dz-ustny">Ustny – dzień egzaminu</h2>
+  <ul class="tips">
+    <li>Wchodzisz sam, z dokumentem ze zdjęciem, i losujesz numer zestawu. Egzamin (ok. 15 min) zaczyna się od rozmowy wstępnej; zestaw dostajesz dopiero po niej, a czas na zapoznanie się z zadaniami wlicza się w czas zadań. <span class="src">[CKE – Informacja 22.5.2, 22.5.5]</span></li>
+    <li>Zadania robisz w kolejności z zestawu – <b>nie można wrócić</b> do zakończonego lub opuszczonego. Bez słowników i innych pomocy; egzaminujący nie wyjaśnia zadań. <span class="src">[CKE – Informacja 22.5.5]</span></li>
+    <li>Wynik poznajesz w dniu egzaminu – zespół ogłasza punkty po każdej grupie 5 zdających (publicznie tylko, jeśli wszyscy się zgodzą). <span class="src">[CKE – Informacja 22.5.7]</span></li>
+    <li>Jeśli w dniu wyznaczonym przez szkołę nie możesz, inny termin w ramach harmonogramu CKE możesz uzgodnić z dyrektorem szkoły. <span class="src">[CKE – Informacja 13.3.5]</span></li>
+  </ul>
+
+  <h2 id="dz-choroba">Choroba albo wypadek</h2>
+  <ul class="tips">
+    <li>Jeśli choroba albo zdarzenie losowe nie pozwala ci przystąpić do egzaminu, możesz zdawać w <b>terminie dodatkowym</b> (angielski PR 2 czerwca o 14:00, PP 3 czerwca o 9:00, ustne 7–9 czerwca). Zgodę daje dyrektor OKE na <b>udokumentowany wniosek</b> (formularz – załącznik 6 do Informacji, np. z zaświadczeniem lekarskim). <span class="src">[CKE – Informacja 13.3.1, 13.3.6–7; Harmonogram]</span></li>
+    <li><b>Wniosek składasz (a jeśli jesteś niepełnoletni – rodzice) do dyrektora swojej szkoły nie później niż w dniu, w którym odbywa się egzamin z tego przedmiotu.</b> Najlepiej od razu rano zadzwoń do szkoły. Dyrektor OKE rozpatruje wniosek w ciągu 2 dni; jego decyzja jest ostateczna. <span class="src">[CKE – Informacja 13.3.2–3]</span></li>
+    <li>Jeśli źle się poczujesz w trakcie i przerwiesz egzamin, dyrektor OKE zdecyduje (w porozumieniu z tobą), czy praca idzie do oceny, czy dostajesz termin dodatkowy – ale wniosek trzeba złożyć <b>w dniu egzaminu</b>. Samo przerwanie nie daje automatycznie prawa do terminu dodatkowego, a jeśli wrócisz do pisania, czasu się nie przedłuża. <span class="src">[CKE – Informacja 24.2.1, 24.2.3]</span></li>
+    <li>Poprawka w sierpniu to co innego: jest dla osób, które przystąpiły do wszystkich egzaminów obowiązkowych i do jednego przedmiotu rozszerzonego, a nie zdały tylko jednego obowiązkowego. <span class="src">[CKE – Informacja 13.4.1]</span></li>
+  </ul>
+
+  <h2 id="dz-dostosowania">Dostosowania warunków – termin 10 lutego 2027</h2>
+  <ul class="tips">
+    <li>Dostosowanie to np. dłuższy czas, pisanie na komputerze, oddzielna sala, zasady oceniania dla osób ze specyficznymi trudnościami w uczeniu się (np. dysleksją), przerwy na lek; osoby słabosłyszące mogą słuchać nagrania z odtwarzacza ze słuchawkami. <span class="src">[CKE – Informacja 8.1 („Ważne!”); Dostosowania, część A pkt 2; Przybory, Formuła 2023 pkt 3]</span></li>
+    <li>Podstawą jest dokument: orzeczenie, zaświadczenie lekarskie, <b>opinia poradni psychologiczno-pedagogicznej o specyficznych trudnościach w uczeniu się</b> albo opinia rady pedagogicznej (np. przy trudnościach adaptacyjnych, zaburzeniach komunikacji językowej, sytuacji kryzysowej). Sama opinia o objęciu pomocą psychologiczno-pedagogiczną (np. tylko z powodu ADHD) nie wystarcza. <span class="src">[CKE – Informacja 8.1.7 i „Ważne!” pod nim]</span></li>
+    <li><b>Dokumenty oddajesz razem z deklaracją – do 7 (8) lutego.</b> Rada pedagogiczna wybiera sposób dostosowania, szkoła <b>do 10 lutego</b> informuje cię na piśmie, a ty <b>do 15 lutego</b> oświadczasz, czy korzystasz. Opinię poradni może dostać też uczeń szkoły średniej (wniosek przez dyrektora szkoły) – ale to trwa, więc nie zwlekaj. <span class="src">[CKE – Informacja 7.1.5, 8.1.8 (przypis 24), 8.1.22–23; Dostosowania pkt 19–20]</span></li>
+    <li>Jeśli masz dysleksję, bardzo nieczytelne pismo, trudności ze słuchem albo z mówieniem lub inną udokumentowaną trudność – zapytaj wychowawcę lub pedagoga <b>w grudniu–styczniu</b>. <span class="src">[zdrowy rozsądek; CKE – sprawozdanie PL 2026, wnioski pkt 6 (trafne diagnozowanie potrzeby dostosowań)]</span></li>
+    <li>Nagła sytuacja po 10 lutego (np. złamana ręka): szkoła ustala dostosowanie niezwłocznie, a zaświadczenie lekarskie możesz donieść później. <span class="src">[CKE – Dostosowania pkt 21; Informacja 8.1.14]</span></li>
+  </ul>
+
+  <h2 id="dz-wyniki">Po egzaminie i po wynikach</h2>
+  <ul class="tips">
+    <li><b>Zastrzeżenia do przebiegu egzaminu</b> (np. awaria albo źle słyszalne nagranie, hałas, naruszenie przepisów): w ciągu <b>2 dni roboczych</b> od egzaminu, z uzasadnieniem, do dyrektora OKE (formularz – załącznik 22a). OKE odpowiada w 7 dni; od jej decyzji można się odwołać do dyrektora CKE w 3 dni robocze. <span class="src">[CKE – Informacja 28.3.1–4]</span></li>
+    <li><b>Wyniki: 9 lipca 2027</b> – w szkole (świadectwo) i w ZIU (ziu.gov.pl), także punkty za każde zadanie. PR nie ma progu – liczy się do rekrutacji. <span class="src">[CKE – Harmonogram; Informacja 32.1, tabela, pkt 16]</span></li>
+    <li><b>Wgląd do pracy:</b> w ciągu 6 miesięcy od wydania świadectw możesz obejrzeć swoją ocenioną pracę w OKE (wniosek – załącznik 25a, także przez ZIU). OKE wyznacza termin w ciągu 7 dni roboczych; wgląd trwa co najmniej 30 minut, możesz robić zdjęcia telefonem, dostajesz do wglądu zasady oceniania. Wnioski są rozpatrywane według kolejności – złóż go od razu po wynikach. <span class="src">[CKE – Informacja 29.1.1–6, 29.1.11]</span></li>
+    <li><b>Weryfikacja sumy punktów:</b> wniosek z uzasadnieniem w ciągu <b>2 dni roboczych od wglądu</b> (załącznik 25b). Odpowiedź w 14 dni; przy zastrzeżeniach merytorycznych pracę ocenia inny egzaminator. Od wyniku weryfikacji możesz w 7 dni odwołać się do Kolegium Arbitrażu Egzaminacyjnego – tylko w sprawie zadań otwartych (karty z zadaniami zamkniętymi Kolegium nie ocenia). Warto przy wyniku z PR blisko progu na wymarzony kierunek. <span class="src">[CKE – Informacja 29.1.12–17, 29.2.1–2]</span></li>
+    <li><b>Poprawka:</b> jeśli nie zdasz tylko jednego przedmiotu obowiązkowego (np. angielskiego PP albo ustnego), w ciągu 7 dni od wyników (do 16 lipca) składasz oświadczenie; poprawka 23 sierpnia (pisemna) lub 24 sierpnia (ustna). Praca unieważniona za niesamodzielność (np. wyuczony gotowiec) oznacza unieważnienie części pisemnej. <span class="src">[CKE – Informacja 13.4.1–6; informator EN, uwagi dodatkowe do oceny wypowiedzi pisemnej, pkt 2]</span></li>
+  </ul>
+  <p class="small muted">Źródła (CKE, wszystkie z 20.08.2026): <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820%20EM%202027%20Informacja%20fin%20p3_261009.pdf" target="_blank" rel="noopener">Informacja o sposobie organizacji i przeprowadzania EM 2027</a> (akt. 5.10.2026) · <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820_E8_EM_Komunikat_o_harmonogramie_2027_fin.pdf" target="_blank" rel="noopener">Komunikat o harmonogramie 2027</a> · <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820_E8_EM_Komunikat_o_przyborach_2027_fin.pdf" target="_blank" rel="noopener">Komunikat o przyborach 2027</a> · <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820_EM_Komunikat_o_dostosowaniach_2027_fin.pdf" target="_blank" rel="noopener">Komunikat o dostosowaniach 2027</a> · formularze (deklaracja, wnioski, wgląd): <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/harmonogram-komunikaty-i-informacje/rok-szkolny-2026-2027/" target="_blank" rel="noopener">cke.gov.pl → rok szkolny 2026/2027</a>. Sprawdzone 29.11.2026; w razie wątpliwości decyduje dyrektor szkoły i aktualny dokument CKE.</p>
+</section>
+
+<!-- ======================================================= ZADANIA › ŚRODKI JĘZYKOWE I LUKI -->
+<section class="view" id="v-cwiczenia" hidden>
+  <h1>Środki językowe i luki – 180 zadań z arkuszy CKE</h1>
+  <p class="lead">Wszystkie zadania otwarte ze środków językowych ze wszystkich arkuszy PP i PR (2022–2026) oraz luki ze słuchania i czytania – sprawdzane z oficjalnym kluczem CKE.</p>
+  <p class="see">Zobacz też: <a href="#technika/t-srodki">Technika: środki językowe</a> · <a href="#gramatyka">Gramatyka</a> · <a href="#zasady/karta">Pisownia w zadaniach otwartych</a></p>
+  <p>Wpisz odpowiedź i kliknij <b>Sprawdź</b> (albo Enter) – strona porówna ją z odpowiedziami akceptowanymi w oficjalnych zasadach oceniania CKE.</p>
+  <p class="progress" id="drill-total"></p>
+
+  <details id="jak-cwiczyc">
+    <summary>Jak z tego korzystać (przeczytaj raz)</summary>
+    <div class="body">
+      <ul>
+        <li>Wielkość liter, spacje na końcu i kropka nie mają znaczenia. <b>Pisownia ma</b> – na egzaminie literówka w zadaniu ze środków językowych to 0 pkt, więc tutaj też.</li>
+        <li><b>Pokaż</b> wyświetla wszystkie akceptowane odpowiedzi i krótkie wyjaśnienie reguły. Klikaj dopiero po własnej próbie.</li>
+        <li>Wpisujesz <b>tylko brakujący fragment</b> (to, co w arkuszu idzie w lukę), nie całe zdanie.</li>
+        <li>W zadaniach ze środków językowych CKE akceptuje też inne poprawne odpowiedzi, „nieujęte w zasadach” – jeśli strona odrzuca Twoją wersję, a uważasz, że jest dobra, sprawdź ją przyciskiem <b>Zapytaj AI</b> przy zestawie albo u nauczyciela.</li>
+        <li>Wynik zapisuje się w tej przeglądarce. Pole z wpisaną odpowiedzią możesz poprawić i sprawdzić jeszcze raz.</li>
+        <li>Te same zadania są też pogrupowane według konstrukcji w dziale <a href="#gramatyka">Gramatyka</a> (osobny licznik postępu).</li>
+      </ul>
+      <p class="disc"><b>Luki ze słuchania i czytania:</b> CKE uznaje każdą odpowiedź merytorycznie poprawną, spójną z luką i bez błędów w ważnych słowach. Strona zna tylko odpowiedzi wypisane w zasadach – jeśli Twoja jest inna, porównaj ją z listą („Pokaż”) i z transkrypcją/tekstem. Część akceptowanych odpowiedzi zawiera drobne błędy, które CKE dopuściło – nie wzoruj się na nich.</p>
+    </div>
+  </details>
+
+  <div id="drill-groups"></div>
+</section>
+
+<!-- ======================================================= ZADANIA › WYPOWIEDŹ PISEMNA PP -->
+<section class="view" id="v-pisanie-pp" hidden>
+  <h1>Wypowiedź pisemna PP – 8 tematów (e-mail / blog)</h1>
+  <p class="lead">Wszystkie tematy wypowiedzi pisemnej (zadanie 12, 12 pkt) z arkuszy PP – każdy z uwagami z zasad oceniania i ramką „Sprawdź z AI”.</p>
+  <p class="see">Zobacz też: <a href="#porady-pisanie/pp">Jak pisać e-mail / blog</a> · <a href="#zwroty/pp-szablon">Szablon i zwroty PP</a> · <a href="#zasady/kryteria-pisanie">Kryteria</a></p>
+  <p id="pp-tematy">Pisz ręcznie albo na telefonie, z minutnikiem (30 min). Potem wklej tekst do ramki i skopiuj polecenie dla AI – dostaniesz ocenę według kryteriów CKE <b>i uwag z zasad oceniania tego konkretnego arkusza</b>. Tematy z arkuszy, które masz w kalendarzu próbnych matur, zostaw na próbną.</p>
+  <p class="progress">Napisane: <span data-progress="ang:pisz-pp:"></span></p>
+  <div id="pp-tasks"></div>
+</section>
+
+<!-- ======================================================= ZADANIA › WYPOWIEDŹ PISEMNA PR -->
+<section class="view" id="v-pisanie-pr" hidden>
+  <h1>Wypowiedź pisemna PR – 10 tematów (rozprawka, list, artykuł)</h1>
+  <p class="lead">Wszystkie tematy wypowiedzi pisemnej (zadanie 10, 13 pkt) z arkuszy PR – po dwa na arkusz, z uwagami z zasad oceniania i ramką „Sprawdź z AI”.</p>
+  <p class="see">Zobacz też: <a href="#porady-pisanie/pr">Jak pisać rozprawkę, list, artykuł</a> · <a href="#zwroty/pr-formy">Struktura i zwroty PR</a> · <a href="#zasady/kryteria-pisanie">Kryteria</a></p>
+  <p id="pr-tematy">Każdy arkusz ma dwa tematy – możesz napisać oba. Ramka kopiuje polecenie dla AI z pełnymi kryteriami CKE i <b>uwagami z zasad oceniania do tego tematu</b> (co musi być w tezie, co jest „nie na temat”).</p>
+  <p class="progress">Napisane: <span data-progress="ang:pisz-pr:"></span></p>
+  <div id="pr-tasks"></div>
+</section>
+
+<!-- ======================================================= ZADANIA › USTNY -->
+<section class="view" id="v-ustny" hidden>
+  <h1>Ustny – 2 przykładowe zestawy CKE</h1>
+  <p class="lead">Oba przykładowe zestawy z informatora CKE (6 zadań) – z ilustracjami, ukrytymi pytaniami egzaminującego i ramką „Sprawdź z AI”.</p>
+  <p class="see">Zobacz też: <a href="#porady-ustny">Jak przygotować ustny</a> · <a href="#zwroty/u-zwroty">Zwroty na ustny</a> · <a href="#zasady/u-kryteria">Kryteria ustnego</a></p>
+  <p class="small muted" id="u-zestawy">CKE publikuje tylko 2 przykładowe zestawy (zestawy z sesji są niejawne). Pytania egzaminującego są ukryte pod „Pokaż pytania” – najpierw spróbuj bez nich, jak na egzaminie.</p>
+  <p class="progress">Przećwiczone zadania: <span data-progress="ang:ust:"></span></p>
+  <div id="oral-sets"></div>
+</section>
+
+<!-- ======================================================= STARE ARKUSZE › LISTA -->
+<section class="view" id="v-arkusze" hidden>
+  <h1>Lista arkuszy CKE + PDF i nagrania</h1>
+  <p class="lead">Wszystkie oficjalne arkusze formuły 2023: 8 PP i 5 PR. Przy każdym: arkusz, zasady oceniania (klucz + odpowiedzi akceptowane i nieakceptowane), transkrypcja, karta odpowiedzi i nagranie.</p>
+
+
+  <h2 id="ark-pp"><span class="lv pp">PP</span> poziom podstawowy</h2>
+  <p class="progress">Zrobione: <span data-progress="ang:arkusz:pp"></span></p>
+  <div id="papers-pp"></div>
+  <h2 id="ark-pr"><span class="lv pr">PR</span> poziom rozszerzony</h2>
+  <p class="progress">Zrobione: <span data-progress="ang:arkusz:pr"></span></p>
+  <div id="papers-pr"></div>
+  <h2 id="jak-sprawdzac">Jak sprawdzić próbną maturę</h2>
+  <ol>
+    <li><b>Przed:</b> wydrukuj arkusz i kartę odpowiedzi (albo pisz na kartce z numerami zadań). Czarny długopis, minutnik: PP 120 min, PR 150 min. Telefon w drugim pokoju (nagranie puść z komputera / głośnika).</li>
+    <li><b>Nagranie</b> włącz na starcie i nie zatrzymuj – przerwy i powtórzenia są już w nim.</li>
+    <li><b>Zadania zamknięte</b> sprawdź kluczem z zasad oceniania (uwaga: wersje arkusza A i B mają inną kolejność odpowiedzi – PDF arkusza to zwykle wersja A).</li>
+    <li><b>Zadania otwarte</b>: porównaj z listą akceptowanych i <i>nieakceptowanych</i> odpowiedzi w zasadach. Bądź surowy: literówka w zad. 10–11 PP / 8–9 PR = 0. Te same zadania możesz sprawdzić automatycznie w <a href="#cwiczenia">Środkach językowych i lukach</a>.</li>
+    <li><b>Słuchanie</b>: przy każdym błędzie znajdź w transkrypcji zdanie z odpowiedzią i zapisz, dlaczego się pomyliłeś (pułapka, słowo, pośpiech).</li>
+    <li><b>Wypowiedź pisemna</b>: wklej do ramki w <a href="#pisanie-pp">Wypowiedź pisemna PP</a> / <a href="#pisanie-pr">Wypowiedź pisemna PR</a> – AI oceni według kryteriów i uwag do tego tematu. Co kilka tygodni daj tekst nauczycielowi.</li>
+    <li><b>Zapisz wynik</b> w podziale: słuchanie / czytanie / środki / pisanie oraz zamknięte / otwarte. Błędy przepisz do <a href="#bledy/zeszyt">zeszytu błędów</a>.</li>
+  </ol>
+  <p class="small muted">Przelicznik: PP i PR mają po 60 pkt, więc 1 pkt = ok. 1,7%. 51 pkt = 85%, 54 pkt = 90%.</p>
+
+  <p class="small muted">Arkusze, zasady oceniania, transkrypcje, karty odpowiedzi i nagrania © Centralna Komisja Egzaminacyjna, pobrane z <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/arkusze/">cke.gov.pl</a> (nagrania skompresowane do 64 kbps). Informator: <a href="pdf/informator-angielski.pdf">informator o egzaminie z języka angielskiego od 2024/2025 (PDF)</a>, <a href="pdf/ustny-informator-zestawy.pdf">wyciąg o części ustnej (PDF)</a>.</p>
+</section>
+
+<!-- ======================================================= PEŁNE ARKUSZE ROK PO ROKU (budowane przez data/exams.js) -->
+<section class="view" id="v-rok-2026" hidden></section>
+<section class="view" id="v-rok-2025" hidden></section>
+<section class="view" id="v-rok-2024" hidden></section>
+<section class="view" id="v-rok-2023" hidden></section>
+<section class="view" id="v-rok-inne" hidden></section>
+
+<!-- ======================================================= PORADY › SŁUCHANIE, CZYTANIE, ŚRODKI -->
+<section class="view" id="v-technika" hidden>
+  <h1>Słuchanie, czytanie, środki językowe</h1>
+  <p class="lead">Jak rozwiązywać słuchanie, czytanie, luki otwarte i środki językowe – te same zasady działają na PP i PR.</p>
+  <p class="see">Zobacz też: <a href="#cwiczenia">Środki językowe i luki</a> · <a href="#gramatyka">Gramatyka</a> · <a href="#bledy">Najczęstsze błędy</a></p>
+  <p>Te same zasady działają na PP i PR. Na PR teksty są dłuższe, a pytania częściej o wnioski i intencje (<i>conclude, suggest, imply</i>).</p>
+  <ol class="toc">
+    <li><a href="#technika/t-sluch">Słuchanie</a></li>
+    <li><a href="#technika/t-czyt">Czytanie</a></li>
+    <li><a href="#technika/t-luki">Luki otwarte (słuchanie i czytanie)</a></li>
+    <li><a href="#technika/t-srodki">Środki językowe</a></li>
+    <li><a href="#egzamin/t-czas">Plan czasu PP i PR</a> <span class="small muted">(w „Jak wygląda egzamin”)</span></li>
+    <li><a href="#bledy">Najczęstsze błędy</a> <span class="small muted">(osobna strona)</span></li>
+  </ol>
+
+
+  <h2 id="t-sluch">Słuchanie</h2>
+  <ol>
+    <li><b>Najpierw pytania, potem nagranie.</b> W przerwach przed nagraniem przeczytaj <b>wszystkie</b> opcje i podkreśl słowa klucze. Polecenie mówi, o czym będzie nagranie – to kontekst za darmo.</li>
+    <li><b>Pułapka „to samo słowo”.</b> Opcja, w której pada słowo z nagrania, często jest <b>zła</b> – słowo pojawia się w innym kontekście, z przeczeniem albo z <i>never/rarely/hardly</i>. CKE co roku pisze w sprawozdaniu, że zdający wybierają odpowiedź po pojedynczych wyrazach. Szukaj tej samej <b>myśli</b> wyrażonej innymi słowami.</li>
+    <li><b>Decyduj dopiero po końcu wypowiedzi.</b> Przy dobieraniu (PP zad. 1, PR zad. 2) mówiący często zaczyna od czegoś, co pasuje do złej opcji, a dopiero na końcu mówi, o co mu chodzi. Słowa sygnałowe: <i>but, however, actually, in the end, to be honest, what I really…</i></li>
+    <li><b>Pierwszy raz – zaznacz wstępnie, drugi raz – zweryfikuj.</b> Nie tłumacz każdego słowa, łap sens.</li>
+    <li><b>Uważaj na kwantyfikatory</b>: <i>a few people thought</i> ≠ <i>it was widely believed</i>; <i>some</i> ≠ <i>most</i>; <i>might</i> ≠ <i>will</i>.</li>
+    <li>Po nagraniu nie wracaj myślami do poprzedniego zadania – czytaj kolejne polecenie.</li>
+  </ol>
+
+  <h2 id="t-czyt">Czytanie</h2>
+  <ol>
+    <li><b>Najpierw polecenie i pytania, potem tekst.</b> Czytanie całego tekstu „na wejściu” to najczęstsza strata czasu.</li>
+    <li><b>Uzasadnij każdą odpowiedź zdaniem z tekstu.</b> Podkreśl w tekście fragment, który ją potwierdza, i powiedz sobie, dlaczego pozostałe opcje odpadają. Poprawna jest tylko odpowiedź, która <b>jednoznacznie</b> wynika z tekstu – nie ta, która „brzmi prawdziwie”.</li>
+    <li><b>Zanim spojrzysz na opcje, odpowiedz na pytanie własnymi słowami</b> – potem znajdź opcję, która mówi to samo.</li>
+    <li><b>Nagłówki / pytania do części (PP 4, PR 4):</b> dopasowuj do sensu <b>całego</b> akapitu, nie do jednego słowa (w 2026 r. 11% wybrało nagłówek tylko dlatego, że w akapicie padła nazwa statku).</li>
+    <li><b>Brakujące zdania (PP 7, PR 5):</b> przetłumacz w głowie zdanie przed luką i po niej. Szukaj „haczyków”: zaimków (<i>this, they, it, such</i>), łączników (<i>however, also, as a result</i>), czasów i liczby. Wstawione zdanie musi pasować w obie strony.</li>
+    <li><b>Pytania o wnioski</b> (<i>we can conclude, the writer suggests, implies</i>) – odpowiedzi nie ma dosłownie w tekście; to najsłabsza umiejętność na PR. Szukaj opcji, która wynika z kilku zdań razem.</li>
+    <li><b>Tekst narracyjny (PP 6, PR 6.1–6.4):</b> pytania o emocje, intencje i cel fragmentu; czytaj „między wierszami”, ale zawsze wskaż zdanie-dowód.</li>
+  </ol>
+
+  <h2 id="t-luki">Luki otwarte ze słuchania i czytania</h2>
+  <p>PP zad. 3 i 5.4–5.7, PR zad. 3 i 6.5–6.8 – to najsłabsze zadania z rozumienia (krajowo ok. 40–70%). Zasady z zasad oceniania CKE:</p>
+  <ul>
+    <li><b>Przewiduj przed nagraniem/tekstem</b>, jakiej części mowy i jakiej informacji brakuje (liczba? rzeczownik? czasownik w <i>-ing</i>?).</li>
+    <li><b>Wpisz tylko to, co pasuje gramatycznie do luki.</b> <span class="ok-ex">gloves</span>, a nie <span class="wrong">you need special gloves</span>. Po <i>between</i> – dwa elementy z <i>and</i>. Przeczytaj całe zdanie z wpisaną odpowiedzią.</li>
+    <li><b>Bądź tak precyzyjny jak tekst.</b> <span class="ok-ex">15% of secondary school students</span>, a nie <span class="wrong">15% of students</span>; <span class="ok-ex">healthy meals</span>, a nie <span class="wrong">meals</span>; <span class="ok-ex">the oldest violin</span>, a nie <span class="wrong">Stradivari violin</span>.</li>
+    <li><b>Niczego nie dopisuj.</b> Poprawna odpowiedź + coś niezgodnego z tekstem = 0 pkt (<span class="wrong">silver gloves</span>, <span class="wrong">3 weeks or 6 months</span>).</li>
+    <li><b>Pisownia słów kluczowych i liczebników musi być poprawna:</b> <span class="wrong">tree weeks</span>, <span class="wrong">healty meals</span>, <span class="wrong">irings</span> = 0 pkt. Odpowiedź po polsku = 0 pkt.</li>
+    <li>Bez niejasnych zaimków (<i>they, them</i>) – napisz, kogo/czego dotyczy. Uważaj na przyimki (<i>in 1966</i>, nie <i>on 1966</i>).</li>
+    <li>Samo przepisanie słowa z tekstu często <b>nie</b> wystarcza – zwykle trzeba je przekształcić tak, by pasowało do zdania (parafraza).</li>
+    <li><b>Ćwiczenie: dyktando raz w tygodniu.</b> Puść fragment nagrania CKE i zapisuj liczby, daty, godziny, ceny i nazwy własne, potem sprawdź z transkrypcją – w lukach muszą być bez błędu. <span class="src">[CKE – informator i zasady oceniania (pisownia liczebników); zdrowy rozsądek]</span></li>
+  </ul>
+
+  <h2 id="t-srodki">Środki językowe</h2>
+  <ul>
+    <li><b>Zad. 8 PP (minidialogi)</b> – krajowo 90%. Znaj reakcje: <i>Never mind. / Sure, go ahead. / I'd rather not. / It's up to you. / Same here. / That's a shame. / No problem. / I'm afraid not. / Help yourself. / Good luck!</i></li>
+    <li><b>Zadania otwarte (PP 10–11, PR 8–9): pełna poprawność.</b> Jedna literówka = 0 pkt. Najczęstsze wpadki z ostatnich lat: <span class="wrong">leafs</span> → <span class="ok-ex">leaves</span>, <span class="wrong">suprised</span> → <span class="ok-ex">surprised</span>, <span class="wrong">Peters'</span> → <span class="ok-ex">Peter's</span>, <span class="wrong">is like to</span> → <span class="ok-ex">is likely to</span>, <span class="wrong">holded</span> → <span class="ok-ex">held</span>.</li>
+    <li><b>Najpierw zapytaj: jaką strukturę sprawdza ta luka?</b> Strona bierna? Mowa zależna? <i>wish</i>? Tryb warunkowy? Czasownik + przyimek + <i>-ing</i>? Lista w dziale <a href="#gramatyka">Gramatyka</a>.</li>
+    <li><b>Transformacje:</b> słowa kluczowego nie wolno zmieniać (żadnej końcówki); sens zdania musi zostać ten sam; pilnuj limitu wyrazów (formy skrócone typu <i>don't</i> liczą się jako 1 wyraz). Sprawdź czas zdania wyjściowego – często trzeba go „przenieść” (np. <i>It's a pity I didn't…</i> → <i>I wish I had…</i>).</li>
+    <li><b>Słowotwórstwo (PR 8):</b> sprawdź trzy rzeczy: (1) jaka część mowy – przedimek/przymiotnik przed luką → rzeczownik, luka przed przymiotnikiem/po czasowniku → przysłówek; (2) liczba mnoga / forma czasownika; (3) czy sens wymaga przeczenia (<i>un-, in-, dis-, ir-</i>). Najczęstszy błąd: dobry rdzeń, zła część mowy (<span class="wrong">shortness</span> zamiast <span class="ok-ex">shortage</span>, <span class="wrong">strongest</span> zamiast <span class="ok-ex">strength</span>).</li>
+    <li><b>Tłumaczenie fragmentów:</b> to, co po polsku jest naturalne, oddaj gotowym angielskim wzorcem (<i>nie warto</i> → <i>it's not worth + -ing</i>; <i>muszę iść</i> w przeszłości → <i>I had to go</i>). Sprawdź czas i liczbę z resztą zdania.</li>
+    <li><b>Po wpisaniu przeczytaj całe zdanie</b> – pierwsza myśl bywa błędna.</li>
+  </ul>
+</section>
+
+<!-- ======================================================= PORADY › JAK PISAĆ -->
+<section class="view" id="v-porady-pisanie" hidden>
+  <h1>Jak pisać</h1>
+  <p class="lead">Zasady, które decydują o punktach w e-mailu / wpisie na blogu (PP) i w rozprawce, liście formalnym i artykule (PR): teza, rutyna na egzaminie i wzory z komentarzem.</p>
+  <p class="see">Zobacz też: <a href="#pisanie-pp">Wypowiedź pisemna PP</a> · <a href="#pisanie-pr">Wypowiedź pisemna PR</a> · <a href="#zwroty">Zwroty i szablony</a> · <a href="#zasady/kryteria-pisanie">Kryteria</a></p>
+
+  <h2 id="pp">PP: e-mail / wpis na blogu</h2>
+  <p>Zadanie 12, 12 pkt – najtańsze punkty w arkuszu PP: forma jest przewidywalna, a 5 pkt za treść da się „wyćwiczyć” szablonem. Zawsze e-mail albo wpis na blogu (nieformalny), zawsze 4 podpunkty, zawsze jakieś wydarzenie z przeszłości.</p>
+
+  <h3 id="pp-zasady">Zasady, które decydują o punktach</h3>
+  <ol>
+    <li><b>Każdy z 4 podpunktów rozwiń: 2–3 zdania.</b> „Rozwinięty” = co najmniej 3 informacje albo 1–2 rozbudowane zdania. 4 podpunkty rozwinięte = 5/5 za treść; 4 „tylko odniesione” = 2/5.</li>
+    <li><b>Podpunkt dwuczłonowy</b> („zaproponuj… <i>i</i> wyjaśnij, jak dojechać”) – zrób <b>oba</b> człony, inaczej najwyżej „odniósł się”.</li>
+    <li><b>„Zrelacjonuj / opisz, co się wydarzyło” = czas przeszły</b> i konkretne czynności (<i>we went, I fell, she gave me…</i>), nie samo tło. W 2026 r. relacja w czasie teraźniejszym była obniżana o poziom. Zanim zaczniesz, przy każdym podpunkcie zapisz czas: relacja → past, opinia/rada → present, plan → future.</li>
+    <li><b>Kontynuuj podany początek</b> (jeśli arkusz daje <i>Dear Kate,</i> – nie pisz <i>Hi Mark</i>; nie zaczynaj od <i>How are you?</i> po zdaniu, które już wprowadza temat). Brak połączenia z początkiem = minus za spójność.</li>
+    <li><b>100–150 wyrazów</b>. <b>Mniej niż 80 → oceniana tylko treść</b> (0 za spójność, zakres, poprawność). Celuj w 120–140. Za przekroczenie 150 nie ma osobnej kary, ale nie ma też za nie punktów. Podanego początku i podpisu nie liczysz.</li>
+    <li>Jedno zdanie nie zaliczy dwóch podpunktów. Polskie słowo w kluczowym miejscu = podpunkt się nie liczy. Wyuczone formułki niezwiązane z tematem egzaminator wykreśla. Skróty typu <i>thx</i> = błąd.</li>
+    <li><b>Zakres (0–3):</b> zamiast <i>nice, good, interesting</i> – słowa tematyczne i kolokacje (<i>breathtaking view, heavy traffic, I was over the moon, it was packed with people</i>). <b>Poprawność (0–2):</b> błędy gramatyczne/leksykalne/ortograficzne (interpunkcja się nie liczy).</li>
+    <li>Punkty traci się krajowo głównie na <b>języku</b> (zakres i poprawność ok. 70–80%), nie na treści.</li>
+  </ol>
+  <div class="note"><p><b>Proces (30 min):</b> 5 min plan – pod każdym podpunktem 3 informacje + czasownik w odpowiednim czasie; 20 min pisanie; 5 min kontrola: 4 podpunkty rozwinięte? oba człony? czasy? liczba słów? pisownia?</p>
+  <p><b>Liczenie słów bez stresu:</b> w brudnopisie stawiaj małą kreskę co 10 słów; na końcu od razu wiesz, ile masz. Skróty typu <i>don't</i> licz konsekwentnie. Na PR to samo przy 200–250 słowach. <span class="src">[zdrowy rozsądek; zasady liczenia wyrazów – informator CKE]</span></p></div>
+
+  <h3 id="pp-wzor">Wzór z komentarzem</h3>
+  <div class="card">
+    <p class="task-pl"><b>Zadanie (ćwiczeniowe, w stylu CKE):</b> W zeszłym tygodniu byłeś/byłaś na koncercie ulubionego zespołu. W e-mailu do kolegi z Anglii:
+• napisz, dlaczego wybrałeś/wybrałaś właśnie ten koncert
+• opisz miejsce, w którym odbył się koncert
+• zrelacjonuj nieoczekiwane wydarzenie podczas koncertu
+• zaproponuj koledze wspólne wyjście na kolejny koncert i napisz, jak się do niego przygotujecie.
+Początek: <i>Hi Tom, Last week I went to a concert of my favourite band.</i></p>
+    <div class="model" id="pp-model">
+      <p><i>Hi Tom,<br>Last week I went to a concert of my favourite band.</i> I chose this concert because I had been waiting for it for over a year. The band rarely plays in Poland, and my brother bought me a ticket for my birthday, so I couldn't miss it! <span class="ann">[1: powód – 3 informacje → rozwinięty]</span></p>
+      <p>The concert took place in a huge open-air stadium on the outskirts of Kraków. It was packed with fans, and the stage was decorated with colourful lights and giant screens. <span class="ann">[2: opis miejsca – rozwinięty]</span></p>
+      <p>Then something unexpected happened. In the middle of the show, it started pouring with rain and the sound system broke down. Instead of leaving, the singer grabbed a guitar and sang three songs without a microphone. Everybody joined in – it was unforgettable! <span class="ann">[3: relacja – ciąg czynności w czasie przeszłym]</span></p>
+      <p>Why don't we go to their next concert together in June? I'll book the tickets online as soon as they're available, and you can learn the lyrics of their new songs. <span class="ann">[4: oba człony – propozycja + przygotowanie]</span></p>
+      <p>Take care,<br>XYZ</p>
+    </div>
+    <p class="small muted">Ok. 140 wyrazów (bez podanego początku i podpisu). Precyzyjne sformułowania: <i>had been waiting, on the outskirts, packed with, pouring with rain, broke down, as soon as they're available</i>.</p>
+    <button class="btn ghost small" data-ask="#pp-model">Zapytaj AI</button>
+  </div>
+
+  <h2 id="pr">PR: rozprawka, list formalny, artykuł</h2>
+  <p>Zadanie 10, 13 pkt. Dwa tematy do wyboru, 200–250 wyrazów. <b>Temat 1 to w maju zawsze rozprawka „za i przeciw”</b> (4/4 lata); temat 2 – artykuł (3×) albo list formalny (1× + grudzień 2024). Każdy temat ma <b>dwa elementy</b> do omówienia.</p>
+  <div class="note"><p><b>Strategia:</b> rozprawkę za i przeciw opanuj perfekcyjnie (zawsze dostępna). Do końca marca wybierz drugą „swoją” formę – artykuł albo list – jako plan B. Informator dopuszcza też rozprawkę opiniującą (była w grudniu 2024).</p></div>
+
+  <h3 id="pr-teza">Teza – najważniejsze zdanie rozprawki</h3>
+  <ul>
+    <li><b>Musi zawierać wszystkie słowa kluczowe tematu.</b> 2024: praca w wakacje bez „wolontariatu” → teza odbiegająca; 2025: <i>school / online classes</i> zamiast <i>university / exclusively online</i> → odbiegająca; 2026: kolej bez „podróży po Europie”. Teza odbiegająca = maks. poziom 1 → nie ma szans na 5/5. Całkowite pominięcie elementu = praca niezgodna z tematem.</li>
+    <li><b>Musi zapowiadać strukturę</b>: w rozprawce za i przeciw – że omówisz zalety i wady (<i>…has both advantages and disadvantages, which I will discuss below</i>). Pytanie retoryczne (<i>Is it a good idea…?</i>) albo sama opinia w rozprawce za i przeciw = maks. poziom 1.</li>
+    <li>Musi być <b>we wstępie</b> (element formy).</li>
+    <li>Napisz ją <b>własnymi słowami</b>, nie przepisuj tematu z arkusza.</li>
+  </ul>
+  <div class="model en"><p><b>Temat:</b> Coraz więcej szkół zakazuje uczniom korzystania z telefonów komórkowych. Napisz rozprawkę, w której przedstawisz zalety i wady takiego rozwiązania.</p>
+  <p><span class="wrong">Are phones bad?</span> <span class="ann">(pytanie, brak struktury i słów kluczowych)</span><br>
+  <span class="wrong">Phones are bad for students, so I support the ban.</span> <span class="ann">(opinia zamiast zapowiedzi zalet i wad)</span><br>
+  <span class="ok-ex">Although banning mobile phones in schools has clear advantages, it also has a number of drawbacks, which I would like to discuss in this essay.</span> <span class="ann">(szkoły + zakaz + telefony + zalety i wady)</span></p></div>
+
+  <h3 id="pr-rutyna">Rutyna na egzaminie (45–50 min)</h3>
+  <ol>
+    <li>Przeczytaj oba tematy, podkreśl <b>wszystkie</b> elementy i słowa kluczowe. Wybierz ten, do którego masz więcej argumentów i słownictwa.</li>
+    <li>Plan akapitów: w każdym argument + rozwinięcie/przykład.</li>
+    <li>Teza (rozprawka) / tytuł i wstęp (artykuł) / cel (list).</li>
+    <li>Pisz, celując w ok. 230 wyrazów.</li>
+    <li>Policz wyrazy (np. linijki × średnia).</li>
+    <li>Sprawdź: czasy, przedimki, <i>-s</i> w 3. osobie, przecinki, pisownię słów z tematu.</li>
+  </ol>
+
+  <h3 id="pr-wzor">Wzór rozprawki za i przeciw</h3>
+  <div class="card">
+    <p><b>Temat (ćwiczeniowy):</b> Coraz więcej szkół zakazuje uczniom korzystania z telefonów komórkowych w czasie zajęć i przerw. Napisz rozprawkę, w której przedstawisz zalety i wady takiego rozwiązania.</p>
+    <div class="model" id="pr-model">
+      <p>In recent years, a growing number of schools have decided to ban students from using mobile phones during the school day. Although such a rule has clear advantages, it also has a number of drawbacks, which I would like to discuss in this essay. <span class="ann">[wstęp + teza: szkoły, zakaz, telefony, zalety i wady]</span></p>
+      <p>On the one hand, a ban on phones helps students focus on their lessons. Without constant notifications from social media, they are less likely to be distracted, and teachers do not have to waste time asking them to put their devices away. What is more, breaks become more sociable. Instead of staring at their screens, students talk to each other, play games or simply go outside, which may reduce the loneliness that many teenagers experience. <span class="ann">[element 1: 2 rozwinięte zalety]</span></p>
+      <p>On the other hand, a total ban may cause serious problems. Firstly, parents are often worried that they will not be able to contact their children in an emergency, for example when a lesson is cancelled or a child falls ill. Secondly, smartphones can be valuable learning tools. Students use them to look up unknown words, take photos of notes or join online quizzes, so banning them completely means giving up these opportunities. <span class="ann">[element 2: 2 rozwinięte wady]</span></p>
+      <p>All things considered, a ban on phones in schools brings both benefits and difficulties. Perhaps the best solution would be a compromise, such as allowing phones only for educational purposes, so that schools can enjoy the advantages of the rule while avoiding its downsides. <span class="ann">[zakończenie: wniosek innymi słowami + kompromis]</span></p>
+    </div>
+    <p class="small muted">Ok. 235 wyrazów, 4 akapity. Zakres B2: <i>a growing number of, are less likely to be distracted, put their devices away, staring at their screens, in an emergency, giving up these opportunities, all things considered</i>.</p>
+    <button class="btn ghost small" data-ask="#pr-model">Zapytaj AI</button>
+  </div>
+</section>
+
+<!-- ======================================================= PORADY › USTNY -->
+<section class="view" id="v-porady-ustny" hidden>
+  <h1>Jak przygotować ustny</h1>
+  <p class="lead">Jak przebiega egzamin ustny, jak ćwiczyć i jak rozwijać każdy element wypowiedzi.</p>
+  <p class="see">Zobacz też: <a href="#ustny">Ustny – zestawy</a> · <a href="#zwroty/u-zwroty">Zwroty na ustny</a> · <a href="#zasady/u-kryteria">Kryteria ustnego</a></p>
+  <p>Ok. 15 minut, 30 pkt, próg 9 pkt (30%). Jeden zestaw losowany na miejscu, bez czasu na przejrzenie całości. Nie da się wrócić do pominiętego zadania.</p>
+
+  <h2 id="u-przebieg">Przebieg</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Część</th><th>Czas</th><th>Co robisz</th><th>Klucz do punktów</th></tr></thead>
+    <tbody>
+      <tr><td><b>Rozmowa wstępna</b></td><td>ok. 2 min</td><td>odpowiadasz na kilka pytań o siebie (podróże, zakupy, kultura… – pytania zna tylko egzaminujący)</td><td>nie ma punktów za komunikację, ale <b>język już jest oceniany</b> – mów pełnymi zdaniami, z powodem</td></tr>
+      <tr><td><b>Zad. 1</b> rozmowa z odgrywaniem roli</td><td>maks. 4 min (ok. 30 s na przeczytanie, rozmowa ok. 3 min)</td><td>sytuacja po polsku + <b>4 kwestie</b>. <b>Ty zaczynasz.</b> Egzaminujący prosi o wyjaśnienia, grzecznie się nie zgadza, proponuje coś innego.</td><td>omów wszystkie 4 kwestie i każdą rozwiń; reaguj na sprzeciw (nowy argument albo kompromis)</td></tr>
+      <tr><td><b>Zad. 2</b> ilustracja + 3 pytania</td><td>maks. 3 min (opis ok. 1 min, pytania ok. 2 min)</td><td>opis zdjęcia: <b>miejsce, osoby, czynności</b>; potem 3 pytania (np. o zdjęcie, opinia, Twoje doświadczenie z przeszłości)</td><td>opis = 1 element, każde pytanie = 1 element; odpowiedzi nie jednym zdaniem</td></tr>
+      <tr><td><b>Zad. 3</b> materiał stymulujący + 2 pytania</td><td>maks. 5 min (ok. 1 min na przygotowanie)</td><td>wybierasz 1 z 2–3 ilustracji/plakatów i uzasadniasz, <b>wyjaśniasz, dlaczego odrzucasz pozostałe</b>, odpowiadasz na 2 pytania</td><td>wybór+uzasadnienie = 1, odrzucenie = 1, pytania = 2. <b>Bez odrzucenia tracisz cały element.</b></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="note"><p><b>Najważniejsza zasada:</b> każdy element rozwiń według wzoru <b>odpowiedź → powód → przykład</b> (2–3 zdania). Nie milknij: lepiej prościej, ale płynnie. Jeśli nie znasz słowa – opisz je (<i>it's a kind of…, the thing you use to…</i>).</p></div>
+  <h3 id="u-techniki">Drobne techniki, które dają punkty</h3>
+  <ul class="tips">
+    <li><b>Rozgrzej się przed wejściem:</b> 5 minut mów po angielsku do siebie (szeptem, w myślach) – język oceniają już od rozmowy wstępnej. <span class="src">[CKE – kryteria (zakres i poprawność za całą rozmowę); zdrowy rozsądek]</span></li>
+    <li><b>Pytanie o przeszłe doświadczenie = past simple</b> (<i>Last summer I went…</i>) – kalka czasu teraźniejszego to błąd w poprawności. <span class="src">[CKE – kryteria; zdrowy rozsądek]</span></li>
+    <li><b>Zad. 3: wybór + ok. 3 szczegóły uzasadnienia</b>, potem odrzucenie <b>obu</b> pozostałych opcji z powodem. <span class="src">[egzaminator/nauczyciel – vademecum ZST Śrem; CKE – kryteria]</span></li>
+    <li><b>O powtórzenie pytania możesz poprosić</b> (<i>Could you repeat the question, please?</i>), ale jeśli „czasami” potrzebujesz pomocy egzaminującego, tracisz 1 pkt za komunikację w danym zadaniu, a przy „znacznej” pomocy – 2 („bardzo rzadko” – bez straty). Lepiej poprosić raz niż odpowiedzieć nie na temat. <span class="src">[CKE – kryteria oceniania części ustnej]</span></li>
+    <li>Zadania robisz po kolei i <b>nie da się wrócić</b> do zakończonego; nie ma słowników ani innych pomocy. <span class="src">[CKE – Informacja o EM 2027, pkt 22.5.5]</span></li>
+  </ul>
+
+  <h2 id="u-trening">Jak trenować</h2>
+  <ul>
+    <li>Nagrywaj się telefonem, z minutnikiem (30 s / 3 min; opis 1 min + 2 min; 1 min / 4 min). Odsłuchaj: czy każdy z 12 elementów był <b>rozwinięty</b>?</li>
+    <li>Co 2 tygodnie z partnerem, który gra egzaminującego i <b>się nie zgadza</b> w zad. 1.</li>
+    <li>Pytania wstępne: przygotuj po 2–3 zdania na tematy z listy (podróże, zakupy, kultura) i 14 obszarów z podstawy (dom, szkoła, praca, rodzina, jedzenie, zakupy, podróże, kultura, sport, zdrowie, technika, przyroda, społeczeństwo).</li>
+    <li>Ramki przy <a href="#ustny">zestawach</a>: wpisz albo <b>podyktuj</b> (klawiatura telefonu → mikrofon), co byś powiedział, i skopiuj polecenie dla AI.</li>
+    <li><b>Dwa zestawy CKE to za mało.</b> Dołóż trzy zestawy wydawnictwa Macmillan (PDF): <a href="https://www.macmillan.pl/data/exams/files/Zestaw_1_Matura_Ustna_Macmillan.pdf" target="_blank" rel="noopener">zestaw 1</a> · <a href="https://www.macmillan.pl/data/exams/files/Zestaw_2_Matura_Ustna_Macmillan.pdf" target="_blank" rel="noopener">zestaw 2</a> · <a href="https://www.macmillan.pl/data/exams/files/Zestaw_3_Matura_Ustna_Macmillan.pdf" target="_blank" rel="noopener">zestaw 3</a>. <span class="src">[egzaminator/nauczyciel – Macmillan]</span></li>
+    <li><b>Obejrzyj cały przykładowy egzamin</b>, zanim zaczniesz nagrywać siebie – np. na kanałach <a href="https://www.youtube.com/@teachingenglishwithOxford" target="_blank" rel="noopener">Teaching English with Oxford</a> (pełny egzamin ustny) i <a href="https://www.youtube.com/@ellanguagestudio" target="_blank" rel="noopener">EL Language Studio</a> (próbny egzamin z analizą). <span class="src">[kanały sprawdzone; treści filmów nie weryfikowaliśmy]</span></li>
+    <li><b>Od stycznia nagrywaj się co tydzień</b> (najpierw pojedyncze zadania i zwroty, od lutego pełne zestawy); w parach zamieniajcie się rolami egzaminującego i zdającego. <span class="src">[egzaminator/nauczyciel – RMF24; zdrowy rozsądek]</span></li>
+  </ul>
+</section>
+
+<!-- ======================================================= PORADY › NAJCZĘSTSZE BŁĘDY -->
+<section class="view" id="v-bledy" hidden>
+  <h1>Najczęstsze błędy</h1>
+  <p class="lead">Błędy, które na maturze z angielskiego kosztują najwięcej – z raportów CKE i wydawnictw – i zeszyt błędów, który pomaga ich nie powtarzać.</p>
+  <p class="see">Zobacz też: <a href="#cwiczenia">Środki językowe i luki</a> · <a href="#pisanie-pp">Wypowiedź PP</a> · <a href="#pisanie-pr">Wypowiedź PR</a> · <a href="#zasady/z-straty">Automatyczne straty</a></p>
+  <h2 id="t-bledy">Najczęstsze błędy (z raportów CKE i wydawnictw)</h2>
+  <ul>
+    <li>Zaznaczanie odpowiedzi, bo usłyszało się z niej słowo; decydowanie przed końcem wypowiedzi.</li>
+    <li>Czytanie tekstu przed pytaniami.</li>
+    <li>Literówki w zadaniach otwartych; kalki czasów z polskiego (patrz <a href="#gramatyka/g-kalki">Kalki PP</a>).</li>
+    <li>Wypowiedź PP: podpunkt tylko „odniesiony”, nie rozwinięty; pół podpunktu dwuczłonowego; relacja bez czasu przeszłego.</li>
+    <li>Rozprawka PR: teza bez wszystkich słów kluczowych tematu; argumenty tylko wyliczone; sztampowe zakończenie.</li>
+    <li>Wkuwanie nowych reguł w ostatnim tygodniu i trening bez warunków egzaminacyjnych.</li>
+  </ul>
+
+  <h2 id="zeszyt">Zeszyt błędów – jak go prowadzić</h2>
+  <p>Najszybszy sposób na zadania otwarte. Każdy błąd z ćwiczeń i próbnych arkuszy zapisujesz w jednym miejscu (zeszyt, notatka w telefonie albo fiszki) w stałym formacie:</p>
+  <div class="tbl tight"><table>
+    <thead><tr><th>Moja odpowiedź</th><th>Poprawnie</th><th>Reguła</th><th>Źródło</th></tr></thead>
+    <tbody>
+      <tr><td class="wrong">is like to continue</td><td><b>is likely to continue</b></td><td>be likely to + bezokol. = prawdopodobnie</td><td>PR 2025, 9.2</td></tr>
+      <tr><td class="wrong">shortness</td><td><b>shortage</b></td><td>-age: brak czegoś (rzeczownik)</td><td>PR 2023, 8.1</td></tr>
+      <tr><td class="wrong">wishes she didn't accept</td><td><b>wishes she had accepted</b></td><td>wish + Past Perfect = żal o przeszłość</td><td>próbna</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>Zawsze nazwij regułę</b> – bez tego za tydzień zrobisz ten sam błąd w innym zdaniu.</li>
+    <li>Dziel na typy: <i>czasy, strona bierna, mowa zależna, słowotwórstwo, przyimki, pisownia, słownictwo, „słuchanie – precyzja”</i>. Po każdym arkuszu policz, który typ rośnie, i ćwicz go przez 2 tygodnie.</li>
+    <li><b>Raz w tygodniu</b> zasłoń kolumnę „Poprawnie” i przerób cały zeszyt od nowa. Co zrobisz dobrze 3 razy z rzędu – skreśl. Błąd, który zrobiłeś <b>drugi raz</b>, przenieś do fiszek Anki (zdanie z luką). <span class="src">[badania – Dunlosky i in. 2013; zdrowy rozsądek]</span></li>
+    <li>Przy słuchaniu zapisuj też <b>dlaczego</b> się pomyliłeś: „pułapka to samo słowo”, „zdecydowałem za wcześnie”, „nie znałem słowa X”.</li>
+    <li>W ostatnim tygodniu przed maturą zeszyt błędów to główny materiał do powtórki.</li>
+  </ul>
+
+  <p>Wróć do zadań: <a href="#cwiczenia">środki językowe i luki</a> · <a href="#pisanie-pp">wypowiedź PP</a> · <a href="#pisanie-pr">wypowiedź PR</a> · <a href="#ustny">ustny</a>.</p>
+</section>
+
+<!-- ======================================================= PORADY › JAK SIĘ UCZYĆ I STRES -->
+<section class="view" id="v-nauka" hidden>
+  <h1>Jak się uczyć i stres</h1>
+  <p class="lead">Jak uczyć się tak, żeby zostało w głowie (słownictwo, Anki, zeszyt błędów), jak (nie) używać AI, sen i nerwy, ostatnie dni przed 6–7 maja, poranek egzaminu i co zrobić, gdy na sali pojawi się pustka w głowie.</p>
+  <p class="see">Zobacz też: <a href="#start/tydzien">Plan grudzień → maj</a> · <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a> · <a href="#bledy/zeszyt">Zeszyt błędów</a></p>
+  <p class="small muted">Przy każdej radzie jest źródło w nawiasie: <b>[CKE]</b> – dokument CKE; <b>[badania]</b> – praca naukowa; <b>[egzaminator/nauczyciel]</b> – imiennie wskazany egzaminator, nauczyciel, psycholog albo wydawnictwo; <b>[uczniowie]</b> – rady maturzystów z forów (anegdota, niższa wiarygodność); <b>[zdrowy rozsądek]</b> – nasz wniosek bez osobnego źródła.</p>
+
+  <h2 id="nk-metoda">Metoda: sprawdzaj się zamiast czytać</h2>
+  <ul class="tips">
+    <li><b>Najlepiej działają dwie techniki:</b> <b>sprawdzanie się</b> (arkusze, fiszki, ćwiczenia z kluczem) i <b>rozkładanie powtórek w czasie</b> (wracasz do materiału po dniu, po tygodniu, po miesiącu). Podkreślanie i ponowne czytanie dają niewiele. <span class="src">[badania – Dunlosky i in. 2013, <i>Psychological Science in the Public Interest</i>]</span></li>
+    <li><b>Ucz się blokami:</b> ok. 25 min nauki + 5 min przerwy (albo najwyżej 45 min i krótka przerwa); w przerwie wstań, zmień pozycję, rusz się. <span class="src">[egzaminator/nauczyciel – E. Opalko, psycholog (RMF24); dr A. Mościcka-Teske, SWPS; CKE – poradnik „Stres egzaminacyjny” (M. Majorczyk): optymalnie do 45 min]</span></li>
+    <li><b>Plan na tydzień, ale bez perfekcjonizmu:</b> jeden zawalony dzień to nie porażka – wróć do planu następnego dnia. Gdy nie możesz zacząć, wyznacz sobie krótki, określony czas na zadanie albo zrób tylko jedną małą rzecz na start. <span class="src">[egzaminator/nauczyciel – dr A. Mościcka-Teske, SWPS; CKE – poradnik „Stres egzaminacyjny”]</span></li>
+    <li><b>Zeszyt błędów</b> po każdym arkuszu: moja odpowiedź → poprawnie → reguła → źródło; raz w tygodniu sprawdzaj się z całości. <a href="#bledy/zeszyt">Jak go prowadzić</a>. <span class="src">[badania – Dunlosky i in. 2013; zdrowy rozsądek]</span></li>
+    <li><b>Ucz się czasem z kimś</b> – na angielskim przede wszystkim ustny w parach (jedna osoba gra egzaminującego). Grupa pomaga też utrzymać nawyk. <span class="src">[egzaminator/nauczyciel – SWPS; RMF24]</span></li>
+    <li><b>Bez rozpraszaczy:</b> telefon w innym pokoju (nagranie puść z komputera), na biurku tylko materiały do jednego przedmiotu. <span class="src">[CKE – poradnik „Stres egzaminacyjny”]</span></li>
+  </ul>
+
+  <h2 id="nk-przedmiot">Na angielskim w praktyce: słownictwo i Anki</h2>
+  <ul class="tips">
+    <li><b>Codziennie 15–20 min Anki</b> (<a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">apps.ankiweb.net</a>, darmowe na komputer i Androida) – program sam rozkłada powtórki: trudne karty pokazuje częściej, łatwe rzadziej. Gotowych talii „pod maturę” nie sprawdzaliśmy – lepiej zbuduj własną. <span class="src">[badania – Dunlosky i in. 2013 (rozłożone powtórki); zdrowy rozsądek]</span></li>
+    <li><b>Słówka w całych zdaniach i kolokacjach</b>, nie pojedynczo: przód <i>We had to ___ the meeting because the boss was ill. (przełożyć)</i>, tył <i>put off</i>. Tak samo ćwiczysz formę, przyimek i kontekst – a tego wymagają luki i transformacje. <span class="src">[CKE – sprawozdanie EN 2026, wnioski (odpowiedź dopasowana do kontekstu i struktury zdania); zdrowy rozsądek]</span></li>
+    <li><b>Blokami tematycznymi z podstawy programowej</b> (człowiek, miejsce zamieszkania, edukacja, praca, życie prywatne, żywienie, zakupy i usługi, podróżowanie, kultura, sport, zdrowie, nauka i technika, świat przyrody, życie społeczne) – jeden blok na 1–2 tygodnie. Nie pomijaj „egzotycznych” działów: życie społeczne, przyroda, nauka i technika. <span class="src">[CKE – informator (wymagania I.1–I.14); zdrowy rozsądek]</span></li>
+    <li><b>Do talii dopisuj błędy z zeszytu</b>, które zrobiłeś dwa razy, i reakcje z minidialogów (zad. 8 PP). <span class="src">[zdrowy rozsądek]</span></li>
+    <li>Dlaczego słownictwo jest priorytetem: środki językowe to najsłabszy dział (PP 73%, PR 64% w 2026), a CKE pisze, że „ograniczona znajomość słownictwa oraz struktur gramatycznych” obniża też wynik ze słuchania, czytania i wypracowania. <span class="src">[CKE – sprawozdanie EN 2026, wnioski]</span></li>
+    <li><b>Codziennie 15–20 min słuchania z transkrypcją</b> (BBC <i>6 Minute English</i>, nagrania CKE): najpierw bez tekstu, potem z tekstem – zaznacz, czego nie wyłapałeś. Raz w tygodniu dyktando liczb, dat i nazw własnych. <span class="src">[zdrowy rozsądek; CKE – zasady oceniania (pisownia w lukach)]</span></li>
+    <li><b>Aktywne czytanie:</b> przy każdym tekście uzasadniaj odpowiedź fragmentem i mów, dlaczego inne opcje odpadają; poza arkuszami czytaj autentyczne teksty. <span class="src">[CKE – sprawozdanie EN 2026, wnioski; egzaminator/nauczyciel – Macmillan 2026]</span></li>
+  </ul>
+
+  <h2 id="nk-ai">AI: tylko do sprawdzania własnej pracy</h2>
+  <ul class="tips">
+    <li><b>Wklejaj swój tekst razem z oficjalnymi kryteriami CKE</b> – ramki „Sprawdź z AI” przy tematach PP i PR robią to za ciebie. Ocenę traktuj jako wskazówkę; co kilka tygodni daj tekst nauczycielowi. <span class="src">[uczniowie – r/PolskaNaLuzie; zdrowy rozsądek]</span></li>
+    <li><b>Nie ucz się na pamięć wypracowań wygenerowanych przez AI ani gotowców z internetu.</b> Wypowiedź odtworzona z podręcznika lub innego źródła dostaje 0 pkt w każdym kryterium, a praca napisana niesamodzielnie to powód do unieważnienia części pisemnej. Wyuczone fragmenty niezwiązane z tematem egzaminator otacza kołem i nie liczy. Ucz się <b>zwrotów</b>, nie całych tekstów. <span class="src">[CKE – informator EN, uwagi dodatkowe do oceny wypowiedzi pisemnej, pkt 1–3]</span></li>
+  </ul>
+
+  <h2 id="nk-zdrowie">Sen, ruch, jedzenie, pomoc</h2>
+  <ul class="tips">
+    <li><b>Sen utrwala to, czego uczyłeś się w ciągu dnia</b> – niewyspany gorzej się skupiasz i zapamiętujesz. Nie zarywaj nocy, szczególnie przed egzaminem. <span class="src">[CKE – poradnik „Stres egzaminacyjny” (M. Majorczyk)]</span></li>
+    <li><b>Codziennie choć 30 minut ruchu</b>, regularne posiłki, woda; każdego dnia chwila na coś przyjemnego. <span class="src">[CKE – poradnik „Stres egzaminacyjny”]</span></li>
+    <li>Udawanie, że „w ogóle się nie stresuję”, i odkładanie nauki może skończyć się lawiną napięcia pod koniec – lepiej mały krok codziennie. <span class="src">[egzaminator/nauczyciel – SWPS]</span></li>
+    <li><b>Panika, bezsenność, „wszystko wylatuje z głowy”</b> – to sygnał, żeby odpocząć i porozmawiać z psychologiem lub pedagogiem szkolnym. Prośba o pomoc to dobra strategia, nie słabość. <span class="src">[egzaminator/nauczyciel – SWPS; CKE – poradnik „Stres egzaminacyjny”]</span></li>
+    <li>CKE ma bezpłatne materiały o stresie egzaminacyjnym: poradnik i „narzędziownik” z ćwiczeniami (oddech, relaksacja, kwestionariusz poziomu stresu) – <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/materialy-dodatkowe/stres-egzaminacyjny-materialy-dla-uczniow-rodzicow-i-nauczycieli/" target="_blank" rel="noopener">cke.gov.pl → materiały dodatkowe → stres egzaminacyjny</a>. <span class="src">[CKE]</span></li>
+  </ul>
+
+  <h2 id="nk-ostatnie">Ostatnie dni i poranek egzaminu</h2>
+  <ul class="tips">
+    <li><b>Generalna próba 29–30 kwietnia</b> (PP i PR dzień po dniu) to ostatni duży trening. Majówkę 1–3 maja przeznacz na odpoczynek – 4 maja jest polski, 5 maja matematyka, a angielski 6 i 7 maja. Nauka „do ostatniej chwili” przy silnym napięciu niewiele daje. <span class="src">[egzaminator/nauczyciel – E. Opalko (RMF24); zdrowy rozsądek]</span></li>
+    <li><b>Ostatni tydzień bez nowego materiału:</b> zeszyt błędów, „trudne” fiszki, szablony i bank zwrotów, jeden zestaw ustny na głos. <span class="src">[egzaminator/nauczyciel – E. Opalko, I. Kasperek]</span></li>
+    <li><b>Dzień przed:</b> spacer, coś lekkiego do obejrzenia, wcześniej spać. Nie jedz nic, czego wcześniej nie jadłeś; nie bierz „wspomagaczy pamięci” ani syropów na etanolu. Odetnij się od mediów społecznościowych i „przecieków”. Przygotuj dokument, 2–3 czarne długopisy, wodę (<a href="#dzien-egzaminu/dz-zabrac">lista</a>). <span class="src">[egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li><b>Po PP (6 maja) nie sprawdzaj odpowiedzi w internecie</b> – nic już nie zmienisz, a możesz się tylko zdenerwować przed PR. Odpocznij, wieczorem ok. 20 min zwrotów do wypracowania PR i sen. To twój trzeci egzamin w cztery dni. <span class="src">[zdrowy rozsądek; egzaminator/nauczyciel – E. Opalko (bez nauki do ostatniej chwili), I. Kasperek (odcięcie od mediów)]</span></li>
+    <li>Przed snem ćwiczenie oddechowe, np. oddychanie przeponą albo 4-7-8. <span class="src">[CKE – „Narzędziownik”, ćwiczenia oddechowe nr 3 i 7]</span></li>
+    <li><b>Rano:</b> dobre, znane śniadanie; oddychanie przeponą; myśl o „zebraniu się”, nie o strachu; ta sama, znana droga do szkoły. Po drodze kilka minut mów albo myśl po angielsku – rozgrzewka przed słuchaniem. <span class="src">[egzaminator/nauczyciel – E. Opalko; I. Kasperek; zdrowy rozsądek]</span></li>
+    <li>Kawa w zwykłej dla ciebie ilości, bez energetyków i bez „dopalania się” przed wejściem. <span class="src">[zdrowy rozsądek – wypowiedzi psychologa o kofeinie nie udało się zweryfikować u źródła]</span></li>
+    <li><b>Najwięcej stresu jest w pierwszych minutach egzaminu</b> i przed pierwszym egzaminem sesji – angielski masz już trzeci i czwarty, po polskim i matematyce. <span class="src">[CKE – poradnik „Stres egzaminacyjny”: najwyższy lęk na początku egzaminu; uczniowie – r/Polska]</span></li>
+    <li><b>Ustny</b> (dzień ustala szkoła, 6–31 maja): dzień wcześniej jeden zestaw na głos i bank zwrotów; wyśpij się. Zdawalność w 2026 r.: 98,8%. <span class="src">[CKE – informacja o wynikach 2026]</span></li>
+  </ul>
+
+  <h2 id="nk-sala">Pustka w głowie na sali</h2>
+  <ul class="tips">
+    <li><b>Przekieruj uwagę na coś prostego:</b> policz coś (np. słowa w poleceniu), zrób „skan ciała” od stóp do głowy, poklep się naprzemiennie po udach. Przećwicz to wcześniej, w domu. <span class="src">[egzaminator/nauczyciel – dr A. Mościcka-Teske, SWPS]</span></li>
+    <li><b>Oddech „1-2-3 / 4-5-6-7”:</b> w myślach „1, 2, 3” – wdech nosem; „4, 5, 6, 7” – wydech nosem; kilka razy, aż złapiesz wolny rytm. To ćwiczenie z narzędziownika CKE, które można robić na sali – na angielskim np. w przerwie przed kolejnym nagraniem. <span class="src">[CKE – „Narzędziownik”, ćwiczenie oddechowe nr 5]</span></li>
+    <li><b>Zamień czarną myśl na polecenie:</b> „Nie mogę sobie nic przypomnieć” → „Zwolnij, przypomnij sobie, co możesz; jeśli nic – przejdź do następnego zadania”. „Zaczyna mi brakować czasu” → „Czas płynie jak zwykle, rób po kolei to, co możesz”. <span class="src">[CKE – poradnik „Stres egzaminacyjny”, tabela 2 (technika „STOP”)]</span></li>
+    <li><b>W słuchaniu:</b> umknęło ci jedno zadanie? Zaznacz najbardziej prawdopodobną odpowiedź i od razu czytaj kolejne polecenie – nagranie nie poczeka. <a href="#technika/t-sluch">Technika słuchania</a>. <span class="src">[zdrowy rozsądek]</span></li>
+    <li><b>Na ustnym:</b> zamiast milczeć – zwrot na zyskanie czasu (<i>Let me think for a moment…</i>), potem prościej, ale płynnie. <a href="#zwroty/u-zwroty">Zwroty</a>.</li>
+  </ul>
+  <p class="small muted">Źródła: Dunlosky J. i in. (2013), <a href="https://www.psychologicalscience.org/publications/journals/pspi/learning-techniques.html" target="_blank" rel="noopener">Improving Students' Learning With Effective Learning Techniques</a>; CKE – <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/materialy-dodatkowe/stres-egzaminacyjny-materialy-dla-uczniow-rodzicow-i-nauczycieli/" target="_blank" rel="noopener">Stres egzaminacyjny: poradnik i narzędziownik dla ósmoklasistów i maturzystów</a> (oprac. dr M. Majorczyk); CKE – sprawozdanie z egzaminu maturalnego z języka angielskiego 2026 (wnioski); informator CKE o egzaminie z języka angielskiego; E. Opalko – <a href="https://www.rmf24.pl/fakty/news-jak-sie-odstresowac-tuz-przed-matura-ekspertka-zdradza-sposo,nId,7951106" target="_blank" rel="noopener">RMF24</a>; dr A. Mościcka-Teske – <a href="https://www.swps.pl/images/MATURA/notatki-2024-2025/Jak-nie-panikowac-na-100-dni-przed-matura-Uniwersytet-SWPS.pdf" target="_blank" rel="noopener">SWPS, „Jak nie panikować na 100 dni przed maturą”</a>; I. Kasperek – <a href="https://www.ansleszno.pl/DATA/Podcast%20I.%20Kasperek.pdf" target="_blank" rel="noopener">podcast ANS Leszno (transkrypcja)</a>.</p>
+</section>
+
+<!-- ======================================================= ŚCIĄGI › GRAMATYKA -->
+<section class="view" id="v-gramatyka" hidden>
+  <h1>Gramatyka, która wraca na maturze</h1>
+  <p class="lead">Krótko i tylko to, co sprawdzają zadania otwarte PP (zad. 10–11) i PR (zad. 7–9). Pod każdym tematem jest zestaw zadań z prawdziwych arkuszy CKE, które go sprawdzają – z oficjalnym kluczem.</p>
+  <p class="see">Zobacz też: <a href="#cwiczenia">Środki językowe i luki</a> · <a href="#technika/t-srodki">Technika: środki językowe</a> · <a href="#zasady/karta">Pisownia w zadaniach otwartych</a></p>
+  <p>Strona bierna jest na PR <b>co roku</b>, modalne z <i>have done</i>, tryby nierzeczywiste (<i>wish, would rather</i>, 2. tryb) i czasownik + przyimek + <i>-ing</i> – w 3 z 4 lat. Zacznij od nich.</p>
+  <p class="progress">Ukończone tematy: <span data-progress="ang:gram:"></span></p>
+
+  <details id="g-passive">
+    <summary>Strona bierna (passive) we wszystkich czasach <span class="meta">PR co roku</span></summary>
+    <div class="body"><div id="g-passive-txt">
+      <p><b>Budowa:</b> <i>be</i> w odpowiednim czasie + <b>III forma</b> czasownika. Czas zdania pokazuje tylko <i>be</i>. Wykonawcę (jeśli ważny) dodajesz przez <i>by</i>.</p>
+      <div class="tbl tight"><table>
+        <thead><tr><th>Czas</th><th>Strona czynna</th><th>Strona bierna</th></tr></thead>
+        <tbody>
+          <tr><td>Present Simple</td><td>They clean it.</td><td>It <b>is cleaned</b>.</td></tr>
+          <tr><td>Present Continuous</td><td>They are cleaning it.</td><td>It <b>is being cleaned</b>.</td></tr>
+          <tr><td>Past Simple</td><td>They cleaned it.</td><td>It <b>was cleaned</b>.</td></tr>
+          <tr><td>Past Continuous</td><td>They were cleaning it.</td><td>It <b>was being cleaned</b>.</td></tr>
+          <tr><td>Present Perfect</td><td>They have cleaned it.</td><td>It <b>has been cleaned</b>.</td></tr>
+          <tr><td>Past Perfect</td><td>They had cleaned it.</td><td>It <b>had been cleaned</b>.</td></tr>
+          <tr><td>Future Simple</td><td>They will clean it.</td><td>It <b>will be cleaned</b>.</td></tr>
+          <tr><td>be going to</td><td>They are going to clean it.</td><td>It <b>is going to be cleaned</b>.</td></tr>
+          <tr><td>modalne</td><td>They must/can/should clean it.</td><td>It <b>must/can/should be cleaned</b>.</td></tr>
+          <tr><td>modalne + perfect</td><td>They should have cleaned it.</td><td>It <b>should have been cleaned</b>.</td></tr>
+          <tr><td>bezokolicznik / -ing</td><td>I want them to clean it. / I hate them cleaning it.</td><td>I want it <b>to be cleaned</b>. / I hate <b>being told</b> what to do.</td></tr>
+        </tbody>
+      </table></div>
+      <ul>
+        <li><b>Czasownik z przyimkiem</b> – przyimek zostaje przy czasowniku: <i>Nobody informed us of the change.</i> → <i>We <b>weren't informed of</b> the change.</i> <span class="muted">(PR 2025, zad. 9.1)</span></li>
+        <li><b>Konstrukcja osobowa:</b> <i>People say that he is rich.</i> → <i>He <b>is said to be</b> rich.</i> / <i>It <b>is said that</b> he is rich.</i> Przeszłość: <i>He is believed <b>to have left</b>.</i></li>
+        <li>Z matur: <i>The concert <b>was held</b> later</i> (hold – held – held, PR 2023), <i>Dinner <b>was being served</b></i> (PR 2026), <i>tests <b>are carried out</b></i> (PR 2023), <i>it <b>is done</b></i> (PR 2024), <i>it <b>was brought</b></i> (PR 2025).</li>
+        <li>Najczęstszy błąd: zła III forma (<span class="wrong">holded</span>, <span class="wrong">brang</span>). Powtórz tabelę czasowników nieregularnych.</li>
+      </ul>
+    </div>
+    <div class="drillhost" data-gtag="passive"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:passive"> Opanowane</label><button class="btn ghost small" data-ask="#g-passive-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-modal">
+    <summary>Modalne z <i>have done</i> (must/should/could/would have) <span class="meta">PR 3/4 lata</span></summary>
+    <div class="body"><div id="g-modal-txt">
+      <p><b>Budowa:</b> czasownik modalny + <b>have</b> + III forma. Zawsze mówi o <b>przeszłości</b>. <i>Have</i> nigdy nie zmienia się na <i>has/had</i>.</p>
+      <div class="tbl tight"><table>
+        <thead><tr><th>Forma</th><th>Znaczenie</th><th>Przykład</th></tr></thead>
+        <tbody>
+          <tr><td><b>must have done</b></td><td>na pewno (wniosek o przeszłości)</td><td>The streets are wet. It <b>must have rained</b>.</td></tr>
+          <tr><td><b>can't / couldn't have done</b></td><td>na pewno nie, niemożliwe</td><td>She <b>can't have seen</b> me – she was in Paris.</td></tr>
+          <tr><td><b>may / might / could have done</b></td><td>możliwe, że</td><td>He <b>might have missed</b> the bus.</td></tr>
+          <tr><td><b>should have done</b></td><td>powinien był (a nie zrobił) – krytyka, żal</td><td>You <b>should have taken</b> an umbrella. (PR 2024)</td></tr>
+          <tr><td><b>shouldn't have done</b></td><td>nie powinien był (a zrobił)</td><td>I <b>shouldn't have eaten</b> so much.</td></tr>
+          <tr><td><b>could have done</b></td><td>mógł (miał możliwość), ale nie zrobił</td><td>You <b>could have told</b> me!</td></tr>
+          <tr><td><b>would have done</b></td><td>zrobiłby (3. tryb warunkowy)</td><td>I <b>would have come</b> if you had asked.</td></tr>
+          <tr><td><b>needn't have done</b></td><td>niepotrzebnie zrobił</td><td>You <b>needn't have bought</b> milk – we have some.</td></tr>
+        </tbody>
+      </table></div>
+      <ul>
+        <li>Typowa transformacja: <i>I'm sure he left early.</i> → <i>He <b>must have left</b> early.</i> (PR 2026); <i>It was a mistake not to mention it.</i> → <i>I <b>should have mentioned</b> it.</i> (PR 2023).</li>
+        <li><i>Didn't need to do</i> = nie musiał (i pewnie nie zrobił) vs <i>needn't have done</i> = zrobił, choć nie musiał.</li>
+      </ul>
+    </div>
+    <div class="drillhost" data-gtag="modal-perfect"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:modal"> Opanowane</label><button class="btn ghost small" data-ask="#g-modal-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-cond">
+    <summary>Tryby warunkowe 0–3 i mieszane <span class="meta">PR 2023, 2025</span></summary>
+    <div class="body"><div id="g-cond-txt">
+      <div class="tbl tight"><table>
+        <thead><tr><th>Typ</th><th>if …</th><th>wynik</th><th>Kiedy</th></tr></thead>
+        <tbody>
+          <tr><td><b>0</b></td><td>Present Simple</td><td>Present Simple</td><td>prawdy ogólne: <i>If you heat ice, it melts.</i></td></tr>
+          <tr><td><b>1</b></td><td>Present Simple</td><td>will + bezokol.</td><td>realna przyszłość: <i>If it rains, we'll stay home.</i></td></tr>
+          <tr><td><b>2</b></td><td>Past Simple</td><td>would + bezokol.</td><td>nierealne teraz: <i>If I had more time, I would learn Spanish.</i></td></tr>
+          <tr><td><b>3</b></td><td>Past Perfect</td><td>would have + III f.</td><td>nierealne w przeszłości: <i>If I had known, I would have helped.</i></td></tr>
+          <tr><td><b>mieszany</b></td><td>Past Perfect</td><td>would + bezokol.</td><td>przeszłość → skutek teraz: <i>If I had studied medicine, I would be a doctor now.</i></td></tr>
+          <tr><td><b>mieszany</b></td><td>Past Simple</td><td>would have + III f.</td><td>cecha stała → skutek w przeszłości: <i>If I weren't so shy, I would have spoken to her.</i></td></tr>
+        </tbody>
+      </table></div>
+      <ul>
+        <li><b>Nigdy <i>will/would</i> w części z <i>if</i></b> (wyjątek: grzeczna prośba <i>If you would wait…</i>).</li>
+        <li><b>If I were you</b> – rada; w 2. trybie <i>were</i> dla wszystkich osób (<i>was</i> jest potoczne).</li>
+        <li><b>unless</b> = if … not: <i>You won't pass <b>unless</b> you study.</i> (PR 2023, zad. 7). <b>provided / providing / as long as</b> = pod warunkiem że. <b>in case</b> = na wypadek gdyby (to nie <i>if</i>!).</li>
+        <li>Z matur: <i>If I had any doubts…</i> (PR 2023), <i>…he would deal with the problem</i> (PR 2025), <i>it would have made…</i> (PR 2026, zad. 7).</li>
+        <li>Inwersja zamiast <i>if</i> (PR): <i><b>Had I known</b>, I would have…</i> / <i><b>Should you need</b> help, call me.</i> / <i><b>Were I</b> you…</i></li>
+      </ul>
+    </div>
+    <div class="drillhost" data-gtag="conditionals"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:cond"> Opanowane</label><button class="btn ghost small" data-ask="#g-cond-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-wish">
+    <summary><i>wish / if only / would rather / it's time</i> <span class="meta">PR 2026, grudzień 2024</span></summary>
+    <div class="body"><div id="g-wish-txt">
+      <div class="tbl tight"><table>
+        <thead><tr><th>Forma</th><th>Znaczenie</th><th>Przykład</th></tr></thead>
+        <tbody>
+          <tr><td><b>wish / if only + Past Simple</b></td><td>żal dotyczący <b>teraźniejszości</b></td><td>I <b>wish</b> I <b>had</b> a car. (nie mam) / I wish I <b>were</b> taller.</td></tr>
+          <tr><td><b>wish / if only + Past Perfect</b></td><td>żal dotyczący <b>przeszłości</b></td><td>I <b>wish</b> I <b>had bought</b> a ticket. (nie kupiłem) – PR grudzień 2024</td></tr>
+          <tr><td><b>wish + would</b></td><td>irytacja, chcę, żeby ktoś <b>inny</b> się zmienił</td><td>I <b>wish</b> you <b>would stop</b> talking.</td></tr>
+          <tr><td><b>wish + could</b></td><td>żal, że nie umiem / nie mogę</td><td>I <b>wish</b> I <b>could</b> swim.</td></tr>
+          <tr><td><b>would rather + bezokolicznik</b></td><td>wolę (ten sam podmiot)</td><td>I<b>'d rather stay</b> at home.</td></tr>
+          <tr><td><b>would rather + osoba + Past Simple</b></td><td>wolałbym, żeby <b>ktoś inny</b>…</td><td>I<b>'d rather you sent</b> it by e-mail. – PR 2026 (31% poprawnych)</td></tr>
+          <tr><td><b>it's (high) time + osoba + Past Simple</b></td><td>najwyższy czas, żeby</td><td><b>It's time</b> we <b>left</b>. / <b>It's time to leave.</b></td></tr>
+        </tbody>
+      </table></div>
+      <ul>
+        <li>Typowa transformacja: <i>It's a pity I didn't accept the offer.</i> → <i>I wish I <b>had accepted</b> the offer.</i> (Błąd z próbnej matury: <span class="wrong">wishes she didn't accept</span>.) Przesuwasz czas „o jeden w tył”: teraźniejszość → Past Simple, przeszłość → Past Perfect.</li>
+        <li>Po <i>wish</i> nie używasz <i>will</i>.</li>
+      </ul>
+    </div>
+    <div class="drillhost" data-gtag="wish"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:wish"> Opanowane</label><button class="btn ghost small" data-ask="#g-wish-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-reported">
+    <summary>Mowa zależna i czasowniki relacjonujące (assure, suggest, deny…) <span class="meta">PR 2026, grudzień 2024, PP</span></summary>
+    <div class="body"><div id="g-reported-txt">
+      <p><b>Przesunięcie czasów</b> (gdy czasownik wprowadzający jest w przeszłości, np. <i>said, told</i>):</p>
+      <div class="tbl tight"><table>
+        <thead><tr><th>Mowa niezależna</th><th>Mowa zależna</th></tr></thead>
+        <tbody>
+          <tr><td>Present Simple: "I <b>like</b> it."</td><td>He said (that) he <b>liked</b> it.</td></tr>
+          <tr><td>Present Continuous: "I'<b>m working</b>."</td><td>…he <b>was working</b>.</td></tr>
+          <tr><td>Past Simple / Present Perfect: "I <b>saw</b> / I'<b>ve seen</b> it."</td><td>…he <b>had seen</b> it.</td></tr>
+          <tr><td>will / can / may: "I'<b>ll</b> help."</td><td>…he <b>would</b> help. / could / might</td></tr>
+          <tr><td>today, tomorrow, yesterday, here, this</td><td>that day, the next day / the following day, the day before, there, that</td></tr>
+        </tbody>
+      </table></div>
+      <ul>
+        <li><b>Pytania</b> – szyk zdania oznajmującego, bez <i>do/does/did</i>: "Where do you live?" → She asked me <b>where I lived</b>. "Are you ready?" → She asked <b>if/whether I was</b> ready.</li>
+        <li><b>Polecenia / prośby</b>: <i>told / asked sb <b>(not) to do</b></i>: He told me <b>not to touch</b> it.</li>
+        <li><b>say</b> sth (to sb) vs <b>tell sb</b> sth – <i>tell</i> zawsze z osobą.</li>
+      </ul>
+      <p><b>Czasowniki relacjonujące – składnia, którą trzeba znać na pamięć:</b></p>
+      <div class="tbl tight"><table>
+        <thead><tr><th>Wzór</th><th>Czasowniki</th><th>Przykład</th></tr></thead>
+        <tbody>
+          <tr><td>+ to do</td><td>offer, promise, refuse, agree, threaten, decide</td><td>She <b>offered to help</b> me. (PR grudzień 2024) / He <b>promised to repair</b> it. (PP 2025)</td></tr>
+          <tr><td>+ sb + to do</td><td>tell, ask, advise, warn, remind, encourage, persuade, order, invite</td><td>She <b>reminded me to call</b>. / He <b>warned us not to go</b>.</td></tr>
+          <tr><td>+ -ing</td><td>deny, admit, suggest, recommend, mention</td><td>He <b>denied taking</b> the money. / She <b>suggested going</b> by train.</td></tr>
+          <tr><td>+ przyimek + -ing</td><td>apologise for, insist on, admit to, object to</td><td>He <b>apologised for being</b> late. / She <b>insisted on paying</b>.</td></tr>
+          <tr><td>+ sb + przyimek + -ing</td><td>accuse sb of, blame sb for, congratulate sb on, thank sb for, prevent sb from</td><td>They <b>accused John of entering</b>… (PR 2026)</td></tr>
+          <tr><td>+ (sb) + that</td><td><b>assure sb</b>, explain, complain, admit, deny, insist, promise, suggest</td><td>He <b>assured me (that) he would help</b>. (nie: <span class="wrong">assured me to help</span>)</td></tr>
+          <tr><td>suggest that sb (should) do</td><td>suggest, recommend, insist</td><td>She suggested <b>that we (should) take</b> a taxi. (nie: <span class="wrong">suggested us to take</span>)</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="drillhost" data-gtag="reported"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:reported"> Opanowane</label><button class="btn ghost small" data-ask="#g-reported-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-have">
+    <summary><i>have something done</i> <span class="meta">transformacje</span></summary>
+    <div class="body"><div id="g-have-txt">
+      <p><b>have / get + rzecz + III forma</b> – ktoś zrobił coś <b>dla nas</b> (zwykle za pieniądze), albo coś złego nam się przydarzyło.</p>
+      <ul>
+        <li><i>A hairdresser cut my hair.</i> → <i>I <b>had my hair cut</b>.</i></li>
+        <li><i>Someone is repairing our roof.</i> → <i>We <b>are having our roof repaired</b>.</i></li>
+        <li><i>You should ask someone to check your eyes.</i> → <i>You should <b>have your eyes checked</b>.</i></li>
+        <li><i>Somebody stole his bike.</i> → <i>He <b>had his bike stolen</b>.</i></li>
+      </ul>
+      <p>Czas pokazuje <i>have</i> (<i>had, has had, will have, is having</i>). Kolejność: <i>have + <b>rzecz</b> + III forma</i>, nie <span class="wrong">I had cut my hair</span> (to znaczy „sam ściąłem”).</p>
+    </div>
+    <div class="drillhost" data-gtag="have-done"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:have"> Opanowane</label><button class="btn ghost small" data-ask="#g-have-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-likely">
+    <summary><i>be likely to</i>, <i>be bound to</i>, <i>find it hard to</i> <span class="meta">PR 2023, 2025</span></summary>
+    <div class="body"><div id="g-likely-txt">
+      <ul>
+        <li><b>be likely to do</b> = prawdopodobnie (coś się stanie): <i>Prices <b>are likely to rise</b>.</i> = <i>It is likely that prices will rise.</i> Przeczenie: <i>is unlikely to</i>. W 2025 r. tylko 29% wpisało poprawnie <i>is likely to continue</i> – błąd <span class="wrong">is like to</span>.</li>
+        <li><b>be bound to / be sure to / be certain to do</b> = na pewno: <i>She's <b>bound to</b> win.</i></li>
+        <li><b>find it + przymiotnik + to do</b>: <i>She <b>finds it hard to get</b> up early.</i> (PR 2023) – <i>it</i> jest obowiązkowe.</li>
+        <li><b>be supposed to</b> = mieć (coś zrobić wg planu/zasad); <b>be about to</b> = właśnie mieć zamiar.</li>
+        <li><b>There is no point in -ing / It's not worth -ing / It's no use -ing</b> – nie warto.</li>
+      </ul>
+    </div>
+    <div class="drillhost" data-gtag="likely"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:likely"> Opanowane</label><button class="btn ghost small" data-ask="#g-likely-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-gerund">
+    <summary>Gerund czy bezokolicznik (-ing / to do) <span class="meta">PP i PR co roku</span></summary>
+    <div class="body"><div id="g-gerund-txt">
+      <div class="tbl tight"><table>
+        <thead><tr><th>Po czym</th><th>Forma</th><th>Przykłady</th></tr></thead>
+        <tbody>
+          <tr><td><b>po każdym przyimku</b></td><td>-ing</td><td>involved <b>in organizing</b> (PR 2024), interested in, good at, instead of, before/after, <b>look forward to seeing</b>, be used to doing</td></tr>
+          <tr><td>enjoy, avoid, mind, deny, suggest, consider, finish, keep, miss, practise, risk, imagine, can't help, can't stand, give up, it's worth</td><td>-ing</td><td>Would you <b>mind opening</b> the window? I <b>don't mind waiting</b>.</td></tr>
+          <tr><td>decide, agree, refuse, offer, promise, manage, afford, hope, plan, seem, tend, want, would like, learn, expect</td><td>to do</td><td>We <b>managed to find</b> a hotel.</td></tr>
+          <tr><td>ask, tell, want, allow, persuade, encourage, remind, warn, expect + osoba</td><td>sb to do</td><td>My parents <b>allowed me to go</b>.</td></tr>
+          <tr><td>make, let, modalne (can, must, should…), had better, would rather</td><td>bezokolicznik bez to</td><td>They <b>made us wait</b>. <b>Let me know</b>. (nie: <span class="wrong">let's know</span>)</td></tr>
+          <tr><td>przymiotnik</td><td>to do</td><td>It's <b>easy to use</b>. I was <b>happy to help</b>.</td></tr>
+        </tbody>
+      </table></div>
+      <p><b>Zmiana znaczenia:</b></p>
+      <ul>
+        <li><b>stop doing</b> = przestać robić / <b>stop to do</b> = zatrzymać się, żeby coś zrobić;</li>
+        <li><b>remember / forget doing</b> = pamiętać, że się zrobiło / <b>remember / forget to do</b> = pamiętać, żeby zrobić;</li>
+        <li><b>try doing</b> = spróbować (eksperyment) / <b>try to do</b> = starać się;</li>
+        <li><b>regret doing</b> = żałować, że się zrobiło / <b>regret to inform</b> = z przykrością informować.</li>
+      </ul>
+      <p>Imiesłów na początku zdania (PR 2026, zad. 7): <i><b>Seeing</b> the crowd, she…</i> = Kiedy zobaczyła… ; <i><b>Having eaten</b>, we left.</i> = Po zjedzeniu…</p>
+    </div>
+    <div class="drillhost" data-gtag="gerund-inf"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:gerund"> Opanowane</label><button class="btn ghost small" data-ask="#g-gerund-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-used">
+    <summary><i>used to</i> / <i>be used to</i> / <i>get used to</i> / <i>would</i></summary>
+    <div class="body"><div id="g-used-txt">
+      <ul>
+        <li><b>used to + bezokolicznik</b> = kiedyś (regularnie / stan), teraz już nie: <i>I <b>used to live</b> in Gdańsk.</i> Przeczenie i pytanie: <i>I <b>didn't use to</b> like it. <b>Did</b> you <b>use to</b>…?</i></li>
+        <li><b>would + bezokolicznik</b> = powtarzające się czynności w przeszłości (nie stany!): <i>Every summer we <b>would go</b> to the lake.</i> Ale: <span class="wrong">I would live in Gdańsk</span> → <i>I used to live</i>.</li>
+        <li><b>be used to + -ing / rzeczownik</b> = być przyzwyczajonym: <i>I'<b>m used to getting</b> up early.</i></li>
+        <li><b>get used to + -ing / rzeczownik</b> = przyzwyczajać się: <i>You'll soon <b>get used to driving</b> on the left.</i></li>
+      </ul>
+      <p>Po <i>be/get used</i> <b>to</b> jest przyimkiem → potem <b>-ing</b>.</p>
+    </div>
+    <div class="drillhost" data-gtag="used-to"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:used"> Opanowane</label><button class="btn ghost small" data-ask="#g-used-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-inversion">
+    <summary>Inwersja – podstawy <span class="meta">PR, wypracowanie</span></summary>
+    <div class="body"><div id="g-inversion-txt">
+      <p>Po niektórych wyrażeniach przeczących/ograniczających na <b>początku zdania</b> stosujemy szyk pytający (operator + podmiot). Dobrze wygląda też w rozprawce (zakres!).</p>
+      <ul>
+        <li><b>Never (before) have I</b> seen such a mess. = I have never seen…</li>
+        <li><b>Rarely / Seldom do</b> we eat out.</li>
+        <li><b>Hardly had I</b> arrived <b>when</b> it started to rain. / <b>No sooner had I</b> arrived <b>than</b>… = Ledwo… gdy…</li>
+        <li><b>Not only is</b> it cheap, <b>but</b> it is <b>also</b> fast.</li>
+        <li><b>Only then did</b> I realise… / <b>Only when</b> I got home <b>did I</b> notice…</li>
+        <li><b>Little did</b> he know that… / <b>Under no circumstances should</b> you…</li>
+        <li>Warunkowe bez <i>if</i>: <b>Had I known</b>… / <b>Should you</b> have any questions… / <b>Were I</b> in your shoes…</li>
+      </ul>
+      <p class="muted small">Uwaga: <i>hardly any</i> (prawie żadnego) to coś innego – <i>There's <b>hardly any</b> water left.</i> (PR grudzień 2024, bez inwersji).</p>
+    </div>
+    <div class="drillhost" data-gtag="inversion"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:inversion"> Opanowane</label><button class="btn ghost small" data-ask="#g-inversion-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-kalki">
+    <summary>Kalki z polskiego (PP): czasy, <i>will</i> po <i>when/if</i> <span class="meta">PP co roku</span></summary>
+    <div class="body"><div id="g-kalki-txt">
+      <ul>
+        <li><b>Present Perfect vs Past Simple.</b> Konkretny moment w przeszłości (<i>yesterday, last week, in 2020, ago, when I was…</i>) → <b>Past Simple</b>: <i>I <b>saw</b> him yesterday.</i> (nie <span class="wrong">have seen</span>). Doświadczenie / skutek teraz / okres do teraz → <b>Present Perfect</b>: <i>I'<b>ve</b> never <b>been</b> to Rome. I'<b>ve lost</b> my keys.</i></li>
+        <li><b>for / since</b> – „od” do teraz: <i>I'<b>ve known</b> her <b>for</b> two years.</i> (nie <span class="wrong">I know her for two years</span>); <i>I'<b>ve lived</b> here <b>since</b> 2019.</i></li>
+        <li><b>the first time</b>: <i>It's the first time I'<b>ve eaten</b> sushi.</i> (teraz), ale w opowiadaniu o przeszłości: <i>That was the first time I <b>had eaten</b>…</i> / <i>The first time I <b>ate</b> sushi was in 2022.</i></li>
+        <li><b>Bez <i>will</i> po <i>when, if, unless, as soon as, before, after, until</i></b> (o przyszłości): <i>I'll call you <b>when I get</b> home.</i> (nie <span class="wrong">when I will get</span>).</li>
+        <li><b>Rzeczowniki:</b> <i>the money <b>is</b>, the news <b>is</b>, people <b>are</b>, police <b>are</b></i>; niepoliczalne bez <i>a</i> i bez liczby mnogiej: <i>advice, information, furniture, equipment, homework, luggage</i>.</li>
+        <li><b>Liczba mnoga nieregularna:</b> <i>leaf → leaves</i> (PP 2026, tylko 30% poprawnie), <i>knife → knives, shelf → shelves, child → children, person → people, tooth → teeth, mouse → mice</i>.</li>
+        <li><b>Przymiotniki -ed / -ing:</b> <i>I was <b>surprised by</b> / <b>bored</b></i> (jak się czuję) vs <i>it was <b>surprising</b> / <b>boring</b></i> (jaki jest). Pisownia: <b>surprised</b> (nie <span class="wrong">suprised</span>).</li>
+        <li><b>there + be</b>: <i>There <b>weren't any</b> seats.</i> (liczba mnoga), <i>There <b>isn't any</b> milk.</i>; <b>most of</b> the students / <b>most</b> students (nie <span class="wrong">the most of</span>).</li>
+        <li><b>Let me know</b> = daj mi znać (nie <span class="wrong">let's know</span>).</li>
+        <li><b>Stopniowanie i przedimek:</b> <i>an easier solution, the easiest</i>; <i>more and more</i>; <i>as … as</i>. <b>Dopełniacz</b>: <i>Peter's idea</i> (nie <span class="wrong">Peters'</span>).</li>
+      </ul>
+    </div>
+    <div class="drillhost" data-gtag="tenses,will-when,plural,quantifiers,articles,comparison,pronouns"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:kalki"> Opanowane</label><button class="btn ghost small" data-ask="#g-kalki-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-prep">
+    <summary>Przyimki, phrasal verbs, kolokacje, łączniki <span class="meta">PR zad. 7 co roku</span></summary>
+    <div class="body"><div id="g-prep-txt">
+      <ul>
+        <li><b>Czasownik/przymiotnik + przyimek</b> (po przyimku -ing!): <i>involved in, accuse of, talk about, familiar with, deal with, depend on, insist on, succeed in, responsible for, proud of, keen on, aware of, interested in, good at, afraid of, capable of</i>.</li>
+        <li><b>Phrasal verbs z matur:</b> <i>made up of</i> (składać się z), <i>carry out</i> (przeprowadzać), <i>come across</i> (natknąć się), <i>get rid of</i> (pozbyć się), <i>refer to as</i> (określać jako), <i>turn out</i> (okazać się), <i>look forward to</i>, <i>put off</i> (odłożyć), <i>run out of</i> (skończyć się), <i>take up</i> (zacząć hobby), <i>give up</i>.</li>
+        <li><b>Kolokacje i idiomy z matur:</b> <i>in advance, out of order, no wonder, make a decision, do research, take part in, pay attention to, heavy traffic</i>.</li>
+        <li><b>Łączniki (PR zad. 7 co roku):</b> kontrast – <i>although / though / even though + zdanie</i>, <i>despite / in spite of + rzeczownik / -ing</i>, <i>however</i> (na początku zdania, po przecinku); wniosek – <i>therefore, as a result, that's why</i>; warunek – <i>unless, provided, as long as</i>; czas – <i>whenever, as soon as, eventually</i> (w końcu – nie „ewentualnie”!).</li>
+      </ul>
+    </div>
+    <div class="drillhost" data-gtag="prepositions,phrasal,collocation,linkers"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:prep"> Opanowane</label><button class="btn ghost small" data-ask="#g-prep-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+
+  <details id="g-word">
+    <summary>Słowotwórstwo – przyrostki i przedrostki <span class="meta">PR zad. 8 co roku</span></summary>
+    <div class="body"><div id="g-word-txt">
+      <div class="tbl tight"><table>
+        <thead><tr><th>Tworzysz</th><th>Przyrostki</th><th>Przykłady (z matur pogrubione)</th></tr></thead>
+        <tbody>
+          <tr><td>rzeczownik</td><td>-tion/-sion, -ment, -ness, -ity, -ance/-ence, -age, -th, -hood, -ship, -dom, -er/-or/-ist, -ure</td><td><b>action, addiction, preference, importance, shortage, strength, neighbourhood, possibilities</b>, length, growth, failure, freedom</td></tr>
+          <tr><td>przymiotnik</td><td>-ful, -less, -ous, -al/-ial, -ive, -able/-ible, -ic, -y, -ing/-ed</td><td><b>successful, harmful, industrial, skilled, challenging, concerning</b> (= niepokojący), dangerous, creative</td></tr>
+          <tr><td>przysłówek</td><td>-ly (happy → happily, gentle → gently, basic → basically, full → fully, true → truly)</td><td><b>widely, clearly, gradually, exclusively</b></td></tr>
+          <tr><td>czasownik</td><td>en-, -en, -ise/-ize, -ify</td><td><b>encourage, ensure</b>, enable, shorten, widen, realise, simplify</td></tr>
+          <tr><td>przeczenie</td><td>un-, in-, im- (przed p/m/b), ir- (przed r), il- (przed l), dis-, mis-, non-</td><td>unknown, inaccurate, impossible, irregular, illegal, dishonest, misunderstand</td></tr>
+        </tbody>
+      </table></div>
+      <p><b>Procedura dla każdej luki:</b> (1) Jaka część mowy? <i>a/the/this/przymiotnik ____</i> → rzeczownik; <i>____ + przymiotnik</i> albo po czasowniku → przysłówek; <i>be/seem/become ____</i> albo <i>____ + rzeczownik</i> → przymiotnik. (2) Liczba mnoga? Forma czasownika (<i>-s, -ed, -ing</i>)? (3) Czy sens wymaga przeczenia albo przeciwieństwa?</p>
+      <p>Pułapki z matur: <span class="wrong">shortness/shorten</span> → <b>shortage</b> (40% dobrze), <span class="wrong">unsure/reassure</span> → <b>ensure</b>, <span class="wrong">concerns/concerned</span> → <b>concerning</b> (17%), <span class="wrong">strongest</span> → <b>strength</b>.</p>
+    </div>
+    <div class="drillhost" data-gtag="word-formation"></div>
+    <div class="row"><label class="done-toggle"><input type="checkbox" data-done="ang:gram:word"> Opanowane</label><button class="btn ghost small" data-ask="#g-word-txt">Zapytaj AI</button></div>
+    </div>
+  </details>
+</section>
+
+<!-- ======================================================= ŚCIĄGI › ZWROTY I SZABLONY -->
+<section class="view" id="v-zwroty" hidden>
+  <h1>Zwroty i szablony</h1>
+  <p class="lead">Szablony i banki zwrotów do wypowiedzi pisemnej PP i PR oraz do egzaminu ustnego.</p>
+  <p class="see">Zobacz też: <a href="#porady-pisanie">Jak pisać</a> · <a href="#porady-ustny">Jak przygotować ustny</a></p>
+  <h2 id="pp-szablon">PP: szablon e-maila / wpisu na blogu</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Część</th><th>E-mail (do kolegi z zagranicy)</th><th>Wpis na blogu</th></tr></thead>
+    <tbody>
+      <tr><td>Otwarcie (kontynuuj podany początek)</td><td class="en">Hi Tom, Thanks for your e-mail. Guess what happened last week!</td><td class="en">Hi everyone! I've just got back from…</td></tr>
+      <tr><td>Powód / wyjaśnienie</td><td class="en">I decided to… because… What is more, …</td><td class="en">The main reason why I… was that…</td></tr>
+      <tr><td>Opis</td><td class="en">It was a… with… It looked / seemed…</td><td class="en">It's a small, hand-made… which reminds me of…</td></tr>
+      <tr><td>Relacja (PAST!)</td><td class="en">First we…, then… Suddenly… In the end… It turned out that…</td><td class="en">It all started when… Luckily / Unfortunately…</td></tr>
+      <tr><td>Rada / propozycja / zachęta</td><td class="en">Why don't you…? You should definitely… I'll help you by …ing.</td><td class="en">If I were you, I would… Remember to… Don't forget…</td></tr>
+      <tr><td>Zamknięcie</td><td class="en">That's all for now. Write back soon! Take care, XYZ</td><td class="en">Let me know what you think in the comments!</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="pp-zwroty">PP: bank zwrotów</h2>
+  <div class="cols">
+    <div class="card"><h4>Powód, opinia</h4><ul class="phr en">
+      <li>The main reason was that…</li><li>I decided to … because I had always wanted to…</li><li>In my opinion / I strongly believe that…</li><li>It seems to me that…</li><li>That's why… / Thanks to that…</li></ul></div>
+    <div class="card"><h4>Relacja (czas przeszły)</h4><ul class="phr en">
+      <li>It all started when…</li><li>At first… Then… After that…</li><li>Suddenly / All of a sudden…</li><li>While we were …ing, …</li><li>It turned out that…</li><li>In the end / Eventually…</li></ul></div>
+    <div class="card"><h4>Opis, emocje</h4><ul class="phr en">
+      <li>It was packed with people.</li><li>The view was breathtaking.</li><li>I was over the moon / thrilled / so nervous / really disappointed.</li><li>It's made of… / It looks like…</li><li>I'll never forget…</li></ul></div>
+    <div class="card"><h4>Rada, propozycja, prośba</h4><ul class="phr en">
+      <li>Why don't you / we…?</li><li>How about …ing?</li><li>You should definitely…</li><li>If I were you, I would…</li><li>Could you give me some ideas…?</li><li>Let me know if you can make it.</li><li>You can get there by bus number 5 – it takes 20 minutes.</li></ul></div>
+    <div class="card"><h4>Łączniki</h4><ul class="phr en">
+      <li>First of all, … What is more, … However, …</li><li>Although…, …</li><li>so / because / as</li><li>By the way, …</li><li>Anyway, …</li></ul></div>
+    <div class="card"><h4>Przeprosiny, zaproszenie</h4><ul class="phr en">
+      <li>I'm really sorry I couldn't…</li><li>Would you like to come…?</li><li>I'd love to show you…</li><li>I can't wait to see you!</li></ul></div>
+  </div>
+
+  <h2 id="pr-formy">PR: struktura i zwroty dla każdej formy</h2>
+  <details id="pr-rozprawka" open>
+    <summary>Rozprawka „za i przeciw” (i opiniująca)</summary>
+    <div class="body">
+      <ol>
+        <li><b>Wstęp</b> (2–3 zdania): wprowadzenie do tematu + <b>teza</b> zapowiadająca zalety i wady.</li>
+        <li><b>Akapit „za”</b>: 2 argumenty, każdy rozwinięty (wyjaśnienie + przykład/skutek).</li>
+        <li><b>Akapit „przeciw”</b>: 2 argumenty, rozwinięte.</li>
+        <li><b>Zakończenie</b>: podsumowanie innymi słowami niż wstęp + własny wniosek / kompromis. <b>Bez nowych argumentów</b>, bez sztampowego powtórzenia tezy.</li>
+      </ol>
+      <p><b>Opiniująca:</b> teza = Twoje stanowisko (<i>In my opinion…, I am convinced that…</i>) → 2 rozwinięte argumenty (+ ewentualnie odparcie kontrargumentu) → zakończenie potwierdzające stanowisko. Jeśli temat każe rozważyć dwie perspektywy (np. firmy i klienta – grudzień 2024), każda to osobny element.</p>
+      <ul class="phr en">
+        <li>There are both advantages and disadvantages of…</li>
+        <li>…brings many benefits, but it also has a number of drawbacks.</li>
+        <li>On the one hand, … On the other hand, …</li>
+        <li>The main / Another advantage is that… / A major drawback is that…</li>
+        <li>What is more, … / Moreover, … / Not only…, but also…</li>
+        <li>This is because… / As a result, … / This means that…</li>
+        <li>For instance, … / A good example of this is…</li>
+        <li>Critics / Opponents argue that… / It could be argued that…</li>
+        <li>Although for many people this solution makes sense, in my opinion…</li>
+        <li>All things considered, … / Taking everything into account, … / To sum up, …</li>
+        <li>Perhaps the best solution would be a compromise, such as…</li>
+      </ul>
+    </div>
+  </details>
+  <details id="pr-list">
+    <summary>List formalny</summary>
+    <div class="body">
+      <ol>
+        <li><b>Zwrot otwierający</b>: <i>Dear Sir or Madam,</i> / <i>Dear Editor,</i> / <i>Dear Mr Smith,</i> (nie <span class="wrong">Hi</span>, nie <span class="wrong">Dear Redaction</span>).</li>
+        <li><b>Wstęp z celem listu</b> (element treści!): <i>I am writing to express my opinion on… / in response to the article… / to suggest…</i></li>
+        <li><b>Element 1</b> i <b>element 2</b> tematu – osobne akapity; jeśli temat wymaga propozycji, musi być <b>konkretna</b> (co, kiedy, kto, jak).</li>
+        <li><b>Zakończenie</b>: <i>I hope my suggestions will be taken into consideration. I look forward to your reply.</i></li>
+        <li><b>Zwrot zamykający</b>: <i>Yours faithfully,</i> (gdy zaczynasz od <i>Dear Sir or Madam</i>) / <i>Yours sincerely,</i> (gdy znasz nazwisko) + podpis.</li>
+      </ol>
+      <ul class="phr en">
+        <li>I am writing to draw your attention to… / to express my concern about…</li>
+        <li>I would like to point out that… / It is worth mentioning that…</li>
+        <li>I strongly believe that… / In my view, …</li>
+        <li>I would like to suggest that… / One solution would be to…</li>
+        <li>I would be grateful if you could…</li>
+        <li>I am convinced that such an initiative would…</li>
+        <li>Thank you for considering my suggestions. I look forward to hearing from you.</li>
+      </ul>
+      <p class="small muted">Styl formalny: bez form skróconych (<i>I am</i>, nie <i>I'm</i>), bez potocznych zwrotów (<i>kids, stuff, a lot of</i> → <i>children, things, many / a great deal of</i>).</p>
+    </div>
+  </details>
+  <details id="pr-artykul">
+    <summary>Artykuł</summary>
+    <div class="body">
+      <ol>
+        <li><b>Tytuł</b> (element formy – brak tytułu = utrata punktu). <i>Dear Readers</i> nie jest tytułem.</li>
+        <li><b>Wstęp przyciągający uwagę</b> – pytanie do czytelnika, zaskakujący fakt, anegdota, cytat. Suchy wstęp „jak w rozprawce” = poziom 1 (najczęstsza strata wg CKE 2026).</li>
+        <li><b>Element 1</b> (często relacja z wydarzenia – <b>czas przeszły</b>, szczegóły, emocje) i <b>element 2</b> (często opinia/uzasadnienie – argumenty z przykładami).</li>
+        <li><b>Zakończenie</b> – może zwracać się do czytelnika (pytanie, zachęta), zgodne z treścią.</li>
+      </ol>
+      <ul class="phr en">
+        <li>Have you ever wondered what it feels like to…?</li>
+        <li>Believe it or not, … / Let's face it: …</li>
+        <li>Picture this: …</li>
+        <li>The atmosphere was electric. / The crowd went wild.</li>
+        <li>It was neck and neck until the very last minute.</li>
+        <li>Nothing compares to… / There is nothing like…</li>
+        <li>So, what can we do about it? / It's high time we…</li>
+        <li>Why not give it a try? / See you there!</li>
+      </ul>
+    </div>
+  </details>
+
+  <h2 id="u-zwroty">Ustny: bank zwrotów</h2>
+  <div class="cols">
+    <div class="card"><h4>Opis zdjęcia (zad. 2)</h4><ul class="phr en">
+      <li>The picture shows… / In the picture I can see…</li><li>It looks like / It seems to be a classroom / a park…</li><li>In the foreground / background… On the left / right… In the middle…</li><li>There are three people who are …ing.</li><li>They seem to be / They might be…</li><li>They must have just… / They look happy, so…</li></ul></div>
+    <div class="card"><h4>Wybór i odrzucenie (zad. 3)</h4><ul class="phr en">
+      <li>I'd choose picture 2 because…</li><li>In my opinion, this poster is the most eye-catching / informative…</li><li>I wouldn't choose picture 1 since…</li><li>As for picture 3, it's too… / it doesn't show…</li><li>The other two options are less suitable because…</li></ul></div>
+    <div class="card"><h4>Rozmowa z rolą (zad. 1)</h4><ul class="phr en">
+      <li>Hi! I wanted to talk to you about…</li><li>The thing is… / The reason is that…</li><li>I see your point, but… / I'm not sure that's a good idea, because…</li><li>Maybe we could… instead? / What if we…?</li><li>OK, that sounds like a good compromise.</li><li>Could you help me with…?</li></ul></div>
+    <div class="card"><h4>Zyskiwanie czasu, prośby</h4><ul class="phr en">
+      <li>Let me think for a moment…</li><li>That's a good / difficult question.</li><li>Well, to be honest, …</li><li>Could you repeat the question, please?</li><li>Sorry, I didn't catch that.</li><li>What I mean is…</li></ul></div>
+    <div class="card"><h4>Opinia i doświadczenie (pytania)</h4><ul class="phr en">
+      <li>Personally, I think… because…</li><li>For example, last year I…</li><li>I remember a situation when…</li><li>It depends. On the one hand… on the other hand…</li><li>I'd definitely like to… one day, because…</li></ul></div>
+  </div>
+</section>
+
+<!-- ======================================================= ŚCIĄGI › ZASADY TECHNICZNE -->
+<section class="view" id="v-zasady" hidden>
+  <h1>Zasady techniczne</h1>
+  <p class="lead">Limity wyrazów, automatyczne straty, karta odpowiedzi i pisownia w zadaniach otwartych oraz kryteria CKE dla pisania i ustnego – w jednym miejscu.</p>
+  <p class="see">Zobacz też: <a href="#egzamin">Jak wygląda egzamin</a> · <a href="#bledy">Najczęstsze błędy</a></p>
+  <h2 id="z-limity">Limity wyrazów</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Zadanie</th><th>Limit</th><th>Co się dzieje poza limitem</th></tr></thead>
+    <tbody>
+      <tr><td><a href="#pisanie-pp">Wypowiedź pisemna PP</a></td><td>100–150 wyrazów (celuj w 120–140; podanego początku i podpisu nie liczysz)</td><td>mniej niż 80 → oceniana tylko treść (0 za spójność, zakres, poprawność); za przekroczenie 150 nie ma osobnej kary, ale nie ma też za nie punktów</td></tr>
+      <tr><td><a href="#pisanie-pr">Wypowiedź pisemna PR</a></td><td>200–250 wyrazów (celuj w ok. 230)</td><td>mniej niż 160 → oceniana tylko zgodność z poleceniem (maks. 5/13); poza 180–280 tracisz punkt za formę</td></tr>
+      <tr><td><a href="#cwiczenia/t-pp-transf">Transformacje</a></td><td>limit wyrazów z polecenia</td><td>formy skrócone typu <i>don't</i> liczą się jako 1 wyraz; słowa kluczowego nie wolno zmieniać</td></tr>
+    </tbody>
+  </table></div>
+  <h2 id="z-straty">Automatyczne straty</h2>
+  <ul>
+    <li><b>Mniej niż 160 wyrazów → oceniana tylko zgodność z poleceniem</b> (czyli maks. 5/13). Poza 180–280 tracisz punkt za formę. Celuj w ok. 230.</li>
+    <li>0 za zgodność → 0 za wszystko; 1 za zgodność → maks. 1 w pozostałych kryteriach.</li>
+    <li>Wyuczone gotowce przepisane ze źródła mogą dać 0 pkt, a nawet unieważnienie. Ucz się <b>zwrotów</b>, nie całych tekstów.</li>
+  </ul>
+
+  <h2 id="karta">Zapis odpowiedzi i pisownia</h2>
+  <ul>
+    <li>Odpowiedzi do zadań <b>zamkniętych</b> (oznaczonych symbolem) przenosisz na <b>kartę odpowiedzi</b> – zamalowujesz pola. <b>Oceniana jest tylko karta.</b> Błędne zaznaczenie otaczasz kółkiem i zamalowujesz właściwe pole. <span class="src">[instrukcja w arkuszu, pkt 7–8]</span></li>
+    <li><b>Przenoś odpowiedzi po każdej części</b> (słuchanie, czytanie, środki), nie na samym końcu: przenoszenie odbywa się w czasie przeznaczonym na rozwiązanie zadań, a na 10 min przed końcem przewodniczący tylko przypomina o karcie – odpowiedź zaznaczona na karcie jest ostateczna, niezależnie od tego, co zaznaczyłeś w arkuszu. <span class="src">[CKE – Informacja o EM 2027, pkt 16.3.31 ppkt 2, 16.3.48–49]</span></li>
+    <li>Odpowiedzi do zadań <b>otwartych</b> (luki, transformacje, wypracowanie) piszesz w arkuszu, w wyznaczonych miejscach.</li>
+    <li>Tylko <b>czarny</b> długopis/pióro, <b>bez korektora</b> – błędy wyraźnie przekreśl. Brudnopis nie jest oceniany.</li>
+    <li>Nagranie zaczyna się od razu po zapisaniu na tablicy godziny rozpoczęcia, każdy tekst słyszysz <b>dwa razy</b>; instrukcje po polsku i przerwy na przeczytanie zadań są w nagraniu. <span class="src">[CKE – Informacja o EM 2027, pkt 16.3.34; instrukcja w arkuszu, pkt 3]</span></li>
+    <li><b>Bez słowników</b> – na angielskim w Formule 2023 nie ma słowników ani na pisemnym, ani na ustnym. <span class="src">[CKE – Komunikat o przyborach 2027 (Formuła 2023: dla języków obcych nowożytnych brak słowników); Informacja o EM 2027, pkt 22.5.5]</span></li>
+    <li><b>Nie zostawiaj pustych pól</b> w zadaniach zamkniętych – za złą odpowiedź nie ma minusów.</li>
+    <li>W zadaniach otwartych ze środków językowych wymagana jest <b>pełna poprawność gramatyczna i ortograficzna</b>. W lukach ze słuchania i czytania liczy się treść, ale liczebniki i częste słowa muszą być zapisane bezbłędnie, a dwie odpowiedzi, z których jedna jest zła, dają 0 pkt.</li>
+  </ul>
+  <p class="small">Cała procedura dnia egzaminu (co zabrać, spóźnienie, kompletność arkusza, choroba, wgląd): <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a>.</p>
+
+  <h2 id="kryteria-pisanie">Kryteria: wypowiedź pisemna</h2>
+  <h3 id="kryteria-pp"><span class="lv pp">PP</span> e-mail / wpis na blogu (12 pkt)</h3>
+  <p>Treść 0–5, spójność 0–2, zakres 0–3, poprawność 0–2 (interpunkcja się nie liczy).</p>
+  <details id="pp-kryteria">
+    <summary>Pełne kryteria oceniania CKE (PP)</summary>
+    <div class="body"><pre class="small" style="white-space:pre-wrap;font-family:inherit" id="pp-kryteria-txt"></pre></div>
+  </details>
+  <h3 id="pr-kryteria-skrot"><span class="lv pr">PR</span> rozprawka, list, artykuł (13 pkt)</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Kryterium</th><th class="num">Pkt</th><th>Jak liczone</th></tr></thead>
+    <tbody>
+      <tr><td><b>Zgodność z poleceniem</b></td><td class="num">0–5</td><td>5 elementów treści × 0–2 (wstęp/teza, element 1, element 2, zakończenie, brak fragmentów nie na temat) + 4 elementy formy × 0–1 (element typowy dla formy, kompozycja, akapity, <b>długość 180–280</b>). 5 pkt tylko przy 10/10 za treść i ≥ 3/4 za formę.</td></tr>
+      <tr><td><b>Spójność i logika</b></td><td class="num">0–2</td><td>≤ 2 usterki = 2; 3–5 = 1; ≥ 6 = 0 (m.in. przeskakiwanie czasów, brak powiązań).</td></tr>
+      <tr><td><b>Zakres</b></td><td class="num">0–3</td><td>B2+: naturalność, różnorodność frazeologiczna, precyzja; unikaj <i>nice, great, interesting</i>. Niejednolity / zbyt potoczny styl: −1.</td></tr>
+      <tr><td><b>Poprawność</b></td><td class="num">0–3</td><td>błędy językowe × błędy zapisu (ortografia <b>i interpunkcja – tylko na PR</b>).</td></tr>
+    </tbody>
+  </table></div>
+  <details id="pr-kryteria">
+    <summary>Pełne kryteria oceniania CKE (PR)</summary>
+    <div class="body"><pre class="small" style="white-space:pre-wrap;font-family:inherit" id="pr-kryteria-txt"></pre></div>
+  </details>
+
+  <h2 id="u-kryteria">Kryteria: ustny</h2>
+  <ul>
+    <li><b>Sprawność komunikacyjna</b> – w każdym zadaniu 0–6 (razem 18). Tabela jak w pisaniu: 4 elementy odniesione i 4 rozwinięte = 6; 4 odniesione, 3 rozwinięte = 5; 4 odniesione, żaden nierozwinięty = 2; 3 odniesione i rozwinięte = 4. Minus 1 pkt, jeśli czasem potrzebujesz pomocy egzaminującego, minus 2 – jeśli znacznej (w zad. 1 także za wypowiedzi nieadekwatne do rozmowy).</li>
+    <li><b>Zakres środków</b> 0–4 i <b>poprawność</b> 0–4 – za całą rozmowę (od rozmowy wstępnej). 4 za zakres = swobodnie na tematy proste i złożone, rzadko <i>nice, interesting</i>.</li>
+    <li><b>Wymowa</b> 0–2 (błędy nie zakłócają komunikacji = 2) i <b>płynność</b> 0–2 (pauzy nie zakłócają odbioru = 2).</li>
+    <li>Kto zrobił tylko 2 zadania – za zakres, poprawność, wymowę i płynność maks. po 2 pkt; tylko 1 zadanie – maks. po 1.</li>
+  </ul>
+  <details id="u-kryteria-pelne">
+    <summary>Pełne kryteria i przebieg (informator CKE)</summary>
+    <div class="body"><pre class="small" style="white-space:pre-wrap;font-family:inherit" id="oral-kryteria-txt"></pre></div>
+  </details>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    Nieoficjalna strona do nauki. Arkusze, zasady oceniania, transkrypcje i nagrania: Centralna Komisja Egzaminacyjna (<a href="https://cke.gov.pl">cke.gov.pl</a>). Wyjaśnienia gramatyki, metody, plan i wzory tekstów to własne opracowanie, nie stanowisko CKE.
+  </div>
+</footer>
+
+<script src="../shared/palettes.js"></script>
+<script src="../shared/site.js"></script>
+<script src="data/nav.js"></script>
+<script src="data/criteria.js"></script>
+<script src="data/drills.js"></script>
+<script src="data/writing.js"></script>
+<script src="data/exams-data.js"></script>
+<script src="data/exams.js"></script>
+<script src="data/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pl" data-palette="pastel" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matura 2027</title>
+<meta name="description" content="Kompletne materiały do matury 2027: matematyka PP, język polski, angielski PP i PR – arkusze CKE, metody, ćwiczenia i sprawdzanie z AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="icon" href="shared/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="shared/style.css">
+<link rel="stylesheet" href="shared/palettes.css">
+<script>(function(){var r=document.documentElement,p="pastel",t="dark";try{var sp=localStorage.getItem("m27:palette"),st=localStorage.getItem("m27:theme");if(sp!==null)p=JSON.parse(sp);if(st!==null)t=JSON.parse(st)}catch(e){}if(p)r.dataset.palette=p;else r.removeAttribute("data-palette");if(t)r.dataset.theme=t;else r.removeAttribute("data-theme")})();</script>
+<style>
+.subj { border-top: 4px solid var(--accent); }
+.subj.pol { border-top-color: var(--pol); }
+.subj.ang { border-top-color: var(--ang); }
+.subj.mat { border-top-color: var(--mat); }
+.subj h3 { margin: 0 0 4px; }
+.subj .date { font-weight: 700; font-variant-numeric: tabular-nums; }
+.subj ul { margin: 8px 0 0; padding-left: 1.1em; font-size: .93rem; }
+.cal td:first-child { white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums; }
+.cal tr.exam td { background: var(--accent-bg); }
+#countdown { font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">Matura 2027 <small>materiały do nauki</small></a>
+    <nav class="subjects">
+      <a href="./" aria-current="page">Start</a>
+      <a href="matematyka/">Matematyka</a>
+      <a href="polski/">Polski</a>
+      <a href="angielski/">Angielski</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Matura 2027 – wszystko w jednym miejscu</h1>
+  <p class="lead">Matematyka (podstawowa), język polski, angielski podstawowy i rozszerzony. Każdy dział da się przeczytać od początku do końca i zrozumieć bez innych źródeł. Wszystkie arkusze to oficjalne materiały CKE z kluczami.</p>
+  <p class="muted">Do pierwszego egzaminu (polski, 4 maja 2027, 9:00) zostało: <b id="countdown">…</b></p>
+
+  <div class="grid">
+    <a class="card subj mat" href="matematyka/">
+      <h3>Matematyka <span class="muted small">podstawowa</span></h3>
+      <div class="date">środa 5 maja · 9:00 · 180 min</div>
+      <ul><li>wszystkie zadania z matur 2023–2026 z rozwiązaniami</li><li>mapa nauki, poziomy trudności 1–4</li><li>karta wzorów</li></ul>
+    </a>
+    <a class="card subj pol" href="polski/">
+      <h3>Język polski <span class="muted small">PP + ustny</span></h3>
+      <div class="date">wtorek 4 maja · 9:00 · 240 min</div>
+      <ul><li>wypracowanie krok po kroku</li><li>karty lektur (argumenty, konteksty)</li><li>76 pytań jawnych na ustny</li><li>notatka syntetyzująca, test</li></ul>
+    </a>
+    <a class="card subj ang" href="angielski/">
+      <h3>Angielski <span class="muted small">PP + PR + ustny</span></h3>
+      <div class="date">czw. 6 maja (PP) · pt. 7 maja (PR)</div>
+      <ul><li>technika na każdą część arkusza</li><li>ćwiczenia z gramatyki ze sprawdzaniem</li><li>szablony e-mail / rozprawka / artykuł</li><li>arkusze z nagraniami</li></ul>
+    </a>
+  </div>
+
+  <h2 id="jak">Jak korzystać z tej strony</h2>
+  <ol>
+    <li><b>Czytaj dział od góry.</b> Każdy przedmiot zaczyna się od „Start” – tam jest kolejność nauki na ten przedmiot.</li>
+    <li><b>Ćwicz na prawdziwych arkuszach CKE.</b> To najlepsze, co istnieje – egzamin od 2023 r. prawie się nie zmienia. Pełny arkusz rób na czas co 2–3 tygodnie (kalendarz niżej), a między nimi małe ćwiczenia z działów.</li>
+    <li><b>Zaznaczaj „Zrobione”.</b> Postęp zapisuje się w tej przeglądarce (na tym telefonie / komputerze).</li>
+    <li><b>Sprawdzaj z AI to, czego nie da się sprawdzić kluczem</b> – wypracowania, e-maile, odpowiedzi ustne (opis niżej).</li>
+  </ol>
+
+  <h2 id="ai">Sprawdzanie z AI – jak to działa</h2>
+  <p>Przy każdym wypracowaniu, zadaniu pisemnym, notatce i pytaniu ustnym jest ramka <b>✦ Sprawdź z AI</b>:</p>
+  <ol>
+    <li>Wpisz albo wklej swoją odpowiedź (na telefonie możesz też podyktować).</li>
+    <li>Kliknij <b>Kopiuj polecenie dla AI</b>. Strona skopiuje: treść zadania + Twoją odpowiedź + <b>oficjalne kryteria oceniania CKE</b> + instrukcję „oceń jak egzaminator”.</li>
+    <li>Otwórz ChatGPT, Claude albo Gemini (linki są w ramce) i wklej. Dostaniesz punkty za każde kryterium, błędy i poprawki.</li>
+  </ol>
+  <div class="note warn">
+    <p><b>AI też się myli</b> – szczególnie w szczegółach lektur. Traktuj ocenę jako wskazówkę, nie wyrok. Jeśli AI twierdzi coś o lekturze, czego nie jesteś pewien – sprawdź w tekście (wolnelektury.pl) albo zapytaj polonistę. Raz na kilka tygodni daj wypracowanie do sprawdzenia nauczycielowi.</p>
+    <p><b>AI tylko sprawdza twoją pracę – nie pisz z nim tekstów do nauczenia się na pamięć.</b> Wypracowanie odtworzone z cudzego tekstu (z internetu, od AI) to 0 pkt, a nawet unieważnienie egzaminu (na polskim bez prawa do poprawki w sierpniu). Ucz się scen, argumentów i zwrotów, nie całych tekstów. <span class="src">[CKE – zasady oceniania z polskiego 2026, uwaga 12; informator z angielskiego, uwagi dodatkowe 1–2]</span></p>
+  </div>
+  <p>Przycisk <b>Zapytaj AI</b> (przy kartach lektur i trudniejszych fragmentach) kopiuje dany fragment materiału razem z Twoim pytaniem – np. „wyjaśnij prościej” albo „daj mi 3 przykłady”.</p>
+  <p>Wypróbuj tutaj:</p>
+  <div data-ai="demo"></div>
+
+  <h2 id="kalendarz">Kalendarz 2026/2027</h2>
+  <div class="tbl"><table class="cal">
+    <thead><tr><th>Kiedy</th><th>Co</th></tr></thead>
+    <tbody>
+      <tr><td>17 gru 2026, 9:00</td><td>CKE publikuje <b>próbny arkusz z polskiego</b> – rozwiąż na czas (240 min). Dodamy go na stronę.</td></tr>
+      <tr><td>18 gru 2026, 9:00</td><td>CKE publikuje <b>próbny arkusz z matematyki</b> – rozwiąż na czas (180 min). Dodamy go na stronę. (Tego dnia o 10:00 – zasady oceniania arkusza z polskiego.)</td></tr>
+      <tr><td>do 7 (8) lut 2027</td><td>Ostateczna deklaracja maturalna (zmiany przedmiotów/poziomów) – w szkole. Razem z nią dokumenty do <b>dostosowań</b> (opinia poradni, zaświadczenie lekarskie).</td></tr>
+      <tr><td>do 10 lut 2027</td><td>Szkoła informuje o przyznanych <b>dostosowaniach warunków</b> (np. dłuższy czas, komputer); do 15 lutego potwierdzasz, czy z nich korzystasz. Dysleksja, nieczytelne pismo, inna trudność? Zapytaj w szkole już w styczniu – szczegóły: <a href="polski/#dzien-egzaminu/dz-dostosowania">polski</a> · <a href="matematyka/#dzien-egzaminu/dz-dostosowania">matematyka</a> · <a href="angielski/#dzien-egzaminu/dz-dostosowania">angielski</a>.</td></tr>
+      <tr><td>marzec</td><td>Zapytaj wychowawcę o <b>dni egzaminów ustnych</b> (ustala je szkoła).</td></tr>
+      <tr class="exam"><td>wt 4 maja</td><td>Język polski PP – 9:00, 240 min</td></tr>
+      <tr class="exam"><td>śr 5 maja</td><td>Matematyka PP – 9:00, 180 min</td></tr>
+      <tr class="exam"><td>czw 6 maja</td><td>Angielski PP – 9:00, 120 min</td></tr>
+      <tr class="exam"><td>pt 7 maja</td><td>Angielski PR – 9:00, 150 min</td></tr>
+      <tr class="exam"><td>6–31 maja</td><td>Ustne: angielski (6–31 maja) i polski (wybrane dni 7–29 maja) – wg harmonogramu szkoły</td></tr>
+      <tr><td>1–16 cze 2027</td><td>Termin dodatkowy – tylko dla osób, które z powodu choroby lub zdarzenia losowego nie mogły zdawać w maju (wniosek do dyrektora szkoły najpóźniej w dniu egzaminu). Pisemne: polski wt 1.06, <b>matematyka śr 2.06</b>, angielski PP czw 3.06 (9:00).</td></tr>
+      <tr><td>9 lip 2027</td><td>Wyniki i świadectwa. Potem możesz złożyć wniosek o <b>wgląd</b> do pracy, a po wglądzie (w 2 dni robocze) o <b>weryfikację sumy punktów</b>.</td></tr>
+      <tr><td>23–24 sie 2027</td><td>Poprawka (jeśli nie zdany jeden przedmiot obowiązkowy; oświadczenie do 16 lipca): pisemna 23.08, ustna 24.08</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Źródło: komunikaty dyrektora CKE o harmonogramie i o dostosowaniach w 2027 r. (20.08.2026), Informacja o sposobie organizacji i przeprowadzania EM w 2027 r. (pkt 7.1, 8.1, 13.3, 13.4, 29) oraz informacja z 30.09.2026 o arkuszach próbnych. Procedury krok po kroku: <a href="polski/#dzien-egzaminu">polski</a> · <a href="matematyka/#dzien-egzaminu">matematyka</a> · <a href="angielski/#dzien-egzaminu">angielski</a>.</p>
+
+  <h2 id="plan">Plan tygodnia (propozycja)</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Okres</th><th>Matematyka</th><th>Polski</th><th>Angielski</th></tr></thead>
+    <tbody>
+      <tr><td><b>gru–sty</b></td><td>mapa nauki, poziomy 1–2; 30–60 min 5 dni w tyg., typy przemieszane</td><td>2–3 h: 1 karta lektury / tydz., 1 notatka syntetyzująca / tydz., od stycznia 1 wypracowanie / tydz., 3–4 pytania jawne / tydz.</td><td>3 h: arkusze PP, szablon e-maila, 10 transformacji dziennie</td></tr>
+      <tr><td><b>lut–kwi</b></td><td>1 pełny arkusz / tydz. od marca</td><td>3 h: wypracowanie co tydzień (ręcznie!), pytania ustne na głos – 76 zadań jawnych do końca kwietnia</td><td>4–5 h: PR jako główny tor, 1 h PP, 1 h ustny</td></tr>
+      <tr><td><b>ostatnie 2 tyg.</b></td><td>powtórka typów „pewniaków”</td><td>tylko powtórka kart lektur</td><td>zeszyt błędów i zwroty, bez nowej gramatyki</td></tr>
+    </tbody>
+  </table></div>
+  <p>Codziennie 15–20 min słuchania po angielsku (np. BBC <i>6 Minute English</i> z transkrypcją) i 15–20 min fiszek (Anki): angielskie słownictwo w zdaniach, lektury i środki stylistyczne z polskiego. Jak się uczyć, żeby zostało: <a href="polski/#nauka">polski</a> · <a href="matematyka/#nauka">matematyka</a> · <a href="angielski/#nauka">angielski</a>.</p>
+
+  <h2 id="probne">Kalendarz próbnych matur w domu</h2>
+  <p>Każdy arkusz rób <b>na czas, ręcznie, o 9:00</b>, a potem sprawdź z oficjalnymi zasadami oceniania (są tam też odpowiedzi nieakceptowane). Błędy zapisuj według typu zadania i ćwicz ten typ przez kolejne 2 tygodnie.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Kiedy</th><th>Polski</th><th>Angielski PP</th><th>Angielski PR</th></tr></thead>
+    <tbody>
+      <tr><td>do 6 grudnia</td><td>maj 2023 (diagnoza)</td><td>grudzień 2024 (diagn.) – test wyjściowy</td><td>–</td></tr>
+      <tr><td>14–20 grudnia</td><td><b>17.12: nowy próbny CKE</b></td><td>maj 2023</td><td>–</td></tr>
+      <tr><td>styczeń</td><td>grudzień 2023</td><td>maj 2024 · maj 2025 (cel ≥ 85%)</td><td>tylko ćwiczenia</td></tr>
+      <tr><td>luty</td><td>maj 2024</td><td>grudzień 2023 (diagn.)</td><td>maj 2023</td></tr>
+      <tr><td>pocz. marca</td><td>grudzień 2024</td><td>marzec 2026 (próbny)</td><td>grudzień 2024 (diagn.)</td></tr>
+      <tr><td>koniec marca</td><td>marzec 2026 (próbny)</td><td>–</td><td>maj 2024 (najtrudniejszy)</td></tr>
+      <tr><td>kwiecień</td><td>maj 2025</td><td>marzec 2022 (pokazowy)</td><td>maj 2025</td></tr>
+      <tr class="exam"><td>26–30 kwietnia</td><td colspan="3"><b>Generalna próba</b> na arkuszach z maja 2026 w kolejności prawdziwej matury: pn 26.04 polski · wt 27.04 matematyka · czw 29.04 angielski PP · pt 30.04 angielski PR.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="zabrac">Na każdy egzamin</h2>
+  <ul>
+    <li>dokument ze zdjęciem (np. legitymacja lub dowód), 2–3 długopisy z <b>czarnym</b> tuszem (nie zmazywalne/ścieralne);</li>
+    <li>matematyka: linijka, cyrkiel, <b>kalkulator prosty</b> (tylko +, −, ×, ÷, ewentualnie % i √ – naukowy niedozwolony); kartę wzorów daje szkoła; rozwiązania zadań otwartych piszesz w 2027 r. na osobnej karcie rozwiązań – <a href="matematyka/#dzien-egzaminu/dz-zabrac">szczegóły</a>;</li>
+    <li><b>na polskim i angielskim nie ma słowników</b> (w Formule 2023 słowniki dostają tylko osoby z dostosowaniami, np. niesłyszące);</li>
+    <li>butelkę wody można postawić na podłodze przy stoliku; leki – po zgłoszeniu dyrektorowi przed egzaminem; telefon, smartwatch i inne urządzenia zostają poza salą;</li>
+    <li>bądź ok. 30 min wcześniej: <b>po rozdaniu arkuszy spóźnionych nie wpuszcza się</b> (wyjątkowo najpóźniej do zapisania godziny rozpoczęcia na tablicy – i kończą o tej samej porze);</li>
+    <li>po otrzymaniu arkusza <b>sprawdź, czy ma wszystkie strony</b>, i braki zgłoś od razu;</li>
+    <li><b>na 10 min przed końcem</b> przewodniczący poda, ile czasu zostało (na angielskim i matematyce przypomni też o karcie odpowiedzi – odpowiedzi do zadań zamkniętych ocenia się tylko z karty, więc przenoś je na bieżąco; rozwiązania zadań otwartych z matematyki piszesz w 2027 r. na osobnej karcie rozwiązań, tylko w polach z czerwonymi kratkami). Brudnopis nie jest oceniany;</li>
+    <li><b>choroba w dniu egzaminu:</b> wniosek o termin dodatkowy (czerwiec) składasz do dyrektora szkoły najpóźniej w dniu egzaminu.</li>
+    <li class="small muted">Źródła: komunikat dyrektora CKE o przyborach na 2027 r. (Formuła 2023 pkt 1–3); Informacja o EM 2027, pkt 16.2.3–4, 16.2.11, 16.3.20–21, 16.3.33, 16.3.48–49, 13.3.2. Wszystko krok po kroku: <a href="polski/#dzien-egzaminu">polski</a> · <a href="matematyka/#dzien-egzaminu">matematyka</a> · <a href="angielski/#dzien-egzaminu">angielski</a>.</li>
+  </ul>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    Nieoficjalna strona do nauki. Arkusze, zasady oceniania i nagrania: Centralna Komisja Egzaminacyjna (<a href="https://cke.gov.pl">cke.gov.pl</a>). Metody i podział na tematy to własne opracowanie, nie stanowisko CKE.
+  </div>
+</footer>
+
+<script src="shared/palettes.js"></script>
+<script src="shared/site.js"></script>
+<script>
+M27.addTasks({
+  demo: {
+    subject: "ang-pp", kind: "writing", label: "Sprawdź z AI – przykład", max: 3,
+    task: "Napisz 2–3 zdania po angielsku: opowiedz, co robiłeś/aś w ostatni weekend (użyj czasu przeszłego).",
+    criteria: "Ćwiczenie (nie z arkusza CKE). Oceń: treść – czy uczeń zrelacjonował wydarzenia z przeszłości (0–1 pkt); poprawność – czy użył poprawnie czasu przeszłego (0–1 pkt); zakres – czy użył choć jednego precyzyjnego słowa/kolokacji zamiast 'nice/good' (0–1 pkt).",
+    placeholder: "np. Last weekend I went to…",
+  },
+});
+M27.init();
+(function () {
+  const el = document.getElementById("countdown");
+  const d = Math.ceil((new Date("2027-05-04T09:00:00+02:00") - new Date()) / 864e5);
+  el.textContent = d > 0 ? d + " dni" : "egzaminy trwają lub się skończyły";
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1113 @@
+<!doctype html>
+<html lang="pl" data-palette="pastel" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matura 2027 – matematyka</title>
+<meta name="description" content="Matematyka na maturze 2027 (poziom podstawowy): mapa nauki według typów zadań, wszystkie arkusze CKE 2022–2026 jako zadania z rozwiązaniami, karta wzorów, podstawy, procedury egzaminu i zasady oceniania.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/palettes.css">
+<script>(function(){var r=document.documentElement,p="pastel",t="dark";try{var sp=localStorage.getItem("m27:palette"),st=localStorage.getItem("m27:theme");if(sp!==null)p=JSON.parse(sp);if(st!==null)t=JSON.parse(st)}catch(e){}if(p)r.dataset.palette=p;else r.removeAttribute("data-palette");if(t)r.dataset.theme=t;else r.removeAttribute("data-theme")})();</script>
+<style>
+/* page-local styles (matematyka) */
+.subjects a[aria-current="page"] { background: var(--mat); }
+.steps li { margin: 8px 0; }
+.ex { color: var(--muted); font-size: .95rem; }
+.m { white-space: nowrap; }
+@media (max-width: 520px) { .m { white-space: normal; } .tbl table { font-size: .88rem; } th, td { padding: 6px 6px; } }
+/* difficulty levels */
+.tiers { display: grid; gap: 10px; margin: 16px 0; }
+.tier-row { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.tier-row .tag { height: 28px; min-width: 32px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 16px 0 8px; }
+.facts div { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 2px; min-width: 0; }
+.facts span { color: var(--muted); font-size: .82rem; text-transform: uppercase; letter-spacing: .04em; }
+.facts b { font-size: 1.08rem; }
+.facts small { color: var(--muted); font-size: .88rem; }
+/* task cards (shared .task) – maths extras */
+.task .sheet { padding: 8px; }
+.task .sheet a { display: block; }
+.task-head .nr a { color: inherit; }
+.task-head .typ a { color: var(--muted); }
+.needs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 10px 16px; border-bottom: 1px solid var(--line); font-size: .9rem; }
+.needs > span { color: var(--muted); }
+.needs a { color: var(--accent); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; background: var(--bg); }
+.needs a:hover { border-color: var(--accent); }
+.needs.plain { padding: 4px 0 12px; border: 0; }
+.needs a.tag { border: 0; padding: 0 9px; height: 26px; font-size: .85rem; }
+.needs a.tag.ok { outline: 2px solid var(--a); outline-offset: -2px; }
+.needs a.tag.old { text-decoration: line-through; opacity: .7; }
+.needs a.more { font-weight: 700; }
+.oldnote { flex-basis: 100%; font-size: .88rem; color: var(--c); background: var(--c-bg); border-radius: 6px; padding: 4px 10px; }
+.timer.over { color: var(--bad); }
+.exam-bar .prog { margin-left: auto; }
+.exam-bar .lvl-filter { margin: 0; }
+.lvl-filter { margin: 4px 0 14px; }
+.view .task, .view h2 { scroll-margin-top: 200px; }
+@media (max-width: 520px) { .view .task, .view h2 { scroll-margin-top: 250px; } }
+.recipe-box { background: var(--surface); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 8px 12px; margin: 10px 0; }
+h3.old-h { margin-top: 30px; color: var(--muted); border-bottom: 2px solid var(--line); padding-bottom: 4px; }
+/* study map */
+.milestones { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 4px; }
+.milestones a { display: grid; gap: 2px; text-decoration: none; color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; min-width: 0; flex: 1 1 140px; }
+.milestones a span { color: var(--muted); font-size: .82rem; }
+.milestones a b { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.phase { margin-top: 36px; }
+.phase h2 { margin-bottom: 4px; }
+.phase > p { color: var(--muted); margin: 0 0 14px; }
+.phase.last h2, .phase.last > p { color: var(--muted); }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; margin: 0 0 12px; overflow: hidden; scroll-margin-top: 120px; }
+.step.done { border-color: var(--a); }
+.step-head { display: grid; grid-template-columns: 34px 1fr auto; gap: 12px; align-items: start; padding: 14px 16px 6px; }
+.step-head .num { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--bg); border: 1px solid var(--line); font-weight: 700; font-variant-numeric: tabular-nums; }
+.step.done .num { background: var(--a-bg); color: var(--a); border-color: var(--a); }
+.step-head b { display: block; line-height: 1.35; }
+.step-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; color: var(--muted); font-size: .88rem; margin-top: 4px; }
+.step-prog { color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.recipe { margin: 0; padding: 4px 16px 12px 62px; max-width: none; }
+.step .needs { border-bottom: 0; border-top: 1px solid var(--line); }
+.milestone-line { margin: 4px 0 0; padding: 10px 14px; border-radius: 10px; background: var(--a-bg); font-size: .95rem; max-width: none; }
+@media (max-width: 520px) { .recipe { padding-left: 16px; } .step-head { grid-template-columns: 30px 1fr; } .step-prog { grid-column: 2; } .task .sheet { padding: 3px; } }
+/* basics + formula sheet */
+.basics section { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 4px 18px 14px; margin: 12px 0; scroll-margin-top: 90px; }
+.basics section h3 { margin-top: 14px; }
+.basics section:target { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.wz-page { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 0 0 18px; }
+.wz-page .label { padding: 8px 16px; color: var(--muted); font-size: .88rem; border-bottom: 1px solid var(--line); }
+.wz-link { margin: 10px 0 0; font-size: .92rem; }
+details.sub { margin: 8px 0; background: var(--bg); }
+details.sub > summary { font-weight: 400; font-size: .93rem; padding: 7px 12px 7px 30px; }
+details.sub > summary::before { left: 12px; top: 7px; }
+details.sub > .body { padding: 0 12px 10px; }
+.task-extra { margin: 0 16px 14px; }
+.task-extra .ai { margin: 8px 0 0; }
+.ai .count { margin-left: 0; }
+@media (max-width: 520px) { .task-extra { margin: 0 8px 12px; } }
+.back-task { position: fixed; z-index: 6; bottom: calc(68px + env(safe-area-inset-bottom, 0px)); right: max(16px, env(safe-area-inset-right, 0px)); box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">Matura 2027 <small>materiały do nauki</small></a>
+    <nav class="subjects">
+      <a href="../">Start</a>
+      <a href="./" aria-current="page">Matematyka</a>
+      <a href="../polski/">Polski</a>
+      <a href="../angielski/">Angielski</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ============================ START › JAK SIĘ UCZYĆ ============================ -->
+<section class="view" id="v-start">
+  <h1>Matematyka – jak się uczyć</h1>
+  <p class="lead">Poziom podstawowy (obowiązkowy). Wszystkie zadania z arkuszy CKE 2022–2026 – <b id="n-tasks">…</b> zadań z <b id="n-papers">…</b> arkuszy, każde z oficjalnym rozwiązaniem i poziomem trudności od 1 do 4 – plus mapa nauki, karta wzorów, podstawy i procedury egzaminu.</p>
+  <p class="muted">Egzamin: <b>środa 5 maja 2027, 9:00</b> (180 min, 50 pkt, zdajesz od 15 pkt). Zostało: <b id="countdown">…</b></p>
+
+  <h2 id="co">Co tu jest</h2>
+  <p>Dział ma pięć części – tak samo jak <a href="../polski/">polski</a> i <a href="../angielski/">angielski</a>. Menu jest po lewej (na telefonie pod przyciskiem ☰).</p>
+  <ul>
+    <li><b>Start</b> – ta strona (plan, <a href="#start/cel">cel: zdać czy maksymalizować</a>, kalendarz próbnych), <a href="#egzamin">Jak wygląda egzamin</a> (arkusz, punkty, formy zadań, jak oceniają, wyniki) i <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a> (co zabrać – kalkulator i karta wzorów, spóźnienie, choroba, dostosowania, wgląd do pracy).</li>
+    <li><b>Zadania wg typów</b> – <a href="#mapa">Mapa nauki</a>: 40 typów zadań w kolejności „najwięcej punktów za najmniej pracy”, z przepisem i linkami do zadań, oraz listy zadań z wszystkich arkuszy według działu (np. <a href="#typ-funkcje">funkcje</a>, <a href="#typ-dowody">dowody</a>, <a href="#typ-prawdopodobienstwo">prawdopodobieństwo</a>). Filtr poziomu i „Umiem”.</li>
+    <li><b>Stare arkusze</b> – pełne arkusze z maja 2023–2026, <a href="#inne">inne arkusze</a> (próbne CKE, czerwiec, sierpień, diagnostyczne) z zegarem 180 min i rozwiązaniami oraz <a href="#arkusze">lista arkuszy z PDF-ami</a>.</li>
+    <li><b>Porady i triki</b> – <a href="#porady-zadania">jak rozwiązywać zadania</a> (zamknięte, otwarte, dowody, przepisy na zadania otwarte, punkty częściowe, 3 przejścia), <a href="#bledy">najczęstsze błędy</a>, <a href="#nauka">jak się uczyć i stres</a>.</li>
+    <li><b>Ściągi i zasady</b> – <a href="#wzory">karta wzorów</a> (ta sama broszura, którą dostaniesz na egzaminie), <a href="#podstawy">podstawy do odświeżenia</a>, <a href="#zasady">zasady oceniania w pigułce</a> (ze ściągą „za co pierwszy punkt, za co 0”).</li>
+  </ul>
+  <div class="note"><p><b>„Umiem”</b> przy zadaniu zapisuje się w tej przeglądarce i jest wspólne dla arkusza, listy typów i mapy nauki. Zaznaczenia ze starej wersji tej strony zostały przeniesione automatycznie.</p></div>
+
+  <h2 id="jak">Od czego zacząć</h2>
+  <ol class="steps">
+    <li><b>Najpierw <a href="#egzamin">Jak wygląda egzamin</a></b> (10 min) – kiedy, jak wygląda arkusz, za co są punkty.</li>
+    <li><b>Ucz się krok po kroku według <a href="#mapa">Mapy nauki</a></b> – tam jest kolejność, przepis i linki do prawdziwych zadań. Etap 1 to ok. 30% – próg na styk, więc idź co najmniej przez etap 2, żeby mieć zapas (<a href="#start/cel">zdać czy maksymalizować</a>).</li>
+    <li><b>Gdy czegoś nie pamiętasz – <a href="#podstawy">Podstawy do odświeżenia</a></b>: krótkie zasady, bez których nie ruszysz zadań. Przy każdym zadaniu są linki „Potrzebne podstawy”.</li>
+    <li><b>Ćwicz typami:</b> w <a href="#typ-funkcje">Zadaniach wg typów</a> albo w arkuszu (zacznij od <a href="#rok-2026">2026</a> i <a href="#rok-2025">2025</a> – są najbardziej podobne do Twojej matury). Ustaw filtr na <span class="tag l1">1</span>, potem <span class="tag l2">2</span>.</li>
+    <li><b>Rozwiąż zadanie na kartce</b>, z <a href="#wzory">kartą wzorów</a> i kalkulatorem prostym obok. Dopiero potem kliknij <b>Pokaż rozwiązanie</b> i porównaj z zasadami oceniania.</li>
+    <li><b>Wyszło – zaznacz <b>Umiem</b>.</b> Nie wyszło – wróć do tego typu za kilka dni.</li>
+    <li><b>Od marca – pełne arkusze na czas</b> według <a href="#start/probne">kalendarza niżej</a>. <a href="#nauka">Jak się uczyć i stres</a> i <a href="#dzien-egzaminu">Dzień egzaminu</a> – raz teraz, drugi raz w kwietniu.</li>
+  </ol>
+
+  <h3 id="poziomy">Poziomy trudności</h3>
+  <p>Każde zadanie ma numer poziomu od 1 do 4. Mówi, ile pracy kosztuje i w jakiej kolejności się go uczyć. Punkty poniżej to średnio, ile dany poziom był wart w maturach majowych 2023–2026.</p>
+  <div class="tiers">
+    <div class="tier-row"><span class="tag l1">1</span><div><b>Bardzo proste.</b> Jedna reguła albo jeden wzór, zwykle zadanie zamknięte za 1 pkt: potęgi, logarytm, odczytanie z wykresu, średnia, kąt w okręgu. Co roku <b>ok. 21 pkt (ok. 45% arkusza)</b> – więcej niż próg zdania (30%). Ucz się ich najpierw.</div></div>
+    <div class="tier-row"><span class="tag l2">2</span><div><b>Trochę trudniejsze – zadanie z przepisem.</b> Zawsze wygląda podobnie i rozwiązuje się je tymi samymi krokami: dowód podzielności, układ równań z treści, prawdopodobieństwo, nierówność kwadratowa, kombinatoryka. Wystarczy zapamiętać przepis. Poziomy 1 + 2 to <b>ok. 37–40 pkt (ok. 75–80% arkusza)</b>.</div></div>
+    <div class="tier-row"><span class="tag l3">3</span><div><b>Trudne, ale nadal z przepisem.</b> Przepis jest dłuższy (kilka etapów), ale nie wymaga pomysłu: wzór funkcji kwadratowej, otwarte zadanie z ciągów za 3 pkt, otwarta stereometria. Co roku ok. 3–9 pkt. Nawet bez końcowego wyniku pierwsze kroki dają punkty.</div></div>
+    <div class="tier-row"><span class="tag l4">4</span><div><b>Bardzo trudne – wymaga myślenia i pomysłu.</b> Optymalizacja z treści, dowody geometryczne. Co roku tylko ok. 2–4 pkt. Zostaw na koniec egzaminu: zapisz pierwszy krok (oznaczenia i wzór) i idź dalej.</div></div>
+  </div>
+  <p class="small muted">Poziomy to własna analiza arkuszy z lat 2023–2026. Zgadzają się z danymi CKE: średni poziom wykonania zadań w 2025 i 2026 r. – poziom 1: 72%, 2: 56%, 3: 48%, 4: 32% (sprawozdania CKE).</p>
+
+  <h2 id="plan">Plan grudzień → maj</h2>
+  <p>Założenie: ok. <b>3–4 godzin tygodniowo</b> na matematykę (od marca więcej – pełny arkusz to 3 godziny).</p>
+  <details><summary><span>Grudzień 2026 – etap 1 mapy: zamknięte „pewniaki”</span></summary><div class="body"><ul>
+    <li><a href="#mapa/etap-1">Etap 1 mapy nauki</a>: funkcja z wykresu, statystyka, trygonometria, potęgi, funkcja liniowa, proste równoległe, wzory skróconego mnożenia, kąty w okręgu, logarytmy, równania liniowe. Nowy typ: przepis + 2–3 zadania tego typu; od następnego dnia mieszaj go w sesji z typami poznanymi wcześniej (<a href="#nauka/nk-przedmiot">przeplatanie</a>). <b>30–60 min, 5 dni w tygodniu</b> – lepiej niż jeden długi dzień w weekend.</li>
+    <li><b>Na start (do 17 grudnia) – diagnoza:</b> jeden starszy arkusz, np. <a href="#rok-2024">maj 2024</a> (pomiń zadania oznaczone na żółto), <b>bez limitu czasu</b>, żeby zobaczyć, czego nie umiesz. Arkusze 50-punktowe zostaw na próbne matury na czas. Od razu zacznij <a href="#bledy/bl-zeszyt">zeszyt błędów</a>. <span class="src">[zdrowy rozsądek]</span></li>
+    <li>Przejrzyj <a href="#wzory">kartę wzorów</a> – naucz się, <b>gdzie</b> co jest.</li>
+    <li><b>Pt 18 grudnia, 9:00</b> – CKE publikuje nowy próbny arkusz z matematyki (zasady oceniania tego samego dnia ok. 19:00). Jeśli szkoła go nie organizuje – zrób go w domu na czas (180 min), o 9:00, i sprawdź według zasad oceniania, które typy kosztowały punkty. Zobacz, czy arkusz ma już <a href="#egzamin/arkusz">kartę rozwiązań zadań otwartych</a> – CKE tego nie zapowiedziała. <span class="src">[CKE – informacja z 30.09.2026 o arkuszach weryfikujących]</span></li>
+  </ul></div></details>
+  <details><summary><span>Styczeń–luty 2027 – etap 2: zadania z przepisem</span></summary><div class="body"><ul>
+    <li><a href="#mapa/etap-2">Etap 2</a>: cztery otwarte „przepisy” – <a href="#typ-dowody/t-T04">dowód podzielności</a>, <a href="#typ-rownania/t-T13">zadanie tekstowe → układ równań</a>, <a href="#typ-ciagi/t-T21">ciąg arytmetyczny</a>, <a href="#typ-prawdopodobienstwo/t-T37">prawdopodobieństwo</a> – i <a href="#typ-rownania/t-T11">nierówność kwadratowa</a>. Każdy przepis ćwicz na wszystkich zadaniach tego typu z <a href="#typ-liczby">list wg typów</a>.</li>
+    <li><b>Rotacja przepisów</b> (jedno zadanie otwarte dziennie, obok mieszanych zamkniętych): pn – dowód podzielności, wt – układ równań z treści, śr – nierówność kwadratowa, czw – prawdopodobieństwo, pt – ciąg za 3 pkt / wzór funkcji kwadratowej / stereometria. Gotowe listy kroków: <a href="#porady-zadania/pz-przepisy">przepisy na zadania otwarte</a>. <span class="src">[zdrowy rozsądek; typy z arkuszy CKE]</span></li>
+    <li><b>Rachunki bez kalkulatora – 10 min dziennie</b> (nawiasy, minusy, ułamki, wzory skróconego mnożenia), a w ferie nadrób braki z <a href="#podstawy/p-liczby">podstaw</a>. Słaba sprawność rachunkowa to według CKE pierwsza przyczyna utraty punktów. <span class="src">[CKE – sprawozdanie 2026, wnioski pkt 6; egzaminator/nauczyciel – A. Byczkowski, SWPS]</span></li>
+    <li>Koniec stycznia: <a href="#rok-2024-12">grudzień 2024 (próbny)</a>; koniec lutego: <a href="#rok-2025-06">czerwiec 2025</a> – na czas.</li>
+    <li>Dyskalkulia albo inna udokumentowana trudność? <b>Teraz</b> zapytaj w szkole o <a href="#dzien-egzaminu/dz-dostosowania">dostosowanie warunków</a> (dokumenty z deklaracją do 7 lutego).</li>
+  </ul></div></details>
+  <details><summary><span>Marzec 2027 – etap 3 + jeden arkusz tygodniowo</span></summary><div class="body"><ul>
+    <li><b>Jeden pełny arkusz na tydzień</b>, na czas, ręcznie, o 9:00 (lista w kalendarzu niżej). Po arkuszu: sprawdzenie <b>wg zasad oceniania</b>, nie tylko odpowiedzi → <a href="#bledy/bl-zeszyt">zeszyt błędów</a> → 2–3 zadania tego typu z listy.</li>
+    <li>Między arkuszami <a href="#mapa/etap-3">etap 3</a>: wzór funkcji kwadratowej, stereometria otwarta, tożsamości trygonometryczne, równanie okręgu.</li>
+    <li><b>Rozwiązania otwartych pisz w ramce</b> – np. prostokąt na pół kartki na jedno zadanie – i tylko w niej, jak na nowej <a href="#egzamin/arkusz">karcie rozwiązań</a>. Żaden dotychczasowy arkusz jej nie ma, więc ten nawyk trzeba wyrobić samemu. <span class="src">[zdrowy rozsądek, na podstawie Informacji CKE 16.3.31 ppkt 3]</span></li>
+    <li><b>Marzec–kwiecień:</b> zapytaj w szkole, czy Twoja OKE ocenia matematykę na ekranie (dyrektorzy dowiedzą się tego na szkoleniach). <span class="src">[CKE – Informacja 1.4.12]</span></li>
+  </ul></div></details>
+  <details><summary><span>Kwiecień 2027 – etap 4 i generalna próba</span></summary><div class="body"><ul>
+    <li>Arkusz tygodniowo dalej; między nimi tylko typy, na których tracisz punkty, i <a href="#mapa/etap-4">etap 4</a>, jeśli celujesz w 70%.</li>
+    <li><b>Wt 27 kwietnia</b> – generalna próba na <a href="#rok-2026">maju 2026</a> (tydzień przed prawdziwą maturą, o 9:00).</li>
+    <li>Ostatnie 2 tygodnie: nic nowego – powtórka „pewniaków” i zeszytu błędów.</li>
+  </ul></div></details>
+  <details><summary><span>Maj 2027</span></summary><div class="body"><ul>
+    <li>1–3 maja: odpoczynek, sen; najwyżej przejrzenie karty wzorów. <a href="#nauka/nk-ostatnie">Ostatnie dni i poranek</a>.</li>
+    <li>4 maja polski, <b>5 maja matematyka</b>. Wieczorem 4 maja przygotuj kalkulator prosty, linijkę, cyrkiel, czarne długopisy (<a href="#dzien-egzaminu/dz-zabrac">lista</a>).</li>
+  </ul></div></details>
+  <p class="small muted">Plan na podstawie naszej analizy arkuszy (pkt na arkusz × poziom wykonania) i harmonogramu CKE na 2027 r. Rady: T. Wierzchowski, egzaminator (RMF24) – najświeższe arkusze jako próba generalna, najpierw zadania zamknięte.</p>
+
+  <h2 id="cel">Cel: zdać czy maksymalizować</h2>
+  <p>Do zdania wystarczy <b>15 z 50 pkt</b>, ale to nie formalność: w 2026 r. matematyki PP nie zdało <b>14%</b> tegorocznych absolwentów (zdało 86%, mediana 60%). <span class="src">[CKE – sprawozdanie 2026, tabela 4]</span> A wynik w procentach liczy się w rekrutacji na studia – tak wyglądała pozycja na tle wszystkich zdających:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Wynik (%)</th><th class="num">30</th><th class="num">50</th><th class="num">60</th><th class="num">70</th><th class="num">80</th><th class="num">90</th></tr></thead>
+    <tbody>
+      <tr><td>centyl 2026</td><td class="num">17</td><td class="num">39</td><td class="num">52</td><td class="num">64</td><td class="num">75</td><td class="num">87</td></tr>
+      <tr><td>centyl 2025</td><td class="num">17</td><td class="num">38</td><td class="num">49</td><td class="num">60</td><td class="num">70</td><td class="num">82</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Centyl = odsetek zdających, którzy mieli wynik taki sam albo niższy. Np. 90% w 2026 r. = 87. centyl, czyli lepiej niż ok. 87% zdających. Źródło: CKE – skale centylowe wyników, maj 2025 i maj 2026 (matematyka, poziom podstawowy).</p>
+  <div class="grid">
+    <div class="card"><h3>Cel „zdać” – ok. 20 pkt</h3><ul class="tips">
+      <li><b>Celuj w ok. 20 pkt</b> – 5 pkt zapasu nad progiem na stres i pomyłki. <span class="src">[zdrowy rozsądek]</span></li>
+      <li><b>Pewne punkty:</b> cały <a href="#mapa/etap-1">etap 1 mapy</a> (funkcja z wykresu, statystyka, trygonometria, potęgi, logarytm, funkcja liniowa, proste równoległe, kąty w okręgu, prawdopodobieństwo) + <a href="#typ-rownania/t-T11">nierówność kwadratowa</a> (najłatwiejsze zadanie otwarte: 73% w 2026) + <a href="#typ-liczby/t-T05">procent składany</a> (83% w 2026). <span class="src">[CKE – sprawozdania 2025 i 2026; nasza analiza typów]</span></li>
+      <li><b>Nie pomijaj dowodu podzielności</b> (2 pkt). Był w każdym arkuszu 2023–2026 i we wszystkich arkuszach 50-punktowych, zawsze z tym samym przepisem – a rozwiązuje go tylko ok. 32–36% zdających. Rada „pomiń dowody” dotyczy dowodów geometrycznych. <span class="src">[CKE – arkusze i sprawozdania 2025–2026; <a href="#porady-zadania/pz-dowody">przepis</a>]</span></li>
+      <li><b>Pierwszy punkt w każdym zadaniu otwartym</b> (oznaczenia, rysunek, zależność z treści, |Ω|) i odpowiedź w <b>każdym</b> zadaniu zamkniętym. <a href="#zasady/z-pierwszy">Za co jest pierwszy punkt</a>. <span class="src">[CKE – zasady oceniania 2025–2026]</span></li>
+      <li><b>Świadomie odpuść</b> naukę dowodu geometrycznego, twierdzenia cosinusów i pełnej optymalizacji – na egzaminie zapisz w nich tylko pierwszy krok. <span class="src">[zdrowy rozsądek; poziom wykonania: 27% (dowód geometryczny 2026), 38% (optymalizacja 2025)]</span></li>
+    </ul></div>
+    <div class="card"><h3>Cel 80–100% – „maksymalizuj”</h3><ul class="tips">
+      <li><b>Rozumowanie i strategia (obszar IV wymagań)</b> dały w 2026 r. <b>18 z 50 pkt</b> przy poziomie wykonania tylko <b>47%</b> – to one odróżniają 90% od 70%. <span class="src">[CKE – sprawozdanie 2026, opis arkusza i komentarz]</span></li>
+      <li>Wszystkie etapy <a href="#mapa">mapy</a>, w tym wzór funkcji kwadratowej, stereometria otwarta, ciąg za 3 pkt, optymalizacja.</li>
+      <li><b>Dowody geometryczne i planimetria</b>: <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/materialy_dodatkowe/matematyka/Matematyka%20%E2%80%93%20zbior%20zadan%20na%20poziomie%20podstawowym.pdf" target="_blank" rel="noopener">zbiór zadań CKE (PDF)</a> i arkusze czerwcowe/sierpniowe (<a href="#inne">Inne arkusze</a>). W 2026 r. planimetria dała 6 pkt, w 2025 r. – 2 pkt: tego działu nie da się „wyuczyć typami”. <span class="src">[CKE; nasza analiza arkuszy]</span></li>
+      <li><b>Zero strat „za formę”</b>: nawiasy przedziałów, dziedzina, dokładny wynik zamiast zaokrąglenia, odpowiedź końcowa. <a href="#zasady/z-zapis">Zasady zapisu</a>. <span class="src">[CKE – zasady oceniania]</span></li>
+      <li>Pochodna w optymalizacji jest dozwolona, ale trzeba uzasadnić, że to maksimum – inaczej najwyżej 3 z 4 pkt. <span class="src">[CKE – zasady 2025, zad. 31, uwaga 5]</span></li>
+      <li>Każdy punkt powyżej 80% mocno przesuwa pozycję: 80% → 75. centyl, 90% → 87. centyl (2026).</li>
+    </ul></div>
+  </div>
+
+  <h2 id="probne">Kalendarz próbnych matur</h2>
+  <p>Pełna matura = <b>180 min</b>, na papierze, ręcznie, z kalkulatorem prostym i kartą wzorów, rano. Potem sprawdzenie według zasad oceniania CKE (<a href="#zasady">jak czytać zasady</a>). Wszystkie arkusze poniżej są w formacie od 2025 r. (50 pkt).</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Kiedy</th><th>Arkusz</th><th>Po co</th></tr></thead>
+    <tbody>
+      <tr><td><b>pt 18 grudnia</b></td><td>nowy arkusz próbny CKE (publikacja 9:00, zasady ok. 19:00)</td><td>diagnoza startowa na niepublikowanych zadaniach</td></tr>
+      <tr><td>koniec stycznia</td><td><a href="#rok-2024-12">grudzień 2024 (próbny)</a></td><td>po etapie 1 mapy</td></tr>
+      <tr><td>koniec lutego</td><td><a href="#rok-2025-06">czerwiec 2025</a></td><td>po etapie 2 (przepisy)</td></tr>
+      <tr><td>1. tydz. marca</td><td><a href="#rok-2026-03">marzec 2026 (próbny)</a></td><td>od teraz arkusz co tydzień</td></tr>
+      <tr><td>2. tydz. marca</td><td><a href="#rok-2025-08">sierpień 2025</a></td><td></td></tr>
+      <tr><td>3. tydz. marca</td><td><a href="#rok-2025">maj 2025</a></td><td>pierwszy majowy w nowym formacie</td></tr>
+      <tr><td>4. tydz. marca</td><td><a href="#rok-2026-06">czerwiec 2026</a></td><td></td></tr>
+      <tr><td>poł. kwietnia</td><td><a href="#rok-2026-08">sierpień 2026</a></td><td>najnowszy arkusz poza majem</td></tr>
+      <tr><td>wt 27 kwietnia</td><td><a href="#rok-2026">maj 2026</a></td><td>generalna próba (pn polski, wt matematyka, czw–pt angielski)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Starsze arkusze (maj 2023–2024, czerwiec/sierpień 2023–2024, diagnostyczne 2022–2023 – 46 pkt) służą do ćwiczenia pojedynczych typów: w <a href="#inne">Innych arkuszach</a> i na listach typów. Spotkasz się z radą, by ćwiczyć na arkuszach z lat 2015–2020 – pochodzi z czasu, gdy arkuszy w nowym formacie jeszcze nie było; dziś są nieaktualne jako główny materiał (inny format i zakres), co najwyżej do pojedynczych typów z pominięciem usuniętych tematów. Źródło dat: komunikat dyrektora CKE o harmonogramie 2027 r.; informacja dyrektora CKE z 30.09.2026 o arkuszach próbnych (matematyka PP: 18.12.2026, 9:00).</p>
+
+  <h2 id="postep">Twój postęp</h2>
+  <div class="kpi">
+    <div class="card"><b data-progress="mat:"></b><span class="small muted">wszystkich zadań „Umiem”</span></div>
+    <div class="card"><b data-progress="mat:2026-05:"></b><span class="small muted">maj 2026</span></div>
+    <div class="card"><b data-progress="mat:2025-05:"></b><span class="small muted">maj 2025</span></div>
+    <div class="card"><b data-progress="mat:2024-05:"></b><span class="small muted">maj 2024</span></div>
+    <div class="card"><b data-progress="mat:2023-05:"></b><span class="small muted">maj 2023</span></div>
+    <div class="card"><b data-progress="mat:arkusz:"></b><span class="small muted">próbnych matur na czas</span></div>
+  </div>
+  <p class="small muted">Postęp zapisuje się tylko w tej przeglądarce (na tym telefonie / komputerze). Postęp według typów: <a href="#mapa">Mapa nauki</a> („Umiem x/y” przy każdym kroku).</p>
+</section>
+
+<!-- ============================ START › JAK WYGLĄDA EGZAMIN ============================ -->
+<section class="view" id="v-egzamin" hidden>
+  <h1>Jak wygląda egzamin</h1>
+  <p class="lead">Jeden arkusz, 180 minut, 50 punktów, zdajesz od 30%: z czego składa się arkusz (w 2027 r. z nową kartą rozwiązań), formy zadań, jak oceniają, w jakiej kolejności idą działy i jak wypadały wyniki w latach 2023–2026.</p>
+  <p class="see">Zobacz też: <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a> · <a href="#zasady">Zasady oceniania w pigułce</a> · <a href="#porady-zadania/pz-przejscia">3 przejścia na egzaminie</a></p>
+
+  <div class="facts">
+    <div><span>Kiedy</span><b>środa, 5 maja 2027</b><small>godz. 9:00</small></div>
+    <div><span>Czas</span><b>180 minut</b><small>3 godziny, bez przerwy</small></div>
+    <div><span>Do zdobycia</span><b>50 punktów</b><small>ok. 31–33 zadania (ok. 35 pozycji)</small></div>
+    <div><span>Zdajesz od</span><b>15 punktów</b><small>30% – próg zdania</small></div>
+    <div><span>Wyniki</span><b>9 lipca 2027</b><small>w szkole i w ZIU</small></div>
+  </div>
+
+  <h2 id="arkusz">Z czego składa się arkusz w 2027 r.</h2>
+  <p>W 2027 r. matematyka na poziomie podstawowym jako <b>jedyny przedmiot</b> ma arkusz z trzech części (forma standardowa „100”):</p>
+  <div class="tiers">
+    <div class="tier-row"><span class="tag A">1</span><div><b>Zeszyt zadań egzaminacyjnych</b> – zadania zamknięte, a przy zadaniach otwartych tylko informacja, że rozwiązanie zapisuje się na karcie rozwiązań. Możesz w nim liczyć i rysować; brudnopis nie jest oceniany. <span class="src">[CKE – Informacja, pkt 1.4.8]</span></div></div>
+    <div class="tier-row"><span class="tag A">2</span><div><b>Karta odpowiedzi</b> (na perforacji przy ostatniej stronie albo luzem) – zaznaczasz na niej odpowiedzi do zadań zamkniętych. <b>Odpowiedź zaznaczona na karcie odpowiedzi jest ostateczna</b>, niezależnie od tego, co zaznaczyłeś w zeszycie. <span class="src">[CKE – Informacja, pkt 1.4.10, 16.3.49]</span></div></div>
+    <div class="tier-row"><span class="tag B">3</span><div><b>Karta rozwiązań zadań otwartych – nowość 2027.</b> 16–20 stron (z osobną numeracją) wszytych lub włożonych do środka zeszytu; <b>na niej każdy zdający zapisuje rozwiązania zadań otwartych</b>, w miejscu przeznaczonym na dane zadanie i <b>tylko w polach oznaczonych czerwonymi kratkami</b> – zapisy poza nimi nie zostaną sczytane przez skaner. Na każdej nieparzystej stronie karty wpisujesz PESEL i naklejasz naklejkę. <span class="src">[CKE – Informacja, pkt 1.4.7 ppkt 1c, 1.4.9, 2.1 (Tabela 1, Rys. 1A), 16.3.24, 16.3.31 ppkt 3]</span></div></div>
+  </div>
+  <p><b>Dlaczego:</b> w 2027 r. prace z matematyki PP będą – w wybranych OKE – sprawdzane przez egzaminatorów na ekranie komputera (system OnE, „e-ocenianie”), dlatego zmienia się format arkusza. Informację, czy dana OKE ocenia na ekranie, dyrektorzy szkół dostaną na szkoleniach w marcu–kwietniu 2027 r. <span class="src">[CKE – Informacja, „Zmiany w 2027 r.” pkt 3; pkt 1.4.12]</span> Arkusze w formie dostosowanej (np. dla osób słabowidzących) nie mają karty rozwiązań – wtedy piszesz w zeszycie. <span class="src">[CKE – Informacja, przypis 1 do pkt 1.4.7]</span></p>
+  <p><b>Karta rozwiązań jest w każdym arkuszu standardowym</b> z matematyki PP – niezależnie od tego, czy Twoja OKE ocenia na ekranie (Tabela 1 i definicja arkusza nie robią tu wyjątków). PESEL wpisujesz na każdej nieparzystej stronie karty; naklejkę z kodem naklejasz tam, jeśli przekazana naklejka jest właściwa – w OKE z e-ocenianiem zespół nadzorujący dopilnuje, żebyś miał ich wystarczająco dużo. <span class="src">[CKE – Informacja, pkt 1.4.7, 2.1 (Tabela 1), 16.3.8, 16.3.24]</span> Jeśli Twoja praca była oceniana na ekranie, na wglądzie zobaczysz wydruk ocenionego zadania albo tabelę punktów za każde zadanie otwarte. <span class="src">[CKE – Informacja 29.1.11 ppkt 2]</span></p>
+  <div class="note warn"><p><b>Co z tego wynika dla Ciebie:</b></p><ul>
+    <li>Arkusze z lat 2023–2026 na tej stronie mają miejsce na rozwiązanie pod zadaniem – na maturze 2027 rozwiązania otwarte piszesz na osobnej karcie. <b>Od stycznia pisz rozwiązania w ramce ograniczonej wielkości i tylko w niej</b>, a odpowiedzi zamknięte przenoś na kartę odpowiedzi <b>na bieżąco</b>. <span class="src">[zdrowy rozsądek, na podstawie Informacji CKE]</span></li>
+    <li><b>Zadania „uzupełnij” (z luką)</b> są w informatorze zadaniami <b>otwartymi</b>, a zeszyt zadań z matematyki PP ma zawierać „wyłącznie zadania egzaminacyjne zamknięte”. Najpewniej więc odpowiedzi do luk też wpiszesz na karcie rozwiązań – to nasz wniosek, CKE nie pisze tego wprost. <span class="src">[CKE – Informacja, pkt 1.4.8 ppkt 1; informator, „Zadania otwarte z luką”]</span></li>
+    <li>CKE <b>nie zapowiedziała</b>, czy próbny arkusz z 18 grudnia 2026 r. będzie miał kartę rozwiązań. Jeśli tak – to najlepszy trening nowego układu (i odpowiedź na pytanie o luki).</li>
+    <li>W marcu–kwietniu <b>zapytaj w szkole</b>, czy Twoja OKE ocenia matematykę na ekranie. Na sposób pisania to nie wpływa – czerwone kratki obowiązują zawsze.</li>
+  </ul></div>
+
+  <h2 id="formy">Formy zadań i punkty</h2>
+  <p>Arkusz ma ok. 31–33 zadań (z podpunktami ok. 35 pozycji punktowanych). Od 2025 r. obowiązują nowe, odchudzone wymagania i arkusz na 50 pkt (wcześniej 46).</p>
+  <p>Według informatora CKE arkusz ma <b>od 27 do 39 zadań</b>: 20–25 zamkniętych (razem <b>25 pkt</b>) i 7–14 otwartych (razem <b>25 pkt</b>); zadanie otwarte jest warte 1–4 pkt. Część zadań tworzy <b>wiązki</b> (2–4 zadania o wspólnym kontekście, np. 12.1 i 12.2) – każde zadanie wiązki da się rozwiązać niezależnie od pozostałych, więc nie umiesz 12.1 – i tak rób 12.2. <span class="src">[CKE – informator od 2024/2025, „Opis arkusza egzaminacyjnego”]</span></p>
+  <p>Od 2025 r. <b>usunięto</b> z poziomu podstawowego m.in. nierówności z wartością bezwzględną, grupowanie w wielomianach, ogólne równania wymierne, odbicia wykresów, warunek prostopadłości prostych, twierdzenie o dwusiecznej i odchylenie standardowe; <b>dodano</b> m.in. średnią ważoną, dominantę, ciągi rekurencyjne, funkcję a/x, bryły obrotowe i kąt dwuścienny – tych ostatnich nie ma w arkuszach sprzed 2025 r., ćwicz je w <a href="#inne">arkuszach 50-punktowych</a> i w zbiorze zadań CKE. <span class="src">[CKE – podstawa programowa (Dz.U. 2024 poz. 1019) i informator od 2024/2025]</span></p>
+  <div class="tbl"><table>
+    <thead><tr><th>Forma (punkty w maju)</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th></tr></thead>
+    <tbody>
+      <tr><td>Zamknięte ABCD (+ wybór złożony)</td><td class="num">26</td><td class="num">25</td><td class="num">23</td><td class="num">21</td></tr>
+      <tr><td>Prawda/Fałsz</td><td class="num">1</td><td class="num">2</td><td class="num">2</td><td class="num">4</td></tr>
+      <tr><td>Uzupełnij (wpisz liczbę/przedział)</td><td class="num">2</td><td class="num">4</td><td class="num">7</td><td class="num">6</td></tr>
+      <tr><td>Otwarte (obliczenia)</td><td class="num">15</td><td class="num">13</td><td class="num">16</td><td class="num">15</td></tr>
+      <tr><td>Dowód („Wykaż”)</td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="num">4</td></tr>
+      <tr><td><b>Razem</b></td><td class="num">46</td><td class="num">46</td><td class="num">50</td><td class="num">50</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><b>Zadań ABCD jest coraz mniej</b> (26 → 21 pkt), rośnie „uzupełnij” i P/F – na „uzupełnij” nie da się strzelać.</li>
+    <li><b>Zadania otwarte to stale ok. 15 pkt</b> (30%) – tu liczą się punkty częściowe.</li>
+    <li>W 2026 r. pojawił się <b>drugi dowód</b> (geometryczny); dowód podzielności jest co roku.</li>
+  </ul>
+
+  <h3 id="polecenia">Słowniczek poleceń z arkusza</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>W arkuszu jest napisane</th><th>Co masz zrobić</th></tr></thead>
+    <tbody>
+      <tr><td>Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.</td><td>Zaznacz jedną odpowiedź A, B, C albo D.</td></tr>
+      <tr><td>Wybierz odpowiedź A albo B oraz odpowiedź 1., 2. albo 3.</td><td>Zaznacz dwie rzeczy: jedną literę i jedną cyfrę.</td></tr>
+      <tr><td>Oceń prawdziwość poniższych stwierdzeń. Wybierz P albo F.</td><td>Przy każdym zdaniu zaznacz P (prawda) albo F (fałsz).</td></tr>
+      <tr><td>Uzupełnij zdanie / tabelę.</td><td>Wpisz liczbę, przedział albo literę w puste miejsce.</td></tr>
+      <tr><td>Przyporządkuj / dopasuj.</td><td>Połącz elementy z dwóch list (wpisz litery do tabelki).</td></tr>
+      <tr><td>Oblicz … / Rozwiąż … Zapisz obliczenia.</td><td>Zadanie otwarte: pokaż wszystkie kroki i podaj wynik.</td></tr>
+      <tr><td>Wykaż, że … / Uzasadnij …</td><td>Dowód: pokaż rachunkiem albo słowami, dlaczego to prawda (<a href="#podstawy/p-dowod">przepis</a>).</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="ocena">Jak oceniają</h2>
+  <ul>
+    <li><b>Zadania zamknięte (A–D)</b>: 1 pkt za dobrą odpowiedź, 0 za złą. <b>Nie ma punktów ujemnych</b> – nigdy nie zostawiaj pustego pola.</li>
+    <li><b>Prawda/Fałsz</b>: zwykle punkt tylko wtedy, gdy <b>wszystkie</b> stwierdzenia w zadaniu ocenisz dobrze.</li>
+    <li><b>Uzupełnij</b>: gdy są dwa zdania za 2 pkt – każde jest za 1 pkt osobno.</li>
+    <li><b>Zadania otwarte</b> („Zapisz obliczenia”, „Wykaż”): punkty za kolejne etapy. Dobry pierwszy krok często daje punkt. Błąd rachunkowy przy dobrej metodzie zwykle kosztuje 1 pkt (najwyżej n − 1 punktów).</li>
+    <li>Za <b>„pokonanie zasadniczych trudności”</b> zadania otwartego jest <b>co najmniej połowa</b> jego punktów; w zadaniach za 3 i 4 pkt punktowane są też wcześniejsze etapy – „istotny postęp” i „niewielki postęp, ale konieczny”. Dlatego nigdy nie zostawiaj zadania otwartego pustego. <span class="src">[CKE – informator od 2024/2025, „Zasady oceniania”]</span></li>
+    <li>Sam wynik bez obliczeń w zadaniu otwartym może dać 0 pkt. Instrukcja w arkuszu: „pominięcie argumentacji lub istotnych obliczeń (…) może spowodować, że za to rozwiązanie nie otrzymasz pełnej liczby punktów”.</li>
+  </ul>
+  <p class="small">Szczegóły z zasad oceniania CKE (uwagi ogólne, kiedy jest 0 pkt, zapis przedziałów, zaokrąglenia): <a href="#zasady">Zasady oceniania w pigułce</a>.</p>
+
+  <h3 id="kolejnosc">Kolejność zadań jest stała</h3>
+  <p>Arkusz idzie zgodnie z kolejnością działów podstawy programowej, więc wiadomo, gdzie czego szukać:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Miejsce w arkuszu</th><th>Co tam jest (każdego roku)</th></tr></thead>
+    <tbody>
+      <tr><td>zad. 1–5</td><td>potęgi/pierwiastki, logarytm, wzory skróconego mnożenia</td></tr>
+      <tr><td>zad. 3–7</td><td><b>dowód podzielności (2 pkt)</b></td></tr>
+      <tr><td>zad. 6–10</td><td>nierówność liniowa, równanie iloczynowe, nierówność kwadratowa (2 pkt)</td></tr>
+      <tr><td>zad. 9–11</td><td><b>zadanie tekstowe → układ równań</b></td></tr>
+      <tr><td>zad. 11–14</td><td><b>blok funkcji na jednym wykresie</b> + funkcja liniowa</td></tr>
+      <tr><td>zad. 14–17</td><td>ciągi: arytmetyczny, geometryczny, zadanie otwarte 3 pkt</td></tr>
+      <tr><td>zad. 17–23</td><td>trygonometria, kąty w okręgu, planimetria</td></tr>
+      <tr><td>zad. 22–26</td><td>geometria analityczna (proste, odległość, okrąg)</td></tr>
+      <tr><td>zad. 25–28</td><td>stereometria</td></tr>
+      <tr><td>zad. 27–32</td><td>kombinatoryka, <b>prawdopodobieństwo (2 pkt otwarte)</b>, statystyka</td></tr>
+      <tr><td>ostatnie</td><td>zadanie z kontekstem / optymalizacja</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="zdanie">Kiedy matura jest zdana</h2>
+  <ul>
+    <li>Z matematyki trzeba mieć <b>co najmniej 30%</b>, czyli <b>15 z 50 pkt</b> – tak samo z polskiego i języka obcego. Do matury trzeba też <b>przystąpić</b> do jednego przedmiotu na poziomie rozszerzonym.</li>
+    <li>Nikt nie jest zwolniony z matematyki PP – osoby z opinią o dyskalkulii piszą, ale ich prace ocenia się według dostosowanych zasad. <span class="src">[CKE – Informacja, pkt 8.1, „Ważne!”]</span></li>
+    <li>Wynik w procentach liczy się w rekrutacji na studia – warto celować wyżej niż 30%. Nie zdasz tylko jednego przedmiotu – <a href="#dzien-egzaminu/dz-wyniki">poprawka w sierpniu</a>.</li>
+  </ul>
+
+  <h2 id="wyniki">Wyniki 2023–2026</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Rok (maj)</th><th class="num">Zdających (Formuła 2023)</th><th class="num">Średnia</th><th class="num">Mediana</th><th class="num">Zdało (≥ 30%)</th></tr></thead>
+    <tbody>
+      <tr><td>2025</td><td class="num">258 368</td><td class="num">61%</td><td class="num">62%</td><td class="num">85%</td></tr>
+      <tr><td>2026</td><td class="num">324 225</td><td class="num">59%</td><td class="num">60%</td><td class="num">86%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Źródło: sprawozdania CKE z matematyki 2025 i 2026, tabela 4 („odsetek sukcesów”). Sprawozdania: <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Informacje_o_wynikach/2026/sprawozdanie_matura_2026_matematyka.pdf" target="_blank" rel="noopener">2026 (PDF, CKE)</a> · <a href="https://www.oke.waw.pl/wp-content/uploads/2025/09/sprawozdanie_matura2025_matematyka.pdf" target="_blank" rel="noopener">2025 (PDF, kopia OKE Warszawa)</a> – warto przeczytać komentarz do zadań otwartych: są tam skany prawdziwych rozwiązań, poprawnych i błędnych. Pozycja wyniku na tle innych (centyle): <a href="#start/cel">Cel: zdać czy maksymalizować</a>. Sprawozdań za 2023 i 2024 r. (stary arkusz 46 pkt, inne grono zdających – w 2023 tylko licea) nie przeglądaliśmy – są na <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/wyniki/" target="_blank" rel="noopener">cke.gov.pl → wyniki</a>.</p>
+  <p>Gdzie punkty uciekają (2025–2026, poziom wykonania): najłatwiejsze są zamknięte zadania rachunkowe; z otwartych najlepiej idzie <b>nierówność kwadratowa (73%)</b>, najgorzej <b>dowód geometryczny (27%)</b>, dowód podzielności (36%) i układ równań z treści (35%). CKE jako główne przyczyny niepowodzeń wymienia słabą sprawność rachunkową, błędy w przekształceniach, brak sprawdzenia sensu wyniku i nieuważne czytanie treści. <a href="#bledy">Najczęstsze błędy</a>.</p>
+  <p class="small muted">Źródło: sprawozdanie CKE 2026, „Wnioski i rekomendacje – poziom podstawowy” pkt 4–6; nasza analiza wskaźników wykonania (sprawozdania 2025, 2026).</p>
+</section>
+
+<!-- ============================ START › DZIEŃ EGZAMINU I PROCEDURY ============================ -->
+<section class="view" id="v-dzien-egzaminu" hidden>
+  <h1>Dzień egzaminu i procedury</h1>
+  <p class="lead">Terminy, co zabrać (kalkulator prosty, linijka, cyrkiel – karta wzorów od szkoły), co dzieje się na sali krok po kroku, co zrobić w razie choroby, jak dostać dostosowanie warunków i co możesz zrobić po wynikach. Każda zasada ma źródło w dokumentach CKE na rok 2027.</p>
+  <p class="see">Zobacz też: <a href="#egzamin">Jak wygląda egzamin</a> · <a href="#egzamin/arkusz">Nowa karta rozwiązań</a> · <a href="#porady-zadania/pz-przejscia">3 przejścia</a> · <a href="#nauka/nk-ostatnie">Ostatnie dni przed egzaminem</a></p>
+  <p class="small muted">Skróty w nawiasach: <b>Informacja</b> = <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820%20EM%202027%20Informacja%20fin%20p3_261009.pdf" target="_blank" rel="noopener">Informacja o sposobie organizacji i przeprowadzania egzaminu maturalnego w roku szkolnym 2026/2027</a> (CKE, 20.08.2026, aktualizacja 5.10.2026), numer = sekcja.punkt; <b>Przybory</b>, <b>Harmonogram</b>, <b>Dostosowania</b> = komunikaty dyrektora CKE z 20.08.2026 (linki na dole).</p>
+
+  <h2 id="dz-terminy">Terminy 2026/2027</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Kiedy</th><th>Co</th><th>Źródło</th></tr></thead>
+    <tbody>
+      <tr><td>pt 18 grudnia 2026, 9:00</td><td>CKE publikuje próbny arkusz z matematyki PP (zasady oceniania tego samego dnia ok. 19:00).</td><td class="small">Informacja dyrektora CKE z 30.09.2026</td></tr>
+      <tr><td><b>do 7 lutego 2027</b> (można też 8.02, bo 7.02 to niedziela)</td><td>Ostateczna deklaracja: przedmioty i poziomy. Razem z nią – jeśli szkoła ich nie ma – dokumenty do dostosowań (np. opinia poradni o dyskalkulii).</td><td class="small">Informacja 7.1.3–7.1.5</td></tr>
+      <tr><td><b>do 10 lutego 2027</b></td><td>Szkoła informuje cię na piśmie, jakie dostosowania warunków ci przyznano.</td><td class="small">Informacja 8.1.22; Dostosowania pkt 19</td></tr>
+      <tr><td>do 15 lutego 2027</td><td>Oświadczasz, czy z tych dostosowań korzystasz.</td><td class="small">Informacja 8.1.23; Dostosowania pkt 20</td></tr>
+      <tr><td><b>śr 5 maja 2027, 9:00</b></td><td>Matematyka PP – 180 min.</td><td class="small">Harmonogram</td></tr>
+      <tr><td><b>śr 2 czerwca 2027, 9:00</b></td><td>Termin dodatkowy z matematyki PP (tylko za zgodą dyrektora OKE – zob. <a href="#dzien-egzaminu/dz-choroba">choroba</a>).</td><td class="small">Harmonogram (termin dodatkowy); Informacja 13.3.6–7</td></tr>
+      <tr><td><b>9 lipca 2027</b></td><td>Wyniki, świadectwa (wyniki także w ZIU – ziu.gov.pl).</td><td class="small">Harmonogram; Informacja 32.1</td></tr>
+      <tr><td>do 16 lipca 2027</td><td>Oświadczenie o przystąpieniu do poprawki (7 dni od wyników).</td><td class="small">Informacja 13.4.2</td></tr>
+      <tr><td>pn 23 sierpnia 2027, 9:00</td><td>Poprawka (część pisemna); wyniki 10 września.</td><td class="small">Harmonogram</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="dz-zabrac">Co zabrać (i czego nie)</h2>
+  <ul class="tips">
+    <li><b>Dokument ze zdjęciem</b> (legitymacja, dowód osobisty). Na salę wchodzisz pojedynczo, okazujesz go i losujesz numer stolika. Możesz pokazać mDowód w mObywatelu, ale telefon potem i tak musi zostać poza salą. <span class="src">[CKE – Informacja 16.2.4 i „Ważne!” pod nim]</span></li>
+    <li><b>2–3 długopisy lub pióra z czarnym tuszem.</b> Długopisy zmazywalne/ścieralne są zakazane; korektora nie używasz – błędy wyraźnie przekreślasz. <b>Rysunki też długopisem – nie ołówkiem.</b> <span class="src">[CKE – Przybory, Formuła 2023 pkt 1 i przypis 6; instrukcja w arkuszu, pkt 7–8]</span></li>
+    <li><b>Linijka i cyrkiel</b> – obowiązkowo. <span class="src">[CKE – Przybory, Formuła 2023 pkt 2, tabela: matematyka]</span></li>
+    <li><b>Kalkulator prosty – obowiązkowo.</b> Dozwolony jest tylko taki, który „umożliwia wykonywanie tylko dodawania, odejmowania, mnożenia, dzielenia, ewentualnie obliczanie procentów lub pierwiastków kwadratowych z liczb”. <b>Kalkulator naukowy</b> (sin, log, potęgi o dowolnym wykładniku) jest w 2027 r. dozwolony tylko na fizyce i chemii – <b>na matematyce nie</b>. Kalkulator w telefonie odpada (telefon zostaje poza salą). <span class="src">[CKE – Przybory, Formuła 2023 pkt 2 (tabela) i pkt 5]</span></li>
+    <li><b>Kalkulator prosty nie potęguje i nie liczy sinusów:</b> potęgi licz mnożeniem (1,06³ = 1,06 · 1,06 · 1,06), a wartości sin, cos i tg bierz z tablicy na końcu karty wzorów (rozdz. 17, s. 34). Przed egzaminem sprawdź na swoim modelu klawisze √ i % i przelicz na nim procent składany z arkusza. <span class="src">[CKE – Przybory pkt 5; Wybrane wzory, rozdz. 17; egzaminator/nauczyciel – T. Wierzchowski (RMF24); zdrowy rozsądek]</span></li>
+    <li><b>Kto przynosi kalkulator, linijkę i cyrkiel – ty czy szkoła</b> – ogłasza dyrektor szkoły. Zapytaj wcześniej; najlepiej miej własny kalkulator, który znasz, i przećwicz na nim arkusze. <span class="src">[CKE – Przybory, przypis * do tabeli; Informacja 16.3.4]</span></li>
+    <li><b>Karty „Wybrane wzory matematyczne” nie przynosisz</b> – dostajesz ją od szkoły razem z arkuszem (ta sama broszura na poziomie podstawowym i rozszerzonym). Przed rozerwaniem banderol przewodniczący poleci sprawdzić, czy to właściwa wersja; złą wymieniają. Poznaj ją wcześniej: <a href="#wzory">Karta wzorów</a>. <span class="src">[CKE – Przybory, tabela: „Wybrane wzory… – obowiązkowo – szkoła”; Informacja 2.2.3, 16.3.5–7]</span></li>
+    <li><b>Butelka wody</b> – może stać na podłodze przy nodze stolika. <span class="src">[CKE – Informacja 16.2.3]</span></li>
+    <li><b>Leki i sprzęt medyczny</b> – możesz z nich korzystać, jeśli zgłosisz to dyrektorowi szkoły (przewodniczącemu zespołu egzaminacyjnego) <b>przed</b> egzaminem. <span class="src">[CKE – Informacja 16.2.11; Przybory pkt 4]</span></li>
+    <li><b>Telefon, smartwatch, słuchawki i każde urządzenie z łącznością zostają poza salą.</b> Wniesienie albo użycie niedozwolonych urządzeń lub materiałów (także własnych ściąg ze wzorami) to podstawa do unieważnienia egzaminu. <span class="src">[CKE – Informacja 16.2.1, 16.3.1, 16.3.31 ppkt 5]</span></li>
+    <li>Przyjdź z zapasem (np. ok. 30 min przed godziną wejścia podaną przez szkołę) i jedź znaną drogą. <span class="src">[zdrowy rozsądek]</span></li>
+  </ul>
+
+  <h2 id="dz-sala">Na sali krok po kroku</h2>
+  <ol class="steps">
+    <li><b>Spóźnienie.</b> Po rozdaniu arkuszy spóźnieni nie są wpuszczani. Wyjątkowo przewodniczący zespołu nadzorującego może wpuścić spóźnionego – najpóźniej do chwili zapisania na tablicy godziny rozpoczęcia i zakończenia – ale taka osoba kończy o tej samej godzinie co wszyscy. <span class="src">[CKE – Informacja 16.3.33]</span></li>
+    <li><b>Przybory i karta wzorów.</b> Przewodniczący sprawdza, czy masz kalkulator i pozostałe przybory, i poleca sprawdzić broszurę „Wybrane wzory matematyczne”. <span class="src">[CKE – Informacja 16.3.4–7]</span></li>
+    <li><b>Sprawdź naklejki z numerem PESEL</b> – na matematyce dostajesz ich więcej (także na kartę rozwiązań). <span class="src">[CKE – Informacja 16.3.8–9]</span></li>
+    <li><b>Sprawdź, czy arkusz jest kompletny</b> (po rozerwaniu banderol, na polecenie): liczba stron i zadań podana w instrukcji, kolejno ponumerowane strony, <b>zeszyt zadań, karta odpowiedzi i karta rozwiązań zadań otwartych</b> (karta ma osobną numerację stron). Brak strony albo wadliwy druk zgłoś od razu – dostaniesz arkusz rezerwowy. <span class="src">[CKE – Informacja 16.3.19–21; instrukcja w arkuszu, pkt 1]</span></li>
+    <li><b>Zakoduj arkusz:</b> PESEL i naklejka na stronie tytułowej, na karcie odpowiedzi <b>i na każdej nieparzystej stronie karty rozwiązań</b>. Naklejki na karcie rozwiązań – jeśli przekazana naklejka jest właściwa; w OKE z e-ocenianiem zespół sprawdza, czy masz ich wystarczająco. Nie podpisujesz się imieniem i nazwiskiem. <span class="src">[CKE – Informacja 16.3.8, 16.3.24–25]</span></li>
+    <li>Przed startem przewodniczący przypomni: odpowiedzi do zadań zamkniętych przenosisz na kartę odpowiedzi <b>w czasie na rozwiązywanie</b> (nie ma na to dodatkowego czasu), a rozwiązania zadań otwartych piszesz na karcie rozwiązań – <b>tylko w polach w czerwonych kratkach</b>, bo zapisy poza nimi nie zostaną sczytane przez skaner. <span class="src">[CKE – Informacja 16.3.31 ppkt 2–3]</span> Rozwiązania otwartych pisz <b>od razu na karcie rozwiązań</b>, a brudnopisu używaj tylko do rachunków pobocznych – zapisy w brudnopisie nie są oceniane, a przepisywanie całych rozwiązań na końcu zabiera czas. <span class="src">[instrukcja w arkuszu 2026, pkt 10; zdrowy rozsądek]</span></li>
+    <li>Zespół nadzorujący odpowiada tylko na pytania o kodowanie i instrukcję – zadań nie wyjaśnia. <span class="src">[CKE – Informacja 16.2.9]</span></li>
+    <li>Wyjść z sali można tylko w uzasadnionym przypadku – po podniesieniu ręki i za zgodą; arkusz zostaje zamknięty na stoliku, czas nieobecności jest notowany. <span class="src">[CKE – Informacja 16.2.13]</span></li>
+    <li><b>Na 10 minut przed końcem przewodniczący poda, ile czasu zostało, i przypomni o przeniesieniu odpowiedzi na kartę odpowiedzi.</b> Odpowiedź do zadania zamkniętego zaznaczona na karcie odpowiedzi jest ostateczna, niezależnie od tej w zeszycie (rozwiązania otwartych ocenia się z karty rozwiązań). Przenoś na bieżąco, po każdej stronie – nie zostawiaj tego na ostatnie 10 minut. <span class="src">[CKE – Informacja 16.3.48–49]</span></li>
+    <li>Po czasie członek zespołu przy twoim stoliku sprawdza kompletność: zeszyt, karta odpowiedzi i karta rozwiązań. Skończysz wcześniej – podnieś rękę, zamknij arkusz; lepiej jednak wykorzystać czas na sprawdzenie karty odpowiedzi. <span class="src">[CKE – Informacja 16.3.46, 16.3.50; zdrowy rozsądek]</span></li>
+  </ol>
+  <p class="small">Jak rozłożyć 180 minut: <a href="#porady-zadania/pz-przejscia">Na egzaminie: 3 przejścia</a>.</p>
+
+  <h2 id="dz-choroba">Choroba albo wypadek</h2>
+  <ul class="tips">
+    <li>Jeśli choroba albo zdarzenie losowe nie pozwala ci przystąpić do egzaminu, możesz zdawać w <b>terminie dodatkowym – z matematyki PP w środę 2 czerwca 2027, 9:00</b>. Zgodę daje dyrektor OKE na <b>udokumentowany wniosek</b> (formularz – załącznik 6 do Informacji, np. z zaświadczeniem lekarskim). <span class="src">[CKE – Informacja 13.3.1, 13.3.6–7; Harmonogram (termin dodatkowy)]</span></li>
+    <li><b>Wniosek składasz (a jeśli jesteś niepełnoletni – rodzice) do dyrektora swojej szkoły nie później niż w dniu, w którym odbywa się egzamin z tego przedmiotu.</b> Najlepiej od razu rano zadzwoń do szkoły. Dyrektor OKE rozpatruje wniosek w ciągu 2 dni; jego decyzja jest ostateczna. <span class="src">[CKE – Informacja 13.3.2–3]</span></li>
+    <li>Jeśli źle się poczujesz w trakcie i przerwiesz egzamin, dyrektor OKE zdecyduje (w porozumieniu z tobą), czy praca idzie do oceny, czy dostajesz termin dodatkowy – ale wniosek trzeba złożyć <b>w dniu egzaminu</b>. Samo przerwanie nie daje automatycznie prawa do terminu dodatkowego, a jeśli wrócisz do pisania, czasu się nie przedłuża. <span class="src">[CKE – Informacja 24.2.1, 24.2.3]</span></li>
+    <li>Poprawka w sierpniu to co innego: jest dla osób, które przystąpiły do wszystkich egzaminów obowiązkowych i do jednego przedmiotu rozszerzonego, a nie zdały tylko jednego obowiązkowego. <span class="src">[CKE – Informacja 13.4.1]</span></li>
+  </ul>
+
+  <h2 id="dz-dostosowania">Dostosowania warunków – termin 10 lutego 2027</h2>
+  <ul class="tips">
+    <li>Dostosowanie to np. dłuższy czas, oddzielna sala, <b>nieprzenoszenie odpowiedzi na kartę odpowiedzi</b> („N” na naklejce) albo <b>dostosowane zasady oceniania</b> dla osób ze specyficznymi trudnościami w uczeniu się („DZO”), przerwy na lek. <span class="src">[CKE – Informacja 8.1 („Ważne!”), 16.1.1; Dostosowania, część A pkt 2]</span></li>
+    <li><b>Dyskalkulia:</b> z matematyki PP nikt nie jest zwolniony, ale prace osób z opinią poradni o dyskalkulii ocenia zespół ze specjalistą według dostosowanych zasad (np. pomyłki z przestawienia cyfr czy przepisania nie są błędami merytorycznymi). <span class="src">[CKE – Informacja 8.1, „Ważne!”; zasady oceniania 2026, „Ocena prac osób ze stwierdzoną dyskalkulią”]</span></li>
+    <li>Podstawą jest dokument: orzeczenie, zaświadczenie lekarskie, <b>opinia poradni psychologiczno-pedagogicznej o specyficznych trudnościach w uczeniu się</b> albo opinia rady pedagogicznej. Sama opinia o objęciu pomocą psychologiczno-pedagogiczną (np. tylko z powodu ADHD) nie wystarcza. <span class="src">[CKE – Informacja 8.1.7 i „Ważne!” pod nim]</span></li>
+    <li><b>Dokumenty oddajesz razem z deklaracją – do 7 (8) lutego.</b> Rada pedagogiczna wybiera sposób dostosowania, szkoła <b>do 10 lutego</b> informuje cię na piśmie, a ty <b>do 15 lutego</b> oświadczasz, czy korzystasz. Opinię poradni może dostać też uczeń szkoły średniej (wniosek przez dyrektora szkoły) – ale to trwa, więc nie zwlekaj. <span class="src">[CKE – Informacja 7.1.5, 8.1.8 (przypis 24), 8.1.22–23; Dostosowania pkt 19–20]</span></li>
+    <li>Nagła sytuacja po 10 lutego (np. złamana ręka): szkoła ustala dostosowanie niezwłocznie, a zaświadczenie lekarskie możesz donieść później. <span class="src">[CKE – Dostosowania pkt 21; Informacja 8.1.14]</span></li>
+  </ul>
+
+  <h2 id="dz-wyniki">Po egzaminie i po wynikach</h2>
+  <ul class="tips">
+    <li><b>Zastrzeżenia do przebiegu egzaminu</b> (np. naruszenie przepisów, hałas, który przeszkadzał): w ciągu <b>2 dni roboczych</b> od egzaminu, z uzasadnieniem, do dyrektora OKE (formularz – załącznik 22a). OKE odpowiada w 7 dni; od jej decyzji można się odwołać do dyrektora CKE w 3 dni robocze. <span class="src">[CKE – Informacja 28.3.1–4]</span></li>
+    <li><b>Wyniki: 9 lipca 2027</b> – w szkole (świadectwo) i w ZIU (ziu.gov.pl), także punkty za każde zadanie. <span class="src">[CKE – Harmonogram; Informacja 32.1, tabela, pkt 16]</span></li>
+    <li><b>Wgląd do pracy:</b> w ciągu 6 miesięcy od wydania świadectw możesz obejrzeć swoją ocenioną pracę w OKE (wniosek – załącznik 25a, także przez ZIU). OKE wyznacza termin w ciągu 7 dni roboczych; wgląd trwa co najmniej 30 minut, możesz robić zdjęcia telefonem, dostajesz do wglądu zasady oceniania. Zadania oceniane na ekranie (e-ocenianie) pokazuje się jako wydruk ocenionego zadania albo tabelę punktów za każde zadanie otwarte. Wnioski są rozpatrywane według kolejności – złóż go od razu po wynikach. <span class="src">[CKE – Informacja 29.1.1–6, 29.1.11 (w tym ppkt 2 – OnE)]</span></li>
+    <li><b>Weryfikacja sumy punktów:</b> wniosek z uzasadnieniem w ciągu <b>2 dni roboczych od wglądu</b> (załącznik 25b). Odpowiedź w 14 dni; przy zastrzeżeniach merytorycznych pracę ocenia inny egzaminator. Od wyniku weryfikacji możesz w 7 dni odwołać się do Kolegium Arbitrażu Egzaminacyjnego (tylko zadania otwarte). Na matematyce warto, gdy w zadaniu otwartym nie dostałeś punktu za etap, który jest w zasadach oceniania. <span class="src">[CKE – Informacja 29.1.12–17, 29.2.1–2]</span></li>
+    <li><b>Poprawka:</b> jeśli nie zdasz tylko jednego przedmiotu obowiązkowego, w ciągu 7 dni od wyników (do 16 lipca) składasz oświadczenie; poprawka pisemna 23 sierpnia 2027, 9:00. <span class="src">[CKE – Informacja 13.4.1–6; Harmonogram]</span></li>
+  </ul>
+  <p class="small muted">Źródła (CKE, wszystkie z 20.08.2026): <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820%20EM%202027%20Informacja%20fin%20p3_261009.pdf" target="_blank" rel="noopener">Informacja o sposobie organizacji i przeprowadzania EM 2027</a> (akt. 5.10.2026) · <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820_E8_EM_Komunikat_o_harmonogramie_2027_fin.pdf" target="_blank" rel="noopener">Komunikat o harmonogramie 2027</a> · <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820_E8_EM_Komunikat_o_przyborach_2027_fin.pdf" target="_blank" rel="noopener">Komunikat o przyborach 2027</a> · <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820_EM_Komunikat_o_dostosowaniach_2027_fin.pdf" target="_blank" rel="noopener">Komunikat o dostosowaniach 2027</a> · informacja dyrektora CKE z 30.09.2026 o arkuszach próbnych · formularze: <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/harmonogram-komunikaty-i-informacje/rok-szkolny-2026-2027/" target="_blank" rel="noopener">cke.gov.pl → rok szkolny 2026/2027</a>. Sprawdzone 29.11.2026; w razie wątpliwości decyduje dyrektor szkoły i aktualny dokument CKE.</p>
+</section>
+
+<!-- ============================ ZADANIA › MAPA NAUKI ============================ -->
+<section class="view" id="v-mapa" hidden>
+  <h1>Mapa nauki</h1>
+  <p class="lead">„Mapa leniwego ucznia”: minimum pracy, maksimum punktów. Ucz się po kolei od góry – każdy krok to jeden typ zadania z matur 2023–2026, z przepisem, potrzebnymi podstawami i linkami do wszystkich prawdziwych zadań tego typu.</p>
+  <p class="see">Zobacz też: <a href="#typ-funkcje">Zadania wg typów</a> (z innymi arkuszami) · <a href="#podstawy">Podstawy</a> · <a href="#start/poziomy">Poziomy trudności</a></p>
+  <ol class="steps">
+    <li>Weź pierwszy krok, którego jeszcze nie umiesz. Przeczytaj przepis i kliknij podstawy, jeśli czegoś nie pamiętasz.</li>
+    <li>Rozwiąż wszystkie zadania z listy kroku (kliknij numer zadania). Dopiero potem sprawdź rozwiązanie. Więcej zadań tego typu: link „+ N z innych arkuszy”.</li>
+    <li>Zaznacz <b>Umiem</b> przy zadaniach, które wyszły. Krok jest zrobiony (zielony), gdy umiesz wszystkie zadania z maja.</li>
+  </ol>
+  <p class="ex"><b>Jak czytać liczby:</b> „pkt na maturze” – ile średnio ten typ dawał na jednym arkuszu (w skali 50 pkt). „Rozwiązuje X% zdających” – jaki odsetek maturzystów rozwiązał takie zadania w 2025 i 2026 r. (sprawozdania CKE). „Realnie razem” – ile procent masz po tym kroku, licząc, że na egzaminie trafisz ok. 80% tego, czego się nauczyłeś.</p>
+  <p class="ex"><b>Skąd ta kolejność:</b> kroki są ułożone według tego, ile punktów przeciętny maturzysta zdobywa za dany typ zadania w stosunku do wysiłku. Zgadza się to z tym, co polecają nauczyciele i poradniki maturalne: najpierw funkcje, potęgi i logarytmy, statystyka i trygonometria, później dowody i zadania tekstowe. Tematy wykreślone z wymagań CKE od 2025 r. są na samym końcu – ich nie ucz się wcale.</p>
+  <div class="milestones" id="mapa-milestones"></div>
+  <div id="mapa-steps"></div>
+</section>
+
+<!-- (generated by data/app.js: #typ-* · #rok-* · #inne – inserted here) -->
+<div id="generated" hidden></div>
+
+<!-- ============================ ARKUSZE › LISTA ============================ -->
+<section class="view" id="v-arkusze" hidden>
+  <h1>Lista arkuszy + PDF</h1>
+  <p class="lead">Wszystkie arkusze z tej strony jako oryginalne PDF-y: arkusz i zasady oceniania CKE. Zaznaczaj, które zrobiłeś na czas (180 min).</p>
+  <p class="see">Zobacz też: <a href="#start/probne">Kalendarz próbnych matur</a> · <a href="#inne">Inne arkusze</a> · <a href="#zasady">Jak czytać zasady oceniania</a></p>
+  <h2 id="samoocena">Jak sprawdzić próbną maturę</h2>
+  <ol class="steps">
+    <li>Pisz na czas (180 min), ręcznie, o 9:00, z kalkulatorem prostym i <a href="pdf/wybrane-wzory-matematyczne.pdf" target="_blank" rel="noopener">kartą wzorów (PDF)</a>. Odpowiedzi zamknięte zaznaczaj na osobnej kartce jak na karcie odpowiedzi, a rozwiązania otwartych pisz w ramkach na osobnych kartkach – jak na <a href="#egzamin/arkusz">karcie rozwiązań 2027</a>.</li>
+    <li>Zamknięte sprawdź z kluczem. Otwarte – <b>punkt po punkcie według zasad oceniania</b>: za który etap byłby punkt, a za który nie (czytaj też „Uwagi” – tam są typowe przypadki 0 i 1 pkt).</li>
+    <li>Każdy stracony punkt zapisz w <a href="#bledy/bl-zeszyt">zeszycie błędów</a>: typ zadania i powód (nie umiem / rachunek / nie doczytałem / pominięta dana / brak zapisu). Potem 2–3 zadania tego typu z <a href="#typ-funkcje">list wg typów</a>.</li>
+  </ol>
+  <h2 id="lista-maj">Maj 2023–2026 (termin główny)</h2>
+  <div id="list-may"></div>
+  <h2 id="lista-50">Inne arkusze wg wymagań od 2025 r. (50 pkt)</h2>
+  <div id="list-cur"></div>
+  <h2 id="lista-46">Starsze arkusze (46 pkt, wymagania sprzed 2025)</h2>
+  <div id="list-old"></div>
+  <h2 id="inne-materialy">Inne materiały CKE</h2>
+  <ul>
+    <li><b>Karta wzorów</b> „Wybrane wzory matematyczne na egzamin maturalny z matematyki”: <a href="pdf/wybrane-wzory-matematyczne.pdf" target="_blank" rel="noopener">PDF</a> · <a href="#wzory">strona po stronie</a>.</li>
+    <li><b>Próbny arkusz 2027</b> (18.12.2026, 9:00): <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/materialy-dodatkowe/" target="_blank" rel="noopener">cke.gov.pl → materiały dodatkowe</a>. Dodamy go tu po publikacji.</li>
+    <li>Wszystkie arkusze majowe: <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/arkusze/" target="_blank" rel="noopener">cke.gov.pl → arkusze</a>; zbiór zadań CKE dla poziomu podstawowego (<a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/materialy_dodatkowe/matematyka/Matematyka%20%E2%80%93%20zbior%20zadan%20na%20poziomie%20podstawowym.pdf" target="_blank" rel="noopener">PDF</a>) – najlepszy do typów nietypowych (planimetria, dowody), obok arkuszy czerwcowych i sierpniowych – i informator na <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/informatory/" target="_blank" rel="noopener">stronie informatorów</a>.</li>
+    <li><b>Sprawozdania CKE</b> – opisy, za co zdający tracili punkty, ze skanami rozwiązań: <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Informacje_o_wynikach/2026/sprawozdanie_matura_2026_matematyka.pdf" target="_blank" rel="noopener">2026</a> · <a href="https://www.oke.waw.pl/wp-content/uploads/2025/09/sprawozdanie_matura2025_matematyka.pdf" target="_blank" rel="noopener">2025</a>.</li>
+  </ul>
+  <h3 id="zrodla">Skąd są arkusze z czerwca i sierpnia</h3>
+  <p class="small">CKE publikuje na swojej stronie arkusze majowe, próbne, diagnostyczne i pokazowe. Arkuszy z terminu dodatkowego (czerwiec) i poprawkowego (sierpień) na cke.gov.pl nie ma – to oryginały CKE (symbole MMAP-P0-100-2306 … 2608) pobrane z serwisu szaloneliczby.pl (arkusze) i otouczelnie.pl (zasady oceniania); symbol arkusza i nagłówek zasad sprawdziliśmy w treści. W części kopii zasad jest na marginesie dopisek serwisu – treść CKE jest kompletna. Typy zadań w tych arkuszach nadaliśmy automatycznie z kodów wymagań w zasadach (sierpień 2023 nie ma kodów – typy ręcznie).</p>
+</section>
+
+<!-- ============================ PORADY › JAK ROZWIĄZYWAĆ ZADANIA ============================ -->
+<section class="view" id="v-porady-zadania" hidden>
+  <h1>Jak rozwiązywać zadania</h1>
+  <p class="lead">Technika na zadania zamknięte, P/F i „uzupełnij”, na zadania otwarte i dowody, jak zbierać punkty częściowe i jak rozłożyć 180 minut na egzaminie (3 przejścia).</p>
+  <p class="see">Zobacz też: <a href="#zasady">Zasady oceniania w pigułce</a> · <a href="#bledy">Najczęstsze błędy</a> · <a href="#mapa">Mapa nauki</a></p>
+
+  <h2 id="pz-zamkniete">Zadania zamknięte, P/F, „uzupełnij”</h2>
+  <ul class="tips">
+    <li><b>Nigdy nie zostawiaj pustego zadania zamkniętego.</b> Za złą odpowiedź jest 0 pkt, tak samo jak za brak. Najpierw odrzuć odpowiedzi na pewno złe, potem strzelaj. <span class="src">[CKE – zasady oceniania: „0 pkt – odpowiedź niepoprawna albo brak odpowiedzi”]</span></li>
+    <li><b>Czytaj polecenie do końca</b> – pierwsza rada dyrektora CKE M. Smolika. Druga: przy każdej wątpliwości zajrzyj do karty wzorów. <span class="src">[egzaminator/CKE – M. Smolik (Infor/Dziennik.pl)]</span></li>
+    <li><b>Najpierw policz sam, potem porównaj z odpowiedziami.</b> Gdy nie wychodzi – odrzuć odpowiedzi niemożliwe albo <b>wstaw je do treści</b>: w równaniu podstaw każdą z liczb A–D, w zadaniu z wykresem sprawdź jeden punkt. CKE sama zauważa, że wysoki wynik zad. 9 w 2026 r. (85%) mogła spowodować „możliwość wykorzystania odpowiedzi podanych w zadaniu”. <span class="src">[egzaminator/nauczyciel – A. Byczkowski, SWPS; CKE – sprawozdanie 2026, zad. 9]</span></li>
+    <li><b>Sprawdzenie przykładem liczbowym</b> w zadaniach „wyrażenie jest równe…”: podstaw prostą liczbę (np. x = 2) do wyrażenia i do odpowiedzi – zła odpowiedź da inną liczbę. <b>Tylko w zadaniach zamkniętych</b> – w dowodzie przykład liczbowy to 0 pkt. <span class="src">[zdrowy rozsądek; CKE – zasady 2026, zad. 7, uwaga 1]</span></li>
+    <li><b>Rysunek przy zadaniu to podpowiedź</b> (oznaczenia, które kąty są równe), ale licz – nie mierz linijką; rysunek nie musi być w skali. <span class="src">[CKE – sprawozdania 2025 i 2026 o zad. 19; zdrowy rozsądek]</span></li>
+    <li><b>Długa treść nie znaczy trudne zadanie</b> – często kryje się za nią proste, szybkie pytanie. Zadania z kontekstem (rzut piłką, lokata, rozpad węgla) mają według CKE „uproszczone założenia” i nie wymagają „specjalistycznej wiedzy” spoza matematyki. <span class="src">[egzaminator/nauczyciel – D. Kulma (Polsat News); CKE – informator od 2024/2025]</span></li>
+    <li><b>Wiązki</b> (12.1, 12.2…): każde zadanie da się rozwiązać niezależnie od pozostałych – nie umiesz pierwszego, rób drugie. <span class="src">[CKE – informator]</span></li>
+    <li><b>Prawda/Fałsz:</b> punkt zwykle tylko za wszystkie stwierdzenia dobrze – każde zdanie oceniaj osobno i dopiero po przeczytaniu go do końca. <b>„Uzupełnij”</b>: to zadania <b>otwarte</b> – nie da się zgadywać, ale dwa zdania to często dwa osobne punkty, wpisz chociaż to, czego jesteś pewien. Wpisuj wynik dokładny (ułamek, pierwiastek): w części luk „nie akceptuje się zaokrągleń”. <span class="src">[CKE – zasady oceniania 2025–2026, np. 2025 zad. 30]</span></li>
+    <li><b>Kalkulator</b> do liczenia, nie do myślenia: przelicz ułamki i pierwiastki, sprawdź wynik zadania tekstowego. Przećwicz na swoim kalkulatorze cały arkusz przed egzaminem. <span class="src">[CKE – Przybory 2027; zdrowy rozsądek]</span></li>
+  </ul>
+
+  <h2 id="pz-otwarte">Zadania otwarte („Zapisz obliczenia”)</h2>
+  <ol class="steps">
+    <li><b>Przeczytaj polecenie do końca i podkreśl każde „oblicz / wyznacz / podaj”</b> – uczniowie często robią jedną część i pomijają drugą (np. wzór funkcji bez dziedziny). <span class="src">[egzaminator/CKE – M. Smolik (Infor); CKE – sprawozdanie 2025, zad. 31]</span></li>
+    <li><b>Pierwsze 2 minuty</b>: wypisz dane i szukane, narysuj rysunek (długopisem) i nazwij niewiadome słowami – „x – liczba chłopców”, nie „x = chłopcy”; potem zapisz zależność z treści jako równanie. Za samo poprawne oznaczenie i pierwszy związek często jest 1 pkt (<a href="#zasady/z-pierwszy">ściąga</a>). <span class="src">[CKE – zasady oceniania 2025–2026; egzaminator/nauczyciel – B. Bazylewicz, Kuratorium Oświaty we Wrocławiu]</span></li>
+    <li><b>Zapisz wzór, zanim podstawisz liczby</b> (z karty wzorów). Egzaminator widzi metodę, nawet gdy pomylisz się w rachunku – wtedy tracisz zwykle 1 pkt, nie wszystkie (najwyżej n − 1 pkt). <span class="src">[CKE – zasady oceniania, uwagi ogólne pkt 3]</span></li>
+    <li><b>Wykorzystaj wszystkie dane z treści</b> i nie dopisuj własnych założeń („kwota po równo”, „podstawa kwadratowa”) – to częsta przyczyna 0 pkt. <span class="src">[CKE – sprawozdania 2025 (zad. 9, 31) i 2026 (zad. 14)]</span></li>
+    <li><b>Licz dokładnie</b> – na ułamkach i pierwiastkach do końca; zaokrąglaj tylko wtedy, gdy polecenie tego chce. Przybliżenia, które zmieniają wynik, dają najwyżej 1 pkt. <span class="src">[CKE – zasady 2025, zad. 9, uwaga 2]</span></li>
+    <li><b>Sprawdź sens wyniku</b> (długość dodatnia, prawdopodobieństwo ≤ 1, liczba osób całkowita, x w dziedzinie), <b>wstaw wynik do treści albo równania</b> i <b>zapisz odpowiedź końcową</b> zdaniem (z jednostką – żadna reguła w zasadach PP 2025–2026 nie odejmuje za jej brak, ale nic nie kosztuje). <span class="src">[CKE – sprawozdanie 2026, wnioski pkt 6; egzaminator/nauczyciel – B. Bazylewicz: „Wstaw wynik do równania”; zdrowy rozsądek]</span></li>
+    <li><b>Dwie wersje rozwiązania?</b> Złą wyraźnie przekreśl. Gdy z rozwiązania nie wynika, który z dwóch sprzecznych zapisów uznajesz za poprawny, „za te zapisy zdający nie otrzymuje punktów”. <span class="src">[CKE – zasady oceniania sierpień 2023, zad. 31, uwaga 2; instrukcja w arkuszu, pkt 8]</span></li>
+    <li><b>W 2027 r. piszesz od razu na karcie rozwiązań zadań otwartych</b>, w polu dla tego zadania, tylko w czerwonych kratkach. Brudnopis – tylko do rachunków pobocznych, bo nie jest oceniany, a przepisywanie całych rozwiązań na końcu zabiera czas. <a href="#egzamin/arkusz">Szczegóły</a>. <span class="src">[CKE – Informacja 1.4.9, 16.3.31 ppkt 3; instrukcja w arkuszu 2026, pkt 10; zdrowy rozsądek]</span></li>
+  </ol>
+  <p>Listy kroków na typowe zadania otwarte: <a href="#porady-zadania/pz-przepisy">Przepisy na zadania otwarte</a> (niżej); krótkie przepisy są też przy każdym kroku <a href="#mapa">mapy nauki</a> i w <a href="#podstawy">podstawach</a>.</p>
+
+  <h2 id="pz-dowody">Dowody („Wykaż, że…”)</h2>
+  <ul class="tips">
+    <li><b>Dowód podzielności (2 pkt, co roku)</b> – zawsze ten sam przepis: rozpisz i uprość wyrażenie → wyciągnij przed nawias liczbę, przez którą ma się dzielić → jedno zdanie, dlaczego to, co w nawiasie, jest liczbą całkowitą (albo parzystą, bo n(n + 1) to dwie kolejne liczby). <a href="#podstawy/p-dowod">Przykłady</a> · <a href="#typ-dowody/t-T04">wszystkie zadania</a>.</li>
+    <li><b>Nie pomijaj go</b>, nawet jeśli celujesz tylko w zdanie: stały przepis, co roku 2 pkt, a rozwiązuje go tylko 32–36% zdających. Zapisz założenie ogólnie (np. <span class="m">n = 2k + 1, k ∈ ℤ</span>) i zakończ <b>zdaniem z uzasadnieniem</b> – CKE pisze, że część zdających „nie była świadoma” zakończenia dowodu. <span class="src">[CKE – sprawozdanie 2025, zad. 5; arkusze 2023–2026]</span></li>
+    <li><b>Sprawdzenie tezy „dla kilku liczb” to 0 pkt</b> za całe rozwiązanie – musi być dla dowolnego n. <span class="src">[CKE – zasady oceniania 2026, zad. 7, uwaga 1]</span></li>
+    <li><b>Równanie to nie uzasadnienie:</b> zapis „7n(n + 3) = 0” nie jest uznawany za uzasadnienie podzielności przez 7 – napisz „7n(n + 3) jest podzielne przez 7, bo n(n + 3) jest liczbą całkowitą”. Pomylony znak w wyrażeniu (np. 7n² − 21n zamiast 7n² + 21n) – najwyżej 1 pkt. <span class="src">[CKE – zasady 2026, zad. 7, uwagi 2 i 4]</span></li>
+    <li>Rozpatrzenie przypadków (n parzyste: n = 2k; nieparzyste: n = 2k + 1) też jest pełnym dowodem; jeden przypadek dobrze = 1 pkt. <span class="src">[CKE – zasady oceniania 2026, zad. 7]</span></li>
+    <li><b>Dowód geometryczny</b> (2026: 2 pkt, rozwiązało 27% zdających): narysuj, zapisz oznaczenia i równości kątów/odcinków z uzasadnieniem („bo kąty wpisane oparte na tym samym łuku”). Nie przyjmuj konkretnych liczb (np. kąt = 90°), jeśli nie wynikają z treści – to 0 pkt. <b>Nazwij każdy symbol</b>: zapis z „h” bez określenia, że to wysokość trójkątów z wierzchołka N, dał w 2026 r. 0 pkt. I nie kończ na wyniku pośrednim – CKE opisuje zdających, którzy „błędnie [uznawali], że wykazali już tezę”. <span class="src">[CKE – sprawozdanie 2026, wnioski pkt 4 i komentarz do zad. 21; zasady oceniania 2026, zad. 21, uwagi 1a i 2]</span></li>
+    <li>Zakończ zdaniem „To należało wykazać” – egzaminator widzi, że doszedłeś do tezy.</li>
+  </ul>
+
+  <h2 id="pz-przepisy">Przepisy na zadania otwarte</h2>
+  <p>Każdy przepis wynika z zasad oceniania i sprawozdań CKE 2025–2026: co daje pierwszy punkt i gdzie zdający najczęściej tracili. Co dokładnie jest punktowane: <a href="#zasady/z-pierwszy">ściąga „pierwszy punkt / 0 pkt”</a>.</p>
+  <details><summary><span>Nierówność kwadratowa (2 pkt; 73% w 2026)</span></summary><div class="body"><ol class="steps">
+    <li>Wszystko na jedną stronę → Δ → pierwiastki (to już 1 pkt).</li>
+    <li>Wyjdzie Δ &lt; 0, choć w zadaniu powinny być pierwiastki? Sprawdź rachunek – „pierwiastki” liczone z ujemnej (błędnej) Δ to 0 pkt.</li>
+    <li><b>Szkic paraboli</b> (ramiona w górę czy w dół) → odczyt zbioru; pilnuj zwrotu nierówności i domknięcia końców; nawiasy [ ] / ( ) pisz wyraźnie.</li>
+    <li>Nigdy nie dziel nierówności przez wyrażenie z x bez rozważenia jego znaku – 0 pkt.</li>
+  </ol><p class="src">[CKE – zasady 2026, zad. 10, uwagi 1, 3, 6; sprawozdania 2025 i 2026: zdający „poprzestawali” na pierwiastkach albo źle interpretowali zwrot nierówności]</p></div></details>
+  <details><summary><span>Zadanie tekstowe → układ równań (2 pkt; 30–35%)</span></summary><div class="body"><ol class="steps">
+    <li>Oznacz niewiadome słowami („x – kwota przyznana zespołowi A”).</li>
+    <li>Każde zdanie treści z liczbą zamień na równanie – poprawny układ albo równanie z jedną niewiadomą to 1 pkt.</li>
+    <li><b>Nie dodawaj założeń</b> („kwota podzielona po równo”); procent składany tylko przy kapitalizacji odsetek; procent licz od właściwej wielkości.</li>
+    <li>Rozwiąż; <b>nie zgaduj par liczb</b> – odgadnięta para bez uzasadnienia, że jest jedyna, to najwyżej 1 pkt.</li>
+    <li>Sprawdź wynik w treści (czy suma się zgadza) i licz dokładnie – przybliżenia zmieniające wynik: najwyżej 1 pkt.</li>
+  </ol><p class="src">[CKE – sprawozdanie 2025, zad. 9; zasady 2025, zad. 9, uwagi 1–2; zasady 2026, zad. 11, uwaga]</p></div></details>
+  <details><summary><span>Prawdopodobieństwo (2 pkt; 67% w 2026)</span></summary><div class="body"><ol class="steps">
+    <li>Narysuj tabelę wszystkich wyników (albo pełne drzewo) – sama tabela z wszystkimi polami albo |Ω| to 1 pkt.</li>
+    <li>Zaznacz w tabeli wyniki sprzyjające i <b>policz je dwa razy</b> – w 2026 r. trudność „nie wynikała z braku umiejętności obliczania prawdopodobieństwa, lecz z niewystarczającej sprawności rachunkowej”.</li>
+    <li><b>Opisz liczby</b>: „|Ω| = 5 · 5 = 25, |A| = 9” – same liczby „9” i „25” bez opisu, co oznaczają, to 0 pkt.</li>
+  </ol><p class="src">[CKE – zasady 2026, zad. 30 i uwaga; sprawozdanie 2026, zad. 30]</p></div></details>
+  <details><summary><span>Ciąg – zadanie otwarte za 3 pkt</span></summary><div class="body"><ol class="steps">
+    <li>Najpierw wylicz konkretne wyrazy, o które chodzi (np. a₁ i a₉), albo zapisz własność ciągu, np. dla geometrycznego (a₉)² = a₁ · aₖ – to 1 pkt.</li>
+    <li>Ułóż równanie z jedną niewiadomą (2 pkt) i rozwiąż je.</li>
+    <li>Sprawdź, że liczysz <b>te wyrazy, które są w treści</b> – inny wyraz to najwyżej 2 pkt. Wzory ciągów są w karcie wzorów (s. 9–10).</li>
+  </ol><p class="src">[CKE – zasady 2026, zad. 15 i uwaga]</p></div></details>
+  <details><summary><span>Wzór funkcji kwadratowej (4 pkt; 38% w 2026)</span></summary><div class="body"><ol class="steps">
+    <li>Wypisz <b>wszystkie dane</b>: wierzchołek, miejsca zerowe, przesunięcie, punkt wykresu.</li>
+    <li>Wybierz postać: kanoniczna (znasz wierzchołek), iloczynowa (znasz miejsca zerowe), ogólna. Zapisanie poprawnej postaci z wierzchołkiem albo jednego miejsca zerowego to już 1 pkt.</li>
+    <li>Przy każdej danej <b>odhacz, że jej użyłeś</b> – CKE: „problem z wykorzystaniem wszystkich istotnych informacji”.</li>
+  </ol><p class="src">[CKE – zasady 2026, zad. 14; sprawozdanie 2026, zad. 14]</p></div></details>
+  <details><summary><span>Optymalizacja (4 pkt; 38% w 2025)</span></summary><div class="body"><ol class="steps">
+    <li>Rysunek z oznaczeniami.</li>
+    <li>Zależność z treści (np. x + 4 + |BF| = 15) – sama ta zależność to 1 pkt.</li>
+    <li>Jedna zmienna → wzór funkcji (np. P(x) = −2x² + 22x + 88).</li>
+    <li><b>Dziedzina</b> (np. x ∈ (0, 11)) – bez niej nie ma kompletu punktów.</li>
+    <li>Wierzchołek p = −b/2a (wzór w karcie, s. 7–8) i sprawdzenie, że p należy do dziedziny.</li>
+    <li>Odpowiedź <b>na pytanie</b> – czasem chodzi o x, a nie o największą wartość.</li>
+  </ol><ul class="tips">
+    <li>Liczenie pola dla kilku wybranych x i wybranie największego – 0 pkt. Sama odpowiedź x = 11/2 – 0 pkt.</li>
+    <li>Nie przyjmuj modelu innego niż w treści: założenie, że ściany są przystające – najwyżej 2 pkt; liczenie połowy pola powierzchni zamiast całego – najwyżej 3 pkt.</li>
+    <li>Pochodna wolno, ale bez uzasadnienia, że to maksimum – najwyżej 3 pkt.</li>
+  </ul><p class="src">[CKE – zasady 2025, zad. 31, uwagi 1–5; sprawozdanie 2025, zad. 31: „nie wyznaczyli dziedziny”]</p></div></details>
+  <details><summary><span>Stereometria otwarta (2–3 pkt)</span></summary><div class="body"><ol class="steps">
+    <li>Narysuj bryłę i zaznacz trójkąt prostokątny (wysokość, odcinek w podstawie, krawędź).</li>
+    <li>Wysokość bryły <b>albo</b> pole podstawy to już 1 pkt.</li>
+    <li>Upewnij się, że liczysz <b>bryłę z treści</b> (np. ostrosłup prawidłowy czworokątny) – inna bryła to 0 pkt.</li>
+  </ol><p class="src">[CKE – zasady 2026, zad. 27 i uwaga]</p></div></details>
+  <p class="small">Dowód podzielności i dowód geometryczny – wyżej, w sekcji <a href="#porady-zadania/pz-dowody">Dowody</a>.</p>
+
+  <h2 id="pz-punkty">Punkty częściowe – jak je zbierać</h2>
+  <ul class="tips">
+    <li>W zadaniach otwartych punkty są za <b>etapy</b>: np. w nierówności kwadratowej 1 pkt za pierwiastki trójmianu, 2 pkt za zbiór rozwiązań; w optymalizacji 1 pkt już za zapisanie funkcji zysku Z(x) = P(x) − K(x). Zawsze zapisz pierwszy etap. <span class="src">[CKE – zasady oceniania maj 2026, zad. 10; sierpień 2023, zad. 33]</span></li>
+    <li>W najtrudniejszych zadaniach (poziom <span class="tag l4">4</span>) zapisz <b>oznaczenia, rysunek i pierwszą zależność</b> – i idź dalej. <span class="src">[CKE – zasady oceniania: punkty za etapy]</span></li>
+    <li>Zły wynik po dobrej metodzie ≠ 0 pkt; zła metoda = 0 pkt, nawet z dobrym wynikiem „przypadkiem”. <span class="src">[CKE – zasady oceniania, „0 pkt – rozwiązanie, w którym zastosowano niepoprawną metodę”]</span></li>
+    <li>Więcej: <a href="#zasady/z-otwarte">Zasady → punkty za etapy</a> i <a href="#zasady/z-zero">kiedy jest 0 pkt</a>.</li>
+  </ul>
+
+  <h2 id="pz-przejscia">Na egzaminie: 3 przejścia</h2>
+  <p>180 minut to ok. 3,5 minuty na punkt. Nie rozwiązuj po kolei – zbieraj najpierw pewne punkty.</p>
+  <ol class="steps">
+    <li><b>~60–75 min – wszystkie zadania za (0–1)</b> (głównie poziom 1: zamknięte, P/F, „uzupełnij”). Rozwiąż, co rozpoznajesz. Zadanie, które nie wychodzi w 3 minuty – zaznacz „na strzała”, postaw kropkę na marginesie i idź dalej. Nigdy nie zostawiaj pustego zadania zamkniętego. Odpowiedzi przenoś na kartę odpowiedzi <b>po każdej stronie</b>.</li>
+    <li><b>~60 min – zadania z przepisem</b> (poziom 2): dowód podzielności, układ równań, ciąg, prawdopodobieństwo, nierówność kwadratowa. Pisz cały przepis.</li>
+    <li><b>Reszta czasu – poziom 3</b>, potem pierwsze kroki w poziomie 4 (optymalizacja, wzór funkcji kwadratowej, stereometria): dane, rysunek, pierwsza zależność. Utknąłeś? Prosty przypadek, analogia do przerobionego zadania, karta wzorów na właściwym dziale – i żadnego zadania bez próby. <b>Ostatnie 15–20 min</b> po kolei: (1) karta odpowiedzi kompletna i zgodna z zeszytem, (2) w każdym zadaniu otwartym jest odpowiedź końcowa, (3) powtórny rachunek w zadaniach za 1 pkt (znaki!), (4) kropki na marginesie.</li>
+  </ol>
+  <p class="small">Rachunek: 180 min / 50 pkt ≈ 3,6 min na punkt. Na zgadywaniu nie da się zdać (losowa odpowiedź w ABCD to średnio ¼ pkt), ale przy wyniku „na styk” zaznaczone wszystkie zamknięte mogą przesądzić o progu. <span class="src">[zdrowy rozsądek – rachunek; egzaminator/nauczyciel – B. Bazylewicz: „Nie zostawiaj zadania bez próby rozwiązania”]</span></p>
+  <p class="small muted">Źródła: „najpierw te zadania, które się potrafi najlepiej, później wrócić do tych, które wydają się trudniejsze” – D. Kulma, Nauczyciel Roku (<a href="https://www.polsatnews.pl/wiadomosc/2020-06-09/matura-z-matematyki-nauczyciel-podpowiada-jak-zdac/" target="_blank" rel="noopener">Polsat News</a>); „najlepiej zacząć od zadań zamkniętych, a potem przejść do otwartych” – T. Wierzchowski, egzaminator (<a href="https://www.rmf24.pl/fakty/news-miesiac-do-matury-co-powtorzyc-z-matematyki,nId,7945365" target="_blank" rel="noopener">RMF24</a>); M. Smolik, dyrektor CKE (<a href="https://www.infor.pl/prawo/dziecko-i-prawo/edukacja/6598738,dziennikpl-dwie-rady-dyrektora-cke-na-egzamin-maturalny-z-matematyki-2024-r.html" target="_blank" rel="noopener">Infor</a>). Podział czasu – nasza propozycja; sprawdź go na próbnych arkuszach.</p>
+</section>
+
+<!-- ============================ PORADY › NAJCZĘSTSZE BŁĘDY ============================ -->
+<section class="view" id="v-bledy" hidden>
+  <h1>Najczęstsze błędy</h1>
+  <p class="lead">Błędy, które na maturze z matematyki kosztują najwięcej – ze sprawozdań CKE 2025 i 2026 i z zasad oceniania.</p>
+  <p class="see">Zobacz też: <a href="#porady-zadania">Jak rozwiązywać zadania</a> · <a href="#zasady/z-zero">Kiedy jest 0 pkt</a> · <a href="#mapa">Mapa nauki</a></p>
+
+  <h2 id="bl-typy">Błędy w typowych zadaniach</h2>
+  <ul class="tips">
+    <li><b>Dowód podzielności:</b> sprawdzanie tezy „dla kilku liczb” zamiast dla dowolnego n (0 pkt). Błędy we wzorach skróconego mnożenia, w redukcji wyrazów i w wyłączaniu przed nawias. Brak końcowego zdania uzasadnienia, np. „4·(…) jest podzielne przez 4”. <span class="src">[CKE – sprawozdanie 2025, zad. 5; zasady oceniania 2026, zad. 7]</span></li>
+    <li><b>Zadania tekstowe:</b> dopisywanie założeń, których nie ma w treści (np. „kwota podzielona po równo”), procent składany tam, gdzie go nie ma, procent liczony od złej wielkości. <span class="src">[CKE – sprawozdanie 2025, zad. 9]</span></li>
+    <li><b>Nierówność kwadratowa:</b> poprawne pierwiastki, ale zły zbiór rozwiązań (odwrócony zwrot), nawiasy, z których nie da się odczytać, czy przedział jest otwarty, dzielenie obu stron przez wyrażenie z x. Zawsze szkicuj parabolę. <span class="src">[CKE – sprawozdanie 2026; zasady oceniania 2026, zad. 10, uwagi 1 i 6]</span></li>
+    <li><b>Prawdopodobieństwo:</b> źle policzone zdarzenia sprzyjające (np. pominięte liczby podzielne przez 6). Wypisz je <b>wszystkie</b> w tabeli. <span class="src">[CKE – sprawozdanie 2026, zad. 30]</span></li>
+    <li><b>Wzór funkcji kwadratowej / optymalizacja:</b> niewykorzystanie wszystkich danych, przyjmowanie „znanego” modelu (np. podstawa kwadratowa zamiast podanej), mylenie średnicy z promieniem. <span class="src">[CKE – sprawozdania 2025 (zad. 31) i 2026 (zad. 14)]</span></li>
+    <li><b>Dowód geometryczny:</b> przyjmowanie szczególnych przypadków (np. kąt prosty) i równości „z rysunku” bez uzasadnienia; symbol (np. h) bez określenia, co oznacza – 0 pkt. <span class="src">[CKE – zasady oceniania 2026, zad. 21, uwagi 1a i 2]</span></li>
+    <li><b>Trójkąt równoboczny:</b> mylenie promienia okręgu opisanego R z wysokością h i z bokiem a – stąd tylko 27% w zad. 22 (2026), najtrudniejszym zadaniu z luką. A wzory są w karcie wzorów: h = a√3/2, R = ⅔h, r = ⅓h („Związki miarowe w trójkącie równobocznym”, s. 16). <span class="src">[CKE – sprawozdanie 2026, zad. 22; Wybrane wzory, rozdz. 10]</span></li>
+    <li><b>Optymalizacja:</b> liczenie połowy pola powierzchni zamiast całego (najwyżej 3 pkt), brak dziedziny, „sprawdzanie kilku x” zamiast funkcji (0 pkt). <span class="src">[CKE – zasady 2025, zad. 31, uwagi 2 i 4; sprawozdanie 2025, zad. 31]</span></li>
+    <li><b>Funkcje:</b> mylenie miejsca zerowego (x, dla którego f(x) = 0), argumentu (x) i wartości funkcji (y). <span class="src">[egzaminator/nauczyciel – A. Byczkowski, SWPS]</span></li>
+  </ul>
+
+  <h2 id="bl-ogolne">Błędy ogólne (wnioski CKE 2026)</h2>
+  <ul class="tips">
+    <li>Niska sprawność rachunkowa i błędy w przekształceniach algebraicznych – minusy, nawiasy, ułamki. <a href="#podstawy/p-liczby">Ułamki i minusy</a>.</li>
+    <li>Brak refleksji nad sensownością wyniku (ujemna długość, prawdopodobieństwo większe od 1).</li>
+    <li>Nieuważne czytanie treści i brak analizy danych – rozwiązywanie innego zadania niż podane.</li>
+    <li>Brak planu rozwiązania w zadaniach wieloetapowych – zapisz najpierw, co policzysz po kolei.</li>
+  </ul>
+  <p class="src">[CKE – sprawozdanie z egzaminu maturalnego z matematyki 2026, „Wnioski i rekomendacje – poziom podstawowy” pkt 6]</p>
+
+  <h2 id="bl-technika">Straty techniczne</h2>
+  <ul class="tips">
+    <li><b>Odpowiedź do zadania zamkniętego tylko w zeszycie, nie na karcie odpowiedzi</b> – przy zadaniach zamkniętych oceniana jest karta odpowiedzi. Przenoś na bieżąco. <span class="src">[CKE – Informacja 16.3.49; instrukcja w arkuszu, pkt 3]</span></li>
+    <li><b>Rozwiązanie poza czerwonymi kratkami karty rozwiązań</b> (2027) – nie zostanie sczytane. <span class="src">[CKE – Informacja 16.3.31 ppkt 3]</span></li>
+    <li><b>Rozwiązanie zostawione w brudnopisie</b> – brudnopis nie jest oceniany. <span class="src">[instrukcja w arkuszu, pkt 10]</span></li>
+    <li><b>Sam wynik bez obliczeń</b> w zadaniu otwartym. <span class="src">[instrukcja w arkuszu, pkt 5]</span></li>
+    <li><b>Zaokrąglenie</b>, gdy zadanie wymaga dokładnego wyniku – np. w „uzupełnij” „nie akceptuje się zaokrągleń otrzymanych wyników”; w zadaniu otwartym przybliżenia zmieniające wynik – najwyżej 1 pkt. <span class="src">[CKE – zasady oceniania 2025, zad. 30 (uwaga) i zad. 9 (uwaga 2)]</span></li>
+    <li><b>Dwa sprzeczne zapisy</b> bez wskazania, który jest właściwy – za te zapisy 0 pkt. Złą wersję przekreśl. <span class="src">[CKE – zasady sierpień 2023, zad. 31, uwaga 2]</span></li>
+  </ul>
+
+  <h2 id="bl-zeszyt">Zeszyt błędów</h2>
+  <p>Każdy stracony punkt z próbnej matury zapisz według typu zadania i przez 2 tygodnie ćwicz ten typ na <a href="#typ-funkcje">listach wg typów</a> – zob. <a href="#arkusze/samoocena">Jak sprawdzić próbną maturę</a>. Przy każdym wpisie zaznacz <b>przyczynę</b>: nie umiem / rachunek / nie doczytałem / pominięta dana / brak zapisu (np. brak dziedziny, odpowiedzi końcowej) – po kilku arkuszach zobaczysz, co naprawiać najpierw. <span class="src">[zdrowy rozsądek]</span></p>
+  <div class="tbl"><table>
+    <thead><tr><th>Zadanie</th><th>Co zrobiłem</th><th>Jak powinno być</th><th>Reguła / wniosek</th></tr></thead>
+    <tbody>
+      <tr><td>nierówność kw., próbna</td><td>x ∈ [−4/3, 2]</td><td>(−∞, −4/3] ∪ [2, +∞)</td><td>„≥ 0” = gdzie parabola nad osią – szkic zawsze</td></tr>
+      <tr><td>dowód, próbna</td><td>sprawdziłem dla n = 1, 2, 3</td><td>dla dowolnego n: wyłączyć 7 przed nawias</td><td>przykłady to nie dowód (0 pkt)</td></tr>
+      <tr><td>prawdop., maj 2025</td><td>|A| = 5</td><td>|A| = 6</td><td>wypisać wszystkie zdarzenia w tabeli</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Przykładowe wpisy – nasze, do pokazania formatu.</p>
+  <ul class="tips">
+    <li><b>Raz w tygodniu</b> zasłoń kolumnę „Jak powinno być” i rozwiąż te zadania jeszcze raz, bez podglądania. Błąd zrobiony drugi raz – do fiszek. <span class="src">[badania – Dunlosky i in. 2013 (testowanie się); zdrowy rozsądek]</span></li>
+  </ul>
+</section>
+
+<!-- ============================ PORADY › JAK SIĘ UCZYĆ I STRES ============================ -->
+<section class="view" id="v-nauka" hidden>
+  <h1>Jak się uczyć i stres</h1>
+  <p class="lead">Jak uczyć się matematyki tak, żeby zostało w głowie, jak (nie) używać AI, sen i nerwy, ostatnie dni przed 5 maja, poranek egzaminu i co zrobić, gdy na sali pojawi się pustka w głowie.</p>
+  <p class="see">Zobacz też: <a href="#start/plan">Plan grudzień → maj</a> · <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a> · <a href="#bledy/bl-zeszyt">Zeszyt błędów</a></p>
+  <p class="small muted">Przy każdej radzie jest źródło w nawiasie: <b>[CKE]</b> – dokument CKE; <b>[badania]</b> – praca naukowa; <b>[egzaminator/nauczyciel]</b> – imiennie wskazany egzaminator, nauczyciel albo psycholog; <b>[uczniowie]</b> – rady maturzystów z forów (anegdota, niższa wiarygodność); <b>[zdrowy rozsądek]</b> – nasz wniosek bez osobnego źródła.</p>
+
+  <h2 id="nk-metoda">Metoda: sprawdzaj się zamiast czytać</h2>
+  <ul class="tips">
+    <li><b>Najlepiej działają dwie techniki:</b> <b>sprawdzanie się</b> (zadania, arkusze, wypisywanie z pamięci) i <b>rozkładanie powtórek w czasie</b> (wracasz do materiału po dniu, po tygodniu, po miesiącu). Podkreślanie i ponowne czytanie dają niewiele. <span class="src">[badania – Dunlosky i in. 2013, <i>Psychological Science in the Public Interest</i>]</span></li>
+    <li><b>Sprawdzanie się chroni też przed stresem:</b> w badaniu materiał wyuczony przez testowanie się był lepiej pamiętany pod ostrym stresem niż wyuczony przez powtórne czytanie. Pełne arkusze na czas, o 9:00, to trening odporności. <span class="src">[badania – Smith, Floerke, Thomas 2016, <i>Science</i>; egzaminator/nauczyciel – T. Wierzchowski (RMF24)]</span></li>
+    <li><b>Ucz się blokami:</b> ok. 25 min nauki + 5 min przerwy (albo najwyżej 45 min i krótka przerwa); w przerwie wstań, zmień pozycję, rusz się. <span class="src">[egzaminator/nauczyciel – E. Opalko, psycholog (RMF24); dr A. Mościcka-Teske, SWPS; CKE – poradnik „Stres egzaminacyjny” (M. Majorczyk): optymalnie do 45 min]</span></li>
+    <li><b>Krótko, ale codziennie:</b> 5 dni w tygodniu po 30–60 min daje więcej niż jeden długi dzień w weekend (rozkładanie powtórek w czasie). Maturzyści z dobrym wynikiem piszą to samo: „rób przynajmniej nawet to 1 zadanie, ale codziennie”, zaczynając od najprostszych typów. <span class="src">[badania – Dunlosky i in. 2013; uczniowie – r/studia]</span></li>
+    <li><b>Jeden dzień w tygodniu bez nauki</b>, z ruchem na świeżym powietrzu – pomaga w śnie i koncentracji. <span class="src">[egzaminator/nauczyciel – nauczyciele cytowani przez RMF24]</span></li>
+    <li><b>Plan na tydzień, ale bez perfekcjonizmu:</b> jeden zawalony dzień to nie porażka – wróć do planu następnego dnia. Gdy nie możesz zacząć, zrób tylko jedno zadanie na start. <span class="src">[egzaminator/nauczyciel – dr A. Mościcka-Teske, SWPS; CKE – poradnik „Stres egzaminacyjny”]</span></li>
+    <li><b>Zeszyt błędów</b> po każdym arkuszu: błąd → poprawnie → reguła; raz w tygodniu rozwiąż te zadania od nowa. <a href="#bledy/bl-zeszyt">Jak go prowadzić</a>. <span class="src">[badania – Dunlosky i in. 2013; zdrowy rozsądek]</span></li>
+    <li><b>Raz w tygodniu ucz się z kimś</b> (para, grupa): rozwiązujcie te same zadania i tłumaczcie je sobie nawzajem – słabszym to pomaga, a tłumaczenie utrwala. <span class="src">[egzaminator/nauczyciel – SWPS; nauczyciele cytowani przez RMF24]</span></li>
+    <li><b>Bez rozpraszaczy:</b> telefon w innym pokoju, na biurku kartka, długopis, kalkulator i karta wzorów. Jeśli w domu się nie da – osobne miejsce, np. biblioteka. <span class="src">[CKE – poradnik „Stres egzaminacyjny”; uczniowie – r/studia]</span></li>
+  </ul>
+
+  <h2 id="nk-przedmiot">Na matematyce w praktyce</h2>
+  <ul class="tips">
+    <li><b>Nowy typ – krótko blokiem, potem przeplataj.</b> Przepis z <a href="#mapa">mapy nauki</a> → 2–3 zadania tego typu z <a href="#typ-funkcje">listy wg typów</a>, żeby zrozumieć schemat. Potem ćwicz go już <b>wymieszanego z innymi typami</b> – np. po jednym zadaniu z każdego działu, w kolejności arkusza. W badaniach z uczniami takie przeplatanie (<i>interleaving</i>) dało wyraźnie lepszy wynik na teście niż robienie wielu zadań jednego typu pod rząd, bo uczy rozpoznawać, <b>który</b> przepis pasuje – a tego wymaga matura. <span class="src">[badania – Rohrer i Taylor 2007; Rohrer, Dedrick, Stershic 2015; uczniowie – r/studia: „w jednym posiedzeniu przerabiaj po jednym z każdego działu”]</span></li>
+    <li><b>Sesja 45 min</b> (przykład): 5 min – 3 fiszki z zeszytu błędów z pamięci; 25 min – 5 zadań zamkniętych z <b>różnych</b> działów; 15 min – jedno zadanie otwarte z <a href="#start/plan">rotacji przepisów</a>. <span class="src">[zdrowy rozsądek, na podstawie Dunlosky 2013 i Rohrer 2015]</span></li>
+    <li><b>10 min dziennie rachunków bez kalkulatora</b> (nawiasy, minusy, ułamki, wzory skróconego mnożenia) – słaba sprawność rachunkowa to według CKE główna przyczyna utraty punktów. <span class="src">[CKE – sprawozdanie 2026, wnioski pkt 6]</span></li>
+    <li><b>Drugi raz po tygodniu:</b> zadania z każdego arkusza rozwiąż jeszcze raz po tygodniu, bez notatek. Niektóre rozwiąż <b>dwoma sposobami</b> (np. prawdopodobieństwo tabelą i regułą mnożenia) i sprawdź, czy wynik jest realny – tak radzi CKE. <span class="src">[CKE – sprawozdanie 2026, wnioski pkt 7; uczniowie – r/studia: „przerób je wszystkie jeszcze raz”]</span></li>
+    <li><b>Najpierw sam, potem rozwiązanie.</b> Rozwiązuj na kartce, zanim klikniesz „Pokaż rozwiązanie”; nie wyszło – zamknij rozwiązanie i spróbuj jeszcze raz następnego dnia. Oglądanie gotowych rozwiązań daje złudzenie, że umiesz. <span class="src">[badania – Dunlosky i in. 2013 (testowanie się)]</span></li>
+    <li><b>Ucz się z kartą wzorów obok</b> – na egzaminie też ją masz; ucz się, <b>gdzie</b> co jest, nie na pamięć. Na pamięć tylko to, czego w karcie nie ma: <a href="#podstawy">podstawy</a> (ułamki, minusy, przepisy). <span class="src">[CKE – M. Smolik: przy wątpliwości zajrzyj do karty wzorów]</span></li>
+    <li><b>Fiszki tylko z tego, czego nie ma w karcie wzorów</b> (Anki – <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">apps.ankiweb.net</a> – albo kartoniki): definicje (miejsce zerowe, dziedzina, zbiór wartości, monotoniczność), „jak odczytać z wykresu, gdzie f(x) &gt; 0”, a z przodu typ zadania i z tyłu pierwsze kroki przepisu. 10 min dziennie. <span class="src">[zdrowy rozsądek; badania – Dunlosky i in. 2013 (rozłożone powtórki)]</span></li>
+    <li><b>Od zera?</b> Darmowe wideolekcje: <a href="https://pistacja.tv/" target="_blank" rel="noopener">Pi-stacja</a>, <a href="https://www.matemaks.pl/" target="_blank" rel="noopener">Matemaks</a> (też rozwiązania arkuszy CKE krok po kroku); więcej zadań jednego typu: <a href="https://zadania.info/" target="_blank" rel="noopener">zadania.info</a>, <a href="https://szaloneliczby.pl/matura-podstawowa/" target="_blank" rel="noopener">Szalone Liczby</a>. Do treningu bierz jednak <b>oryginalne arkusze CKE</b> – o kursie Matemaksa uczniowie mają sprzeczne zdania (jedni chwalą, inni piszą, że jego zadania „odbiegają od maturalnych”). <span class="src">[uczniowie – r/studia; zdrowy rozsądek]</span></li>
+    <li><b>Kanały YouTube polecane przez maturzystów</b> (nie sprawdzaliśmy treści filmów): <a href="https://www.youtube.com/@PiStacjaMatematyka" target="_blank" rel="noopener">Pi-stacja Matematyka</a>, <a href="https://www.youtube.com/@apocomitamatma" target="_blank" rel="noopener">A po co MI ta MATMA?</a> (A. Byczkowski), <a href="https://www.youtube.com/@MiedzianyFsor" target="_blank" rel="noopener">MiedzianyFsor</a>, <a href="https://www.youtube.com/@matmazpasja" target="_blank" rel="noopener">Matma Z Pasją</a>, <a href="https://www.youtube.com/@patomatma" target="_blank" rel="noopener">PATOMATMA</a>, <a href="https://www.youtube.com/@MaturazLewusem" target="_blank" rel="noopener">Matura z Lewusem</a> (główny kurs płatny). <span class="src">[uczniowie – r/studia]</span></li>
+    <li><b>Płatny kurs ani korepetycje nie są konieczne</b> do poziomu podstawowego – wystarczą darmowe filmy i arkusze CKE z zasadami oceniania. Płatny kurs rozważ tylko, jeśli brakuje ci struktury i motywacji. <span class="src">[uczniowie – r/studia (opinie sprzeczne); zdrowy rozsądek]</span></li>
+    <li><b>Sprawozdanie CKE 2026</b> (<a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Informacje_o_wynikach/2026/sprawozdanie_matura_2026_matematyka.pdf" target="_blank" rel="noopener">PDF</a>) pokazuje skany prawdziwych rozwiązań – poprawnych i z typowymi błędami. Przeczytaj komentarz do zadań otwartych przed pierwszym arkuszem na czas. <span class="src">[CKE]</span></li>
+  </ul>
+
+  <h2 id="nk-ai">AI: tylko do sprawdzania własnej pracy</h2>
+  <ul class="tips">
+    <li><b>Najpierw rozwiąż sam, potem pytaj AI</b> „gdzie jest błąd w moim rozwiązaniu?” – wklej swoje kroki i oficjalną odpowiedź z zasad oceniania. Prośba „rozwiąż mi to” zabiera całą naukę. <span class="src">[zdrowy rozsądek]</span></li>
+    <li><b>AI myli się w rachunkach</b> i potrafi pewnym tonem podać zły wynik. Wiarygodne są <b>zasady oceniania CKE</b> (przycisk „Pokaż rozwiązanie”) – gdy AI się z nimi nie zgadza, wierz zasadom albo zapytaj nauczyciela. <span class="src">[zdrowy rozsądek]</span></li>
+    <li>Do wyjaśnień „dlaczego” (np. „wytłumacz mi prościej postać kanoniczną na przykładzie”) AI jest dobre – przycisk na stronie głównej <a href="../#ai">„Sprawdzanie z AI”</a> pokazuje, jak to robić.</li>
+  </ul>
+
+  <h2 id="nk-zdrowie">Sen, ruch, jedzenie, pomoc</h2>
+  <ul class="tips">
+    <li><b>Sen utrwala to, czego uczyłeś się w ciągu dnia</b> – niewyspany gorzej się skupiasz i zapamiętujesz. Nie zarywaj nocy, szczególnie przed egzaminem. <span class="src">[CKE – poradnik „Stres egzaminacyjny” (M. Majorczyk)]</span></li>
+    <li><b>Codziennie choć 30 minut ruchu</b>, regularne posiłki, woda; każdego dnia chwila na coś przyjemnego. <span class="src">[CKE – poradnik „Stres egzaminacyjny”]</span></li>
+    <li><b>Panika, bezsenność, „wszystko wylatuje z głowy”</b> – to sygnał, żeby odpocząć i porozmawiać z psychologiem lub pedagogiem szkolnym. Prośba o pomoc to dobra strategia, nie słabość. <span class="src">[egzaminator/nauczyciel – SWPS; CKE – poradnik „Stres egzaminacyjny”]</span></li>
+    <li>CKE ma bezpłatne materiały o stresie egzaminacyjnym: poradnik i „narzędziownik” z ćwiczeniami – <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/materialy-dodatkowe/stres-egzaminacyjny-materialy-dla-uczniow-rodzicow-i-nauczycieli/" target="_blank" rel="noopener">cke.gov.pl → materiały dodatkowe → stres egzaminacyjny</a>. <span class="src">[CKE]</span></li>
+  </ul>
+
+  <h2 id="nk-ostatnie">Ostatnie dni i poranek egzaminu</h2>
+  <ul class="tips">
+    <li><b>Ostatni pełny arkusz – generalna próba we wtorek 27 kwietnia</b> (maj 2026, o 9:00). Ostatnie 2 tygodnie bez nowego materiału: „pewniaki” z etapu 1 i zeszyt błędów. Majówkę 1–3 maja przeznacz na odpoczynek. <span class="src">[egzaminator/nauczyciel – T. Wierzchowski (RMF24); E. Opalko (RMF24)]</span></li>
+    <li><b>4 maja (dzień przed, po polskim):</b> odpocznij, krótki spacer, wcześniej spać. Najwyżej przejrzyj kartę wzorów i przepisy – bez nowych zadań. <span class="src">[zdrowy rozsądek]</span></li>
+    <li>Wieczorem przygotuj dokument ze zdjęciem, 2–3 czarne długopisy, <b>kalkulator prosty (sprawdź baterię), linijkę, cyrkiel</b>, wodę (<a href="#dzien-egzaminu/dz-zabrac">lista</a>). Przed snem ćwiczenie oddechowe, np. oddychanie przeponą. <span class="src">[CKE – Przybory 2027; „Narzędziownik”, ćwiczenia oddechowe]</span></li>
+    <li><b>Rano:</b> dobre, znane śniadanie; ta sama, znana droga do szkoły; kawa w zwykłej ilości, bez energetyków. <span class="src">[egzaminator/nauczyciel – E. Opalko; zdrowy rozsądek]</span></li>
+    <li><b>Ok. 10 minut wypisywania obaw</b> – rano w domu, w drodze albo pod salą wypisz na kartce wszystko, czego się boisz w związku z egzaminem. W badaniu w szkole takie pisanie tuż przed testem poprawiło wyniki uczniów z wysokim lękiem. Kartkę zostaw poza salą (wnosisz tylko przybory z komunikatu). <span class="src">[badania – Ramirez i Beilock 2011, <i>Science</i>; CKE – Przybory 2027]</span></li>
+    <li><b>Kołatanie serca to mobilizacja, nie znak porażki.</b> Osoby, którym powiedziano, że pobudzenie przed testem pomaga, wypadły lepiej w części matematycznej testu GRE. <span class="src">[badania – Jamieson i in. 2010]</span></li>
+    <li>Najwięcej stresu jest w pierwszych minutach – dlatego zacznij od zadań, które umiesz (<a href="#porady-zadania/pz-przejscia">3 przejścia</a>). <span class="src">[CKE – poradnik „Stres egzaminacyjny”: najwyższy lęk na początku egzaminu]</span></li>
+    <li><b>Po egzaminie</b> nie sprawdzaj „odpowiedzi” w internecie przed kolejnymi egzaminami tego tygodnia (angielski PP 6 maja) – wyniku i tak nie zmienisz, a nerwy zostaną. <span class="src">[zdrowy rozsądek]</span></li>
+  </ul>
+
+  <h2 id="nk-sala">Pustka w głowie na sali</h2>
+  <ul class="tips">
+    <li><b>Przekieruj uwagę na coś prostego:</b> policz coś, zrób „skan ciała” od stóp do głowy, poklep się naprzemiennie po udach. Przećwicz to wcześniej, w domu. <span class="src">[egzaminator/nauczyciel – dr A. Mościcka-Teske, SWPS]</span></li>
+    <li><b>Oddech „1-2-3 / 4-5-6-7”:</b> w myślach „1, 2, 3” – wdech nosem; „4, 5, 6, 7” – wydech nosem; kilka razy, aż złapiesz wolny rytm. <span class="src">[CKE – „Narzędziownik”, ćwiczenie oddechowe nr 5]</span></li>
+    <li><b>Zamień czarną myśl na polecenie:</b> „Nie mogę sobie nic przypomnieć” → „Zwolnij, przypomnij sobie, co możesz; jeśli nic – przejdź do następnego zadania”. „Zaczyna mi brakować czasu” → „Rób po kolei to, co możesz”. <span class="src">[CKE – poradnik „Stres egzaminacyjny”, tabela 2 (technika „STOP”)]</span></li>
+    <li><b>Na matematyce:</b> utknąłeś – kropka na marginesie, następne zadanie; otwórz kartę wzorów na dziale z zadania – często sam wzór podpowiada pierwszy krok. Zapisz dane i rysunek – to już może być punkt. <span class="src">[zdrowy rozsądek; CKE – M. Smolik]</span></li>
+  </ul>
+  <p class="small muted">Źródła: Dunlosky J. i in. (2013), <a href="https://www.psychologicalscience.org/publications/journals/pspi/learning-techniques.html" target="_blank" rel="noopener">Improving Students' Learning With Effective Learning Techniques</a>; CKE – <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/materialy-dodatkowe/stres-egzaminacyjny-materialy-dla-uczniow-rodzicow-i-nauczycieli/" target="_blank" rel="noopener">Stres egzaminacyjny: poradnik i narzędziownik</a> (oprac. dr M. Majorczyk); E. Opalko – <a href="https://www.rmf24.pl/fakty/news-jak-sie-odstresowac-tuz-przed-matura-ekspertka-zdradza-sposo,nId,7951106" target="_blank" rel="noopener">RMF24</a>; dr A. Mościcka-Teske – <a href="https://www.swps.pl/images/MATURA/notatki-2024-2025/Jak-nie-panikowac-na-100-dni-przed-matura-Uniwersytet-SWPS.pdf" target="_blank" rel="noopener">SWPS</a>; T. Wierzchowski – <a href="https://www.rmf24.pl/fakty/news-miesiac-do-matury-co-powtorzyc-z-matematyki,nId,7945365" target="_blank" rel="noopener">RMF24</a>; M. Smolik – <a href="https://www.infor.pl/prawo/dziecko-i-prawo/edukacja/6598738,dziennikpl-dwie-rady-dyrektora-cke-na-egzamin-maturalny-z-matematyki-2024-r.html" target="_blank" rel="noopener">Infor</a>; A. Byczkowski – <a href="https://swps.pl/images/MATURA/notatki-2024-2025/Jak-przygotowac-sie-do-matury-z-matematyki-Uniwersytet-SWPS.pdf" target="_blank" rel="noopener">SWPS</a>. Badania: Rohrer, Taylor (2007), <a href="https://doi.org/10.1007/s11251-007-9015-8" target="_blank" rel="noopener">The shuffling of mathematics problems improves learning</a>; Rohrer, Dedrick, Stershic (2015), <a href="https://doi.org/10.1037/edu0000001" target="_blank" rel="noopener">Interleaved practice improves mathematics learning</a>; Ramirez, Beilock (2011), <a href="https://doi.org/10.1126/science.1199427" target="_blank" rel="noopener">Writing About Testing Worries Boosts Exam Performance in the Classroom</a>; Jamieson i in. (2010), <a href="https://doi.org/10.1016/j.jesp.2009.08.015" target="_blank" rel="noopener">Reappraising arousal improves performance on the GRE</a>; Smith, Floerke, Thomas (2016), <a href="https://doi.org/10.1126/science.aah5067" target="_blank" rel="noopener">Retrieval practice protects memory against acute stress</a>. Uczniowie: wątki r/studia „Matura z matematyki” (<a href="https://www.reddit.com/r/studia/comments/1vrzhza/matura_z_matematyki/" target="_blank" rel="noopener">1</a>, <a href="https://www.reddit.com/r/studia/comments/1qs9apk/matura_z_matematyki/" target="_blank" rel="noopener">2</a>), <a href="https://www.reddit.com/r/studia/comments/1r1cfqu/_/o4p66r1/" target="_blank" rel="noopener">komentarz o przeplataniu działów</a>.</p>
+</section>
+
+<!-- ============================ ŚCIĄGI › KARTA WZORÓW ============================ -->
+<section class="view" id="v-wzory" hidden>
+  <h1>Karta wzorów</h1>
+  <p class="lead">Broszura <b>„Wybrane wzory matematyczne na egzamin maturalny z matematyki”</b> (CKE). Dostaniesz ją na egzaminie od szkoły razem z arkuszem – ta sama na poziomie podstawowym i rozszerzonym.</p>
+  <p class="see">Zobacz też: <a href="#podstawy">Podstawy do odświeżenia</a> (to, czego w karcie nie ma) · <a href="#dzien-egzaminu/dz-zabrac">Co zabrać</a></p>
+  <ul class="steps">
+    <li>Nie ucz się tych wzorów na pamięć. Naucz się, <b>gdzie są</b> – na egzaminie masz je przed sobą.</li>
+    <li>Przy rozwiązywaniu zadań z tej strony miej broszurę otwartą obok (wydruk albo druga karta) i szukaj w niej wzorów, tak jak na prawdziwym egzaminie.</li>
+    <li>Działy oznaczone <span class="tag X">tylko rozszerzony</span> możesz pominąć.</li>
+  </ul>
+  <p class="files"><a href="pdf/wybrane-wzory-matematyczne.pdf" target="_blank" rel="noopener">karta wzorów (PDF, do druku)</a></p>
+  <h2 id="wz-jak">Jak korzystać z karty na egzaminie</h2>
+  <ul class="tips">
+    <li><b>Zanim zaczniesz liczyć zadanie z geometrii, statystyki, ciągów albo procentów – otwórz właściwy rozdział.</b> Dyrektor CKE radzi zaglądać do karty przy każdej wątpliwości: jest w niej „bardzo dużo informacji”. <span class="src">[egzaminator/CKE – M. Smolik (Infor)]</span></li>
+    <li><b>Przykład z 2026 r.:</b> najtrudniejsze zadanie z luką (zad. 22, rozwiązało 27%) wymagało związków w trójkącie równobocznym – a h = a√3/2 i R = ⅔h są w karcie („Związki miarowe w trójkącie równobocznym”, s. 16). Najczęstsze błędne odpowiedzi brały się z pomylenia R z h albo z bokiem. <span class="src">[CKE – sprawozdanie 2026, zad. 22; Wybrane wzory, rozdz. 10]</span></li>
+    <li><b>Co w niej jest</b> (poziom podstawowy): procent składany (s. 10), wzory ciągów (s. 9–10), Δ i wierzchołek paraboli p = −b/2a (s. 7–8), związki w trójkącie równobocznym (s. 16), kąt wpisany i środkowy (s. 19), odległość punktów i równanie okręgu (s. 22–24), objętości brył (s. 26–27), średnia ważona i mediana (s. 31–32), <b>tablica wartości sin, cos, tg</b> (s. 34) – zamiast kalkulatora naukowego. <span class="src">[CKE – Wybrane wzory matematyczne]</span></li>
+    <li><b>Czego w niej nie ma:</b> metod. Karta nie powie, jak odczytać zbiór rozwiązań nierówności z paraboli ani jak zbudować funkcję w optymalizacji – to są <a href="#porady-zadania/pz-przepisy">przepisy</a> i <a href="#podstawy">podstawy</a> do wyćwiczenia. <span class="src">[zdrowy rozsądek]</span></li>
+    <li><b>Karta jest wspólna z poziomem rozszerzonym</b> – wzór dwumianowy Newtona (rozdz. 5) i pochodna (rozdz. 16) nie są potrzebne na podstawie. <span class="src">[CKE – Wybrane wzory; podstawa programowa]</span></li>
+    <li><b>Ćwicz szukanie:</b> przy każdym zadaniu z tej strony najpierw znajdź wzór w karcie (spis treści niżej), dopiero potem licz. „Sprawdzić wcześniej tablice wzorów… żeby nie zaglądać do nich w ostatniej chwili.” <span class="src">[egzaminator/nauczyciel – T. Wierzchowski (RMF24)]</span></li>
+  </ul>
+  <h2 id="wz-toc">Spis treści</h2>
+  <div class="tbl"><table id="wz-toc-table"></table></div>
+  <div id="wz-pages"></div>
+  <p class="small muted">© Centralna Komisja Egzaminacyjna – <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Informatory/wybrane_wzory_matematyczne_EM2023.pdf" target="_blank" rel="noopener">oryginał na cke.gov.pl</a>.</p>
+</section>
+
+<!-- ============================ ŚCIĄGI › PODSTAWY ============================ -->
+<section class="view" id="v-podstawy" hidden>
+  <h1>Podstawy do odświeżenia</h1>
+  <p class="lead">Większość wzorów jest w broszurze <b>„Wybrane wzory matematyczne”</b>, którą dostaniesz na egzaminie – nie ucz się ich na pamięć, naucz się, gdzie są. Tu masz zasady, które trzeba umieć „z ręki”.</p>
+  <p class="see">Zobacz też: <a href="#wzory">Karta wzorów</a> · <a href="#mapa">Mapa nauki</a> (przy każdym kroku linki do podstaw)</p>
+  <ul class="pills">
+    <li><a href="#podstawy/p-liczby">Ułamki i minusy</a></li>
+    <li><a href="#podstawy/p-abs">Wartość bezwzględna</a></li>
+    <li><a href="#podstawy/p-potegi">Potęgi i pierwiastki</a></li>
+    <li><a href="#podstawy/p-log">Logarytmy</a></li>
+    <li><a href="#podstawy/p-wzory">Wzory skróconego mnożenia</a></li>
+    <li><a href="#podstawy/p-dowod">Dowód podzielności</a></li>
+    <li><a href="#podstawy/p-proc">Procenty</a></li>
+    <li><a href="#podstawy/p-rown">Równania i nierówności</a></li>
+    <li><a href="#podstawy/p-wykres">Czytanie wykresu</a></li>
+    <li><a href="#podstawy/p-lin">Funkcja liniowa</a></li>
+    <li><a href="#podstawy/p-kw">Funkcja kwadratowa</a></li>
+    <li><a href="#podstawy/p-ciagi">Ciągi</a></li>
+    <li><a href="#podstawy/p-tryg">Trygonometria</a></li>
+    <li><a href="#podstawy/p-plan">Planimetria</a></li>
+    <li><a href="#podstawy/p-anal">Układ współrzędnych</a></li>
+    <li><a href="#podstawy/p-stereo">Bryły</a></li>
+    <li><a href="#podstawy/p-komb">Kombinatoryka i prawdopodobieństwo</a></li>
+    <li><a href="#podstawy/p-stat">Statystyka</a></li>
+  </ul>
+
+  <div class="basics">
+    <section id="p-liczby">
+      <h3>Ułamki, liczby ujemne, kolejność działań</h3>
+      <ul>
+        <li>Minus razy minus daje plus: <span class="m">(−3)·(−4) = 12</span>. Minus razy plus daje minus: <span class="m">(−3)·4 = −12</span>.</li>
+        <li>Odejmowanie liczby ujemnej to dodawanie: <span class="m">−3 − (−5) = −3 + 5 = 2</span>.</li>
+        <li>Dodawanie ułamków – wspólny mianownik: <span class="m">1/2 + 1/3 = 3/6 + 2/6 = 5/6</span>.</li>
+        <li>Mnożenie ułamków – licznik razy licznik, mianownik razy mianownik: <span class="m">2/3 · 3/4 = 6/12 = 1/2</span>.</li>
+        <li>Dzielenie przez ułamek – mnożysz przez odwrotność: <span class="m">2/3 : 4/5 = 2/3 · 5/4 = 10/12 = 5/6</span>.</li>
+        <li>Kolejność: nawiasy → potęgi i pierwiastki → mnożenie i dzielenie → dodawanie i odejmowanie.</li>
+        <li>Minus przed nawiasem zmienia wszystkie znaki w środku: <span class="m">−2(x − 3) = −2x + 6</span>.</li>
+      </ul>
+    </section>
+
+    <section id="p-abs">
+      <h3>Wartość bezwzględna i przedziały na osi</h3>
+      <ul>
+        <li><span class="m">|x − a|</span> to odległość liczby x od liczby a na osi.</li>
+        <li>Równanie <span class="m">|x − a| = r</span> (dla r ≥ 0): <span class="m">x = a − r</span> lub <span class="m">x = a + r</span>. Np. <span class="m">|x + 4| = 5</span> → x = −9 lub x = 1.</li>
+        <li class="ex">Od 2025 r. na poziomie podstawowym wymagane są tylko <b>równania</b> z wartością bezwzględną. Nierówności typu <span class="m">|x − a| ≤ r</span> przeszły na poziom rozszerzony – w starszych arkuszach (2023, 2024) jeszcze były.</li>
+        <li>Uwaga na znak: <span class="m">|x + 3|</span> = <span class="m">|x − (−3)|</span>, czyli środek to −3.</li>
+        <li>Liczby zaznaczone na osi: punkt a to środek, r to odległość od środka. Dwa punkty −2 i 5 to rozwiązania <span class="m">|x − 1,5| = 3,5</span>.</li>
+      </ul>
+    </section>
+
+    <section id="p-potegi">
+      <h3>Potęgi i pierwiastki</h3>
+      <div class="tbl"><table>
+        <tr><th>Reguła</th><th>Przykład</th></tr>
+        <tr><td><span class="m">aⁿ · aᵐ = aⁿ⁺ᵐ</span></td><td><span class="m">2³ · 2⁴ = 2⁷</span></td></tr>
+        <tr><td><span class="m">aⁿ : aᵐ = aⁿ⁻ᵐ</span></td><td><span class="m">5⁶ : 5² = 5⁴</span></td></tr>
+        <tr><td><span class="m">(aⁿ)ᵐ = aⁿ·ᵐ</span></td><td><span class="m">(3²)⁴ = 3⁸</span></td></tr>
+        <tr><td><span class="m">a⁰ = 1</span>, <span class="m">a⁻ⁿ = 1/aⁿ</span></td><td><span class="m">2⁻³ = 1/8</span></td></tr>
+        <tr><td><span class="m">a^(1/2) = √a</span>, <span class="m">a^(1/3) = ∛a</span></td><td><span class="m">8^(1/3) = 2</span></td></tr>
+        <tr><td><span class="m">√(a·b) = √a · √b</span></td><td><span class="m">√32 = √16 · √2 = 4√2</span></td></tr>
+      </table></div>
+      <p class="ex">Sposób na prawie każde zadanie z potęgami: zamień wszystkie liczby na potęgi tej samej podstawy (4 = 2², 8 = 2³, 16 = 2⁴, 9 = 3², 27 = 3³, 25 = 5²) i dopiero wtedy licz wykładniki.</p>
+    </section>
+
+    <section id="p-log">
+      <h3>Logarytmy</h3>
+      <ul>
+        <li>Definicja: <span class="m">logₐ b = c</span> znaczy <span class="m">aᶜ = b</span>. Pytasz: „do jakiej potęgi podnieść a, żeby wyszło b?” <span class="m">log₂ 8 = 3</span>, bo 2³ = 8.</li>
+        <li><span class="m">logₐ a = 1</span>, <span class="m">logₐ 1 = 0</span>.</li>
+        <li>Suma logarytmów (ta sama podstawa) = logarytm iloczynu: <span class="m">log₉ 27 + log₉ 3 = log₉ 81 = 2</span>.</li>
+        <li>Różnica = logarytm ilorazu: <span class="m">log₈ 4 − log₈ 32 = log₈ (1/8) = −1</span>.</li>
+        <li>Liczba przed logarytmem wchodzi do wykładnika: <span class="m">2 log₃ 2 = log₃ 4</span>.</li>
+      </ul>
+    </section>
+
+    <section id="p-wzory">
+      <h3>Wzory skróconego mnożenia</h3>
+      <ul>
+        <li><span class="m">(a + b)² = a² + 2ab + b²</span></li>
+        <li><span class="m">(a − b)² = a² − 2ab + b²</span></li>
+        <li><span class="m">a² − b² = (a − b)(a + b)</span></li>
+      </ul>
+      <p class="ex">Typowe zadanie: <span class="m">(2a + b)² − (2a − b)²</span>. Rozpisz oba nawiasy, odejmij (pamiętaj o minusie przed drugim nawiasem): wynik <span class="m">8ab</span>.</p>
+    </section>
+
+    <section id="p-dowod">
+      <h3>Dowód podzielności („Wykaż, że … jest podzielna przez …”)</h3>
+      <p>Co roku jedno takie zadanie za 2 pkt. Przepis jest zawsze ten sam:</p>
+      <ol class="steps">
+        <li>Rozpisz wyrażenie (wzory skróconego mnożenia, wymnóż nawiasy) i uprość.</li>
+        <li>Wyciągnij przed nawias liczbę, przez którą ma się dzielić (albo jej część).</li>
+        <li>Napisz jedno zdanie, dlaczego to, co zostało w nawiasie, jest liczbą całkowitą (albo parzystą).</li>
+      </ol>
+      <ul>
+        <li><span class="m">(2n + 1)² − 1 = 4n² + 4n = 4n(n + 1)</span>. <span class="m">n(n + 1)</span> to dwie kolejne liczby, więc jedna jest parzysta – iloczyn jest parzysty, czyli <span class="m">4 · 2k = 8k</span>. Podzielne przez 8.</li>
+        <li><span class="m">7n² + 21n = 7n(n + 3)</span>. Liczby n i n + 3 różnią się o 3, więc jedna z nich jest parzysta – <span class="m">7 · 2k = 14k</span>.</li>
+        <li>Reszta z dzielenia: pokaż, że liczba = <span class="m">3 · (liczba całkowita) + 2</span> – wtedy przy dzieleniu przez 3 reszta wynosi 2.</li>
+        <li>Liczba nieparzysta: zapisz <span class="m">n = 2k + 1</span> i wstaw do wyrażenia.</li>
+      </ul>
+      <p class="ex">Nawet jeśli nie dokończysz: sam poprawnie rozpisany i uproszczony wzór często daje 1 punkt.</p>
+    </section>
+
+    <section id="p-proc">
+      <h3>Procenty</h3>
+      <ul>
+        <li><span class="m">p% z x = (p/100) · x</span>. 15% z 200 = 0,15 · 200 = 30.</li>
+        <li>Podwyżka o p%: <span class="m">x · (1 + p/100)</span>. Obniżka o p%: <span class="m">x · (1 − p/100)</span>.</li>
+        <li>Procent składany (lokata, n lat): <span class="m">K · (1 + p/100)ⁿ</span>. 10 000 zł na 6% przez 2 lata = 10 000 · 1,06².</li>
+      </ul>
+    </section>
+
+    <section id="p-rown">
+      <h3>Równania i nierówności</h3>
+      <ul>
+        <li>Przenosząc wyraz na drugą stronę, zmieniasz jego znak: <span class="m">3x − 7 = 2x + 5 → x = 12</span>.</li>
+        <li>W nierówności: mnożąc lub dzieląc przez liczbę <b>ujemną</b>, odwracasz znak: <span class="m">−2x &lt; 6 → x &gt; −3</span>.</li>
+        <li>Ułamki w równaniu – pomnóż obie strony przez wspólny mianownik.</li>
+        <li><b>Równanie iloczynowe</b>: iloczyn = 0, gdy któryś czynnik = 0. <span class="m">2x(x + 3)(x² + 25) = 0 → x = 0 lub x = −3</span> (bo x² + 25 nigdy nie jest zerem).</li>
+        <li><b>Ułamek = ułamek</b> (np. <span class="m">5/(x + 1) = (x + 3)/(2x − 1)</span>): pomnóż „na krzyż”. Liczby, dla których mianownik = 0, nie mogą być rozwiązaniem.</li>
+        <li><b>Układ równań z treści</b>: nazwij dwie niewiadome (x, y), napisz dwa równania z dwóch zdań treści, wylicz y z jednego i wstaw do drugiego.</li>
+        <li class="ex">Grupowanie wyrazów w wielomianach i rozwiązywanie równań wymiernych są od 2025 r. tylko na poziomie rozszerzonym. Na podstawie wystarczy postać iloczynowa (nawias × nawias = 0).</li>
+      </ul>
+    </section>
+
+    <section id="p-wykres">
+      <h3>Czytanie wykresu funkcji</h3>
+      <ul>
+        <li><b>Dziedzina</b> – wszystkie x, nad którymi jest wykres (czytasz od lewej do prawej).</li>
+        <li><b>Zbiór wartości</b> – wszystkie y, które wykres osiąga (czytasz od dołu do góry).</li>
+        <li>Kółko <b>puste</b> – punkt nie należy (nawias okrągły). Kółko <b>pełne</b> – należy (nawias kwadratowy).</li>
+        <li><b>Rośnie / maleje</b> – patrzysz od lewej do prawej: idzie w górę = rośnie.</li>
+        <li><b>Miejsce zerowe</b> – x, w którym wykres przecina oś poziomą (Ox).</li>
+        <li><span class="m">f(x) ≥ 0</span> – te x, gdzie wykres jest nad osią Ox lub na niej.</li>
+        <li><b>Zanim wpiszesz przedziały</b>, zaznacz na wykresie (na egzaminie długopisem – w zeszycie zadań wolno pisać) kawałki nad osią Ox i strzałkami, gdzie wykres rośnie – dopiero potem odczytaj końce i zdecyduj o nawiasach: pełne kółko [ ], puste ( ). Niejednoznaczny nawias = odpowiedź nieuznana. <span class="src">[CKE – zasady 2026, zad. 12.1 i zad. 10, uwaga 1; zdrowy rozsądek]</span></li>
+        <li>Funkcje to największy blok arkusza – w 2026 r. ok. 10 pkt, z czego sama „funkcja z wykresu” średnio ok. 3 pkt. <span class="src">[CKE – arkusz maj 2026; nasza analiza arkuszy 2023–2026]</span></li>
+        <li><span class="m">f(x + 3)</span> – wykres przesunięty o 3 w <b>lewo</b>, <span class="m">f(x − 3)</span> – o 3 w <b>prawo</b>. <span class="m">f(x) − 3</span> – o 3 w <b>dół</b>, <span class="m">f(x) + 3</span> – w <b>górę</b>. (Odbić typu f(−x) od 2025 r. nie wymagają.)</li>
+      </ul>
+    </section>
+
+    <section id="p-lin">
+      <h3>Funkcja liniowa <span class="m">y = ax + b</span></h3>
+      <ul>
+        <li><span class="m">a &gt; 0</span> rośnie, <span class="m">a &lt; 0</span> maleje, <span class="m">a = 0</span> stała.</li>
+        <li><span class="m">b</span> – gdzie wykres przecina oś Oy: punkt <span class="m">(0, b)</span>.</li>
+        <li>Miejsce zerowe: rozwiąż <span class="m">ax + b = 0</span>.</li>
+        <li>Proste <b>równoległe</b> – takie samo a. (Warunku prostopadłości <span class="m">a₁ · a₂ = −1</span> od 2025 r. nie wymagają – pojawia się tylko w starszych arkuszach.)</li>
+        <li>Prosta przez punkt: wstaw x i y punktu do <span class="m">y = ax + b</span> i wylicz b.</li>
+      </ul>
+    </section>
+
+    <section id="p-kw">
+      <h3>Funkcja kwadratowa <span class="m">f(x) = ax² + bx + c</span></h3>
+      <ul>
+        <li><span class="m">Δ = b² − 4ac</span>. Δ &gt; 0: dwa miejsca zerowe <span class="m">x = (−b ± √Δ) / 2a</span>. Δ = 0: jedno <span class="m">x = −b/2a</span>. Δ &lt; 0: brak.</li>
+        <li><span class="m">a &gt; 0</span> – ramiona w górę, <span class="m">a &lt; 0</span> – w dół.</li>
+        <li>Wierzchołek <span class="m">W = (p, q)</span>: <span class="m">p = −b/2a</span>, <span class="m">q = f(p)</span>. Oś symetrii: <span class="m">x = p</span>. Gdy znasz miejsca zerowe: p to ich średnia.</li>
+        <li>Postać kanoniczna: <span class="m">f(x) = a(x − p)² + q</span>. Iloczynowa: <span class="m">f(x) = a(x − x₁)(x − x₂)</span>.</li>
+        <li>Wzór z wykresu: odczytaj wierzchołek (p, q), wstaw do postaci kanonicznej, a potem wstaw jeszcze jeden punkt z wykresu i wylicz a.</li>
+      </ul>
+      <p><b>Przepis na nierówność kwadratową</b> (np. <span class="m">3x² + 4x ≥ 6x + 8</span>):</p>
+      <ol class="steps">
+        <li>Wszystko na lewą stronę: <span class="m">3x² − 2x − 8 ≥ 0</span>.</li>
+        <li>Policz Δ i miejsca zerowe: Δ = 4 + 96 = 100, x₁ = −4/3, x₂ = 2.</li>
+        <li>Naszkicuj parabolę (ramiona w górę, bo a = 3 &gt; 0) przez te punkty.</li>
+        <li>„≥ 0” = gdzie parabola jest nad osią lub na niej: <span class="m">x ∈ (−∞, −4/3] ∪ [2, +∞)</span>.</li>
+      </ol>
+    </section>
+
+    <section id="p-ciagi">
+      <h3>Ciągi</h3>
+      <ul>
+        <li><b>Arytmetyczny</b> – co krok dodajesz r. <span class="m">aₙ = a₁ + (n − 1)r</span>, suma <span class="m">Sₙ = (a₁ + aₙ)/2 · n</span>.</li>
+        <li><b>Geometryczny</b> – co krok mnożysz przez q. <span class="m">aₙ = a₁ · qⁿ⁻¹</span>.</li>
+        <li>Trzy kolejne wyrazy (a, b, c): arytmetyczny gdy <span class="m">2b = a + c</span>, geometryczny gdy <span class="m">b² = a · c</span>.</li>
+        <li>Wyraz ze wzoru: <span class="m">aₙ = 2ⁿ · (n + 1)</span>, więc <span class="m">a₄ = 2⁴ · 5 = 80</span> – po prostu wstaw n.</li>
+      </ul>
+    </section>
+
+    <section id="p-tryg">
+      <h3>Trygonometria</h3>
+      <ul>
+        <li>W trójkącie prostokątnym, dla kąta α: <span class="m">sin α = przeciwległa / przeciwprostokątna</span>, <span class="m">cos α = przyległa / przeciwprostokątna</span>, <span class="m">tg α = przeciwległa / przyległa</span>.</li>
+        <li><span class="m">sin²α + cos²α = 1</span> oraz <span class="m">tg α = sin α / cos α</span>.</li>
+        <li>Kąt w układzie współrzędnych przez punkt <span class="m">P = (x, y)</span>: <span class="m">r = √(x² + y²)</span>, <span class="m">sin α = y/r</span>, <span class="m">cos α = x/r</span>, <span class="m">tg α = y/x</span>.</li>
+        <li>Kąt rozwarty: <span class="m">sin(180° − α) = sin α</span>, <span class="m">cos(180° − α) = −cos α</span>. Np. <span class="m">sin 150° = sin 30° = 1/2</span>, <span class="m">sin 120° = sin 60° = √3/2</span>.</li>
+        <li>Nachylenie prostej <span class="m">y = ax + b</span> do osi Ox: <span class="m">tg α = a</span>.</li>
+      </ul>
+      <div class="tbl"><table>
+        <tr><th></th><th>30°</th><th>45°</th><th>60°</th></tr>
+        <tr><td>sin</td><td>1/2</td><td>√2/2</td><td>√3/2</td></tr>
+        <tr><td>cos</td><td>√3/2</td><td>√2/2</td><td>1/2</td></tr>
+        <tr><td>tg</td><td>√3/3</td><td>1</td><td>√3</td></tr>
+      </table></div>
+    </section>
+
+    <section id="p-plan">
+      <h3>Planimetria</h3>
+      <ul>
+        <li>Suma kątów w trójkącie: 180°. Twierdzenie Pitagorasa: <span class="m">a² + b² = c²</span> (c – najdłuższy bok).</li>
+        <li><b>Kąt środkowy = 2 × kąt wpisany</b> oparty na tym samym łuku. Kąt wpisany oparty na średnicy = 90°.</li>
+        <li>Trójkąt z dwoma bokami będącymi promieniami jest równoramienny – kąty przy podstawie są równe.</li>
+        <li>Pole trójkąta: <span class="m">½ · a · h</span> albo <span class="m">½ · a · b · sin γ</span>. Równoległobok: <span class="m">a · b · sin α</span>. Romb: <span class="m">a² · sin α</span> = ½ · iloczyn przekątnych.</li>
+        <li>Figury podobne w skali k: długości × k, pola × k², objętości × k³. W trójkątach podobnych odpowiednie boki są w tym samym stosunku – ułóż proporcję.</li>
+        <li><b>Twierdzenie Talesa</b>: dwie proste równoległe przecięte dwiema prostymi dają trójkąty podobne – odcinki są proporcjonalne.</li>
+        <li>Trójkąt równoboczny o boku a: wysokość <span class="m">h = a√3/2</span>, promień okręgu opisanego <span class="m">R = a√3/3</span>.</li>
+        <li>Trójkąt prostokątny: środek okręgu opisanego = środek przeciwprostokątnej.</li>
+        <li><b>Twierdzenie cosinusów</b>: <span class="m">c² = a² + b² − 2ab · cos γ</span> (γ – kąt między bokami a i b).</li>
+      </ul>
+    </section>
+
+    <section id="p-anal">
+      <h3>Punkty, odcinki, okrąg w układzie współrzędnych</h3>
+      <ul>
+        <li>Długość odcinka: <span class="m">|AB| = √((x₂ − x₁)² + (y₂ − y₁)²)</span>.</li>
+        <li>Środek odcinka: <span class="m">S = ((x₁ + x₂)/2, (y₁ + y₂)/2)</span>. Przekątne równoległoboku i kwadratu dzielą się na pół.</li>
+        <li>Okrąg: <span class="m">(x − a)² + (y − b)² = r²</span>, środek <span class="m">(a, b)</span>, promień r. Uwaga na znaki: <span class="m">(x + 2)²</span> oznacza a = −2.</li>
+      </ul>
+    </section>
+
+    <section id="p-stereo">
+      <h3>Bryły</h3>
+      <ul>
+        <li>Graniastosłup, walec: <span class="m">V = Pp · H</span>. Ostrosłup, stożek: <span class="m">V = ⅓ · Pp · H</span> (Pp – pole podstawy).</li>
+        <li>Przekątna kwadratu <span class="m">a√2</span>, przekątna sześcianu <span class="m">a√3</span>.</li>
+        <li>Kąt nachylenia: znajdź w bryle trójkąt prostokątny (wysokość + odcinek w podstawie + krawędź lub wysokość ściany) i użyj sin, cos albo tg.</li>
+        <li>Pierwszy punkt w zadaniu otwartym zwykle jest za policzenie jednej długości z takiego trójkąta.</li>
+      </ul>
+    </section>
+
+    <section id="p-komb">
+      <h3>Kombinatoryka i prawdopodobieństwo</h3>
+      <ul>
+        <li><b>Reguła mnożenia</b>: ile możliwości na pierwszym miejscu × ile na drugim × … Liczba pięciocyfrowa z cyfr 0, 5, 7: <span class="m">2 · 3 · 3 · 3 · 3</span> (pierwsza cyfra nie może być 0).</li>
+        <li>Ustawienie n różnych rzeczy w kolejce: <span class="m">n! = 1 · 2 · … · n</span>. Np. 4 cyfry bez powtórzeń: 4! = 24.</li>
+        <li><b>Prawdopodobieństwo</b>: <span class="m">P(A) = |A| / |Ω|</span> = dobre wyniki / wszystkie wyniki.</li>
+        <li>Dwa losowania ze zwracaniem z n liczb: <span class="m">|Ω| = n · n</span>. Dwa rzuty kostką: 36. Narysuj tabelkę i zaznacz dobre pola.</li>
+      </ul>
+    </section>
+
+    <section id="p-stat">
+      <h3>Statystyka</h3>
+      <ul>
+        <li><b>Średnia</b> = suma wszystkich wartości / ile ich jest. Jeśli średnia 3 liczb to 9, ich suma to 27.</li>
+        <li><b>Mediana</b> – ustaw liczby rosnąco i weź środkową. Przy parzystej liczbie – średnia dwóch środkowych.</li>
+        <li><b>Dominanta</b> – wartość, która występuje najczęściej.</li>
+        <li><b>Średnia ważona</b> – każdą wartość mnożysz przez jej wagę, sumujesz i dzielisz przez sumę wag. Np. oceny 5 (waga 2) i 3 (waga 1): <span class="m">(5·2 + 3·1) / 3 = 13/3 ≈ 4,33</span>.</li>
+        <li>Z diagramu: ocena × liczba uczniów z tą oceną, zsumuj, podziel przez liczbę wszystkich uczniów.</li>
+        <li>Przy medianie z diagramu <b>najpierw policz liczebność</b> (ile jest wszystkich danych) i <b>uporządkuj dane</b>, dopiero potem szukaj środkowej. Wzory na średnią ważoną i medianę są w <a href="#wzory/wz-31">karcie wzorów (s. 31–32)</a>; w lukach wpisuj wynik dokładny – „nie akceptuje się zaokrągleń”. <span class="src">[CKE – zasady 2025, zad. 30 i uwaga; sprawozdanie 2025, zad. 30; Wybrane wzory, rozdz. 15]</span></li>
+      </ul>
+    </section>
+  </div>
+
+</section>
+
+<!-- ============================ ŚCIĄGI › ZASADY OCENIANIA ============================ -->
+<section class="view" id="v-zasady" hidden>
+  <h1>Zasady oceniania w pigułce</h1>
+  <p class="lead">Jak CKE ocenia zadania z matematyki: uwagi ogólne z zasad oceniania, zamknięte i „uzupełnij”, punkty za etapy w zadaniach otwartych, kiedy jest 0 pkt, zapis przedziałów i zaokrąglenia, karta odpowiedzi i nowa karta rozwiązań.</p>
+  <p class="see">Zobacz też: <a href="#porady-zadania/pz-punkty">Punkty częściowe</a> · <a href="#bledy">Najczęstsze błędy</a> · <a href="#egzamin/arkusz">Nowy układ arkusza 2027</a></p>
+
+  <h2 id="z-ogolne">Uwagi ogólne (w każdych zasadach oceniania)</h2>
+  <ol class="steps">
+    <li>„Akceptowane są <b>wszystkie rozwiązania merytorycznie poprawne</b> i spełniające warunki zadania.” – nie musisz liczyć sposobem z klucza.</li>
+    <li>„Jeżeli zdający poprawnie rozwiąże zadanie i otrzyma poprawny wynik, lecz w końcowym zapisie przekształca ten wynik i popełnia przy tym błąd, to <b>może uzyskać maksymalną liczbę punktów</b>.”</li>
+    <li>„Jeżeli zdający popełni <b>błędy rachunkowe</b>, które na żadnym etapie rozwiązania nie upraszczają i nie zmieniają danego zagadnienia, lecz stosuje poprawną metodę i konsekwentnie do popełnionych błędów rachunkowych rozwiązuje zadanie, to może otrzymać <b>co najwyżej (n − 1) punktów</b>.”</li>
+  </ol>
+  <p class="src">[CKE – zasady oceniania, matematyka PP, maj 2024–2026, „Uwagi ogólne” pkt 1–3]</p>
+  <p>Do tego reguła z informatora: za <b>pokonanie zasadniczych trudności</b> zadania przyznaje się <b>co najmniej połowę</b> jego punktów. W zadaniu za 3 pkt wcześniej jest „istotny postęp” (1 pkt), w zadaniu za 4 pkt – także „niewielki postęp, ale konieczny do rozwiązania zadania” (1 pkt). <span class="src">[CKE – informator od 2024/2025, „Zasady oceniania”]</span></p>
+
+  <h2 id="z-zamkniete">Zadania zamknięte, P/F, „uzupełnij”</h2>
+  <ul class="tips">
+    <li><b>Zamknięte:</b> „1 pkt – odpowiedź poprawna. 0 pkt – odpowiedź niepoprawna albo brak odpowiedzi.” Brak minusów – strzelaj zamiast zostawiać puste.</li>
+    <li><b>Wybór złożony</b> (A/B + 1/2/3) i <b>P/F</b>: zwykle 1 pkt tylko za komplet dobrych wyborów.</li>
+    <li><b>„Uzupełnij” z kilkoma lukami:</b> często osobny punkt za każde zdanie (np. „2 pkt – poprawne uzupełnienie dwóch zdań, 1 pkt – jednego”).</li>
+    <li>Przy zadaniach zamkniętych liczy się <b>karta odpowiedzi</b>, nie zeszyt (zob. niżej). „Uzupełnij” to zadania otwarte – nie zaznacza się ich na karcie odpowiedzi.</li>
+  </ul>
+  <p class="src">[CKE – zasady oceniania 2025 i 2026, np. zad. 1, zad. 31 (2025)]</p>
+
+  <h2 id="z-otwarte">Zadania otwarte: punkty za etapy</h2>
+  <p>Każde zadanie otwarte ma w zasadach listę etapów. Przykłady:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Zadanie</th><th>Za co punkty</th></tr></thead>
+    <tbody>
+      <tr><td>Nierówność kwadratowa (2 pkt)</td><td>1 pkt – obliczenie pierwiastków trójmianu (albo zaznaczenie ich na wykresie); 2 pkt – poprawny zbiór rozwiązań.</td></tr>
+      <tr><td>Dowód podzielności (2 pkt)</td><td>1 pkt – uzasadnienie podzielności przez jeden z czynników (np. przez 7) albo jeden przypadek (n parzyste); 2 pkt – pełne rozumowanie.</td></tr>
+      <tr><td>Wzór funkcji kwadratowej (4 pkt, zad. 14)</td><td>2 pkt – zapisanie wzoru w postaci kanonicznej z wierzchołkiem z treści i wskazanie miejsca zerowego (albo postać iloczynowa); 3 pkt – dodatkowo jeden współczynnik a, b lub c; 4 pkt – poprawny wzór.</td></tr>
+      <tr><td>Optymalizacja (4 pkt, sierpień 2023, zad. 33)</td><td>1 pkt – zapisanie funkcji zysku Z(x) = P(x) − K(x); 2 pkt – poprawny wzór Z(x); 3 pkt – liczba krzeseł dająca największy zysk; 4 pkt – także wartość tego zysku.</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="tips">
+    <li>Przy niektórych zadaniach są <b>„Kryteria uwzględniające specyficzne trudności w uczeniu się matematyki”</b> – dotyczą osób z dostosowaniami (DZO).</li>
+    <li>Sekcja „Przykładowe pełne rozwiązania” pokazuje kilka sposobów – każdy poprawny jest dobry.</li>
+  </ul>
+  <p class="src">[CKE – zasady oceniania maj 2026 (zad. 7, 10, 14), sierpień 2023 (zad. 33)]</p>
+
+  <h2 id="z-pierwszy">Za co pierwszy punkt, a za co 0 – ściąga z zasad 2025–2026</h2>
+  <p>Dla każdego typu zadania otwartego: przykładowy zapis, za który zasady oceniania dawały <b>1 pkt</b>, i sytuacje, w których dawały <b>0</b> albo obcinały punkty. Wniosek: w każdym zadaniu otwartym w 2 minuty oznacz niewiadome słowami, zapisz zależność z treści i zrób rysunek z danymi – to najczęściej już pierwszy punkt.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Typ</th><th>1. punkt (przykład z zasad CKE)</th><th>0 pkt albo „co najwyżej”</th></tr></thead>
+    <tbody>
+      <tr><td><b>Dowód podzielności</b> (2 pkt)</td><td>Uzasadnienie podzielności przez jeden z czynników (przez 7 albo przez 2, gdy teza mówi o 14) albo rozpatrzenie jednego przypadku (n = 2k lub n = 2k + 1). <span class="src">[2026 zad. 7]</span></td><td>Sprawdzanie dla wybranych n – 0. Zapis „7n(n + 3) = 0” nie jest uzasadnieniem. Inne wyrażenie (pomylony znak) – max 1. <span class="src">[2026 zad. 7, uwagi 1, 2, 4]</span></td></tr>
+      <tr><td><b>Nierówność kwadratowa</b> (2 pkt)</td><td>Obliczenie pierwiastków trójmianu. Poprawnie zaznaczony zbiór na osi przy błędnym zapisie – też 1. <span class="src">[2026 zad. 10, uwaga 5]</span></td><td>„Pierwiastki” z ujemnej (błędnej) Δ – 0. Dzielenie przez dwumian z x bez rozważenia znaku – 0. Inny trójmian niż w zadaniu – 0. Niejednoznaczne nawiasy – odpowiedź nieuznana. <span class="src">[2026 zad. 10, uwagi 1, 3, 4, 6]</span></td></tr>
+      <tr><td><b>Zadanie tekstowe → układ równań</b> (2 pkt)</td><td>Poprawny układ równań albo równanie z jedną niewiadomą. <span class="src">[2025 zad. 9; 2026 zad. 11]</span></td><td>Odgadnięta para liczb bez uzasadnienia, że jest jedyna – max 1. Przybliżenia zmieniające wynik – max 1. <span class="src">[2025 zad. 9, uwagi 1–2; 2026 zad. 11]</span></td></tr>
+      <tr><td><b>Prawdopodobieństwo</b> (2 pkt)</td><td>|Ω| (np. 5 · 5), tabela z wszystkimi polami, pełne drzewo <b>albo</b> wszystkie zdarzenia sprzyjające bez żadnego błędnego. <span class="src">[2026 zad. 30]</span></td><td>Same liczby „9” i „25” bez opisu, co oznaczają – 0. <span class="src">[2026 zad. 30, uwaga]</span></td></tr>
+      <tr><td><b>Ciąg – otwarte</b> (3 pkt)</td><td>Obliczenie potrzebnych wyrazów (np. a₁ i a₉) albo zapisanie własności ciągu geometrycznego (a₉)² = a₁ · aₖ. <span class="src">[2026 zad. 15]</span></td><td>Rozważenie innego wyrazu niż w treści – max 2. <span class="src">[2026 zad. 15, uwaga]</span></td></tr>
+      <tr><td><b>Wzór funkcji kwadratowej</b> (4 pkt)</td><td>Zapisanie postaci kanonicznej z wierzchołkiem z treści <b>albo</b> że jednym z miejsc zerowych jest dana liczba <b>albo</b> wierzchołka / drugiego miejsca zerowego przesuniętej funkcji. <span class="src">[2026 zad. 14]</span></td><td>Niewykorzystanie wszystkich danych – zatrzymuje na 1–2 pkt. <span class="src">[2026 zad. 14; sprawozdanie 2026]</span></td></tr>
+      <tr><td><b>Optymalizacja</b> (4 pkt)</td><td>Zależność między wielkościami z treści (x + 4 + |BF| = 15) <b>albo</b> wzór pola z dwiema zmiennymi <b>albo</b> dziedzina. <span class="src">[2025 zad. 31]</span></td><td>Pole liczone dla kilku x i wybór największego – 0. Sama odpowiedź x = 11/2 – 0. Przystające ściany (model spoza treści) – max 2. Połowa pola – max 3. Pochodna bez uzasadnienia maksimum – max 3. Bez dziedziny nie ma 4 pkt. <span class="src">[2025 zad. 31, uwagi 1–5]</span></td></tr>
+      <tr><td><b>Stereometria otwarta</b></td><td>Wysokość bryły <b>albo</b> pole podstawy. <span class="src">[2026 zad. 27]</span></td><td>Inna bryła niż w treści – 0. <span class="src">[2026 zad. 27, uwaga]</span></td></tr>
+      <tr><td><b>Dowód geometryczny</b> (2 pkt)</td><td>Kluczowy związek, np. pola obu trójkątów z tym samym sinusem albo stosunek pól jako stosunek odcinków. <span class="src">[2026 zad. 21]</span></td><td>Przyjęcie konkretnego kąta (np. 90°) – 0. Symbol h bez określenia, czym jest – 0. <span class="src">[2026 zad. 21, uwagi 1a i 2]</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="src">[CKE – zasady oceniania rozwiązań zadań, matematyka PP: maj 2025 (zad. 5, 9, 31) i maj 2026 (zad. 7, 10, 11, 14, 15, 21, 27, 30). Uwaga: to przykłady z konkretnych zadań – w innym arkuszu zasady są pisane pod dane zadanie, ale schemat się powtarza.]</p>
+
+  <h2 id="z-zero">Kiedy jest 0 pkt</h2>
+  <ul class="tips">
+    <li>„0 pkt – rozwiązanie, w którym zastosowano <b>niepoprawną metodę</b>, albo brak rozwiązania.”</li>
+    <li>Dowód sprawdzony „tylko dla wybranych wartości n” – 0 pkt za całe rozwiązanie. <span class="src">[zasady 2026, zad. 7, uwaga 1]</span></li>
+    <li>Rozwiązywanie innego zadania niż podane (np. innej nierówności, która nie wynika z błędu przekształcenia) – 0 pkt. <span class="src">[zasady 2026, zad. 10, uwaga 4]</span></li>
+    <li>Ujemna (przez błąd) delta, a mimo to „obliczone” pierwiastki – 0 pkt. Dzielenie nierówności przez wyrażenie z x bez rozpatrzenia znaku – 0 pkt. <span class="src">[zasady 2026, zad. 10, uwagi 3 i 6]</span></li>
+    <li>Przyjęcie w dowodzie geometrycznym konkretnej wartości (np. kąt 90°), która nie wynika z treści – 0 pkt. <span class="src">[zasady 2026, zad. 21, uwaga 2]</span></li>
+    <li>Zapis „7n(n + 3) = 0” jako „uzasadnienie” podzielności – nieuznawany. Same liczby (np. „9” i „25”) bez opisu, co oznaczają – 0 pkt. <span class="src">[zasady 2026, zad. 7, uwaga 4; zad. 30, uwaga]</span></li>
+    <li>Optymalizacja „na próbę” – wartości dla kilku x zamiast funkcji – 0 pkt; inna bryła niż w treści – 0 pkt. <span class="src">[zasady 2025, zad. 31, uwaga 2; 2026, zad. 27, uwaga]</span></li>
+    <li>Dwa sprzeczne zapisy bez wskazania, który jest właściwy – za te zapisy 0 pkt. <span class="src">[zasady sierpień 2023, zad. 31, uwaga 2]</span></li>
+    <li>Sam wynik bez obliczeń – zwykle 0 albo tylko część punktów („pominięcie argumentacji lub istotnych obliczeń…”). <span class="src">[instrukcja w arkuszu, pkt 5]</span></li>
+  </ul>
+
+  <h2 id="z-zapis">Zapis: przedziały, zaokrąglenia, czytelność</h2>
+  <ul class="tips">
+    <li><b>Przedziały</b>: „odpowiedź uznajemy za poprawną tylko wtedy, gdy można w sposób jednoznaczny ustalić, czy przedziały zapisane przez zdającego są otwarte czy domknięte” – pisz wyraźne nawiasy ( ) i [ ]. <span class="src">[zasady 2026, zad. 10, uwaga 1]</span></li>
+    <li>Poprawny zbiór zaznaczony na osi przy błędnym zapisie – 1 pkt zamiast 2. Zapisz i zaznacz zgodnie. <span class="src">[zasady 2026, zad. 10, uwaga 5]</span></li>
+    <li><b>Zaokrąglenia</b>: gdy zadanie nie każe zaokrąglać, podawaj wynik dokładny (ułamek, pierwiastek) – w niektórych zadaniach „nie akceptuje się zaokrągleń otrzymanych wyników”. Gdy każe („w zaokrągleniu do 0,1”) – zaokrąglij dopiero wynik końcowy. W zadaniu otwartym przybliżenia, które zmieniają wynik, dają najwyżej 1 pkt. <span class="src">[zasady 2025, zad. 30 (uwaga) i zad. 9 (uwaga 2); arkusz pokazowy 2022, zad. 13.2]</span></li>
+    <li><b>Jednostki</b>: w zasadach PP 2025–2026 nie ma reguły odejmującej punkty za brak jednostki w odpowiedzi – ale dopisuj ją, nic nie kosztuje. <span class="src">[przegląd zasad oceniania 2025–2026; zdrowy rozsądek]</span></li>
+    <li>Pisz czytelnie, czarnym długopisem; błędy przekreślaj (bez korektora). Rysunki długopisem. <span class="src">[instrukcja w arkuszu, pkt 7–8; Przybory 2027, pkt 1]</span></li>
+  </ul>
+
+  <h2 id="z-karta">Karta odpowiedzi i karta rozwiązań (2027)</h2>
+  <ul class="tips">
+    <li><b>Zadania zamknięte</b> (tylko te – oznaczone w arkuszu symbolem karty): „Ocenie podlegają wyłącznie odpowiedzi zaznaczone na karcie odpowiedzi.” Zamaluj pole; błędne zaznaczenie otocz kółkiem i zaznacz właściwe. Odpowiedź na karcie jest ostateczna. <span class="src">[instrukcja w arkuszu 2026, pkt 3–4; Informacja 16.3.49]</span></li>
+    <li><b>Zadania otwarte (2027):</b> rozwiązania zapisujesz na <b>karcie rozwiązań zadań otwartych</b>, w miejscu dla danego zadania, tylko w polach w czerwonych kratkach – zapisy poza nimi nie zostaną sczytane przez skaner. Najpewniej dotyczy to też odpowiedzi do zadań „uzupełnij” (to zadania otwarte; zeszyt ma zawierać wyłącznie zadania zamknięte) – nasz wniosek, sprawdź na próbnym arkuszu. <span class="src">[CKE – Informacja 1.4.8–1.4.9, 16.3.31 ppkt 3; informator]</span></li>
+    <li>Brudnopis nie jest oceniany – rozwiązania otwartych pisz od razu na karcie rozwiązań. <span class="src">[instrukcja w arkuszu, pkt 10]</span></li>
+  </ul>
+  <p class="small muted">Pełne zasady oceniania każdego arkusza: przycisk „Pokaż rozwiązanie” przy zadaniu albo PDF na <a href="#arkusze">liście arkuszy</a>.</p>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    Strona nieoficjalna, do nauki. Treści zadań, rozwiązania i zasady oceniania pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej: <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/arkusze/">cke.gov.pl</a>. Poziomy trudności 1–4, typy zadań i mapa nauki to własna analiza arkuszy, nie stanowisko CKE.
+  </div>
+</footer>
+
+<script src="../shared/palettes.js"></script>
+<script src="../shared/site.js"></script>
+<script src="data/maj.js"></script>
+<script src="data/extra.js"></script>
+<script src="data/meta.js"></script>
+<script src="data/nav.js"></script>
+<script src="data/ai.js"></script>
+<script src="data/app.js"></script>
+<script>
+(function () {
+  "use strict";
+  M27.init();
+  var el = document.getElementById("countdown");
+  var d = Math.ceil((new Date("2027-05-05T09:00:00+02:00") - new Date()) / 864e5);
+  el.textContent = d > 0 ? d + " dni" : "egzamin już był";
+})();
+</script>
+</body>
+</html>
+

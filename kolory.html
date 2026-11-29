@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pl" data-palette="pastel" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kolory – Wada</title>
+<link rel="icon" href="shared/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="shared/style.css">
+<link rel="stylesheet" href="shared/palettes.css">
+<script>(function(){var r=document.documentElement,p="pastel",t="dark";try{var sp=localStorage.getItem("m27:palette"),st=localStorage.getItem("m27:theme");if(sp!==null)p=JSON.parse(sp);if(st!==null)t=JSON.parse(st)}catch(e){}if(p)r.dataset.palette=p;else r.removeAttribute("data-palette");if(t)r.dataset.theme=t;else r.removeAttribute("data-theme")})();</script>
+<style>
+.pal { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 18px 0; }
+.pal h2 { margin: 0 0 4px; font-size: 1.25rem; }
+.book { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+.book figure { margin: 0; width: 120px; }
+.book .chip { height: 64px; border-radius: 8px; border: 1px solid rgba(0,0,0,.12); }
+.book figcaption { font-size: .8rem; line-height: 1.3; margin-top: 4px; }
+.book figcaption code { font-size: .78rem; color: var(--muted); }
+.mocks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 12px 0; }
+@media (max-width: 640px) { .mocks { grid-template-columns: 1fr; } }
+.mock { background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: .9rem; }
+.mock .mh { background: var(--surface); border-bottom: 1px solid var(--line); padding: 8px 12px; display: flex; gap: 6px; align-items: center; }
+.mock .mh b { margin-right: auto; }
+.mock .mh span { padding: 2px 8px; border-radius: 5px; font-size: .8rem; }
+.mock .mh span.on { background: var(--accent); color: var(--surface); font-weight: 700; }
+.mock .mb { padding: 12px; display: grid; gap: 8px; }
+.mock .mc { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.mock .mc p { margin: 2px 0 0; color: var(--muted); font-size: .82rem; }
+.mock .subj { display: flex; gap: 6px; flex-wrap: wrap; }
+.mock .subj span { border-top: 3px solid; background: var(--surface); padding: 4px 8px; border-radius: 6px; font-weight: 700; font-size: .82rem; }
+.mock .mbtn { display: inline-block; background: var(--accent); color: var(--surface); border-radius: 6px; padding: 4px 10px; font-weight: 700; font-size: .82rem; }
+.mock .mnote { border-left: 3px solid var(--accent); background: var(--accent-bg); padding: 6px 8px; border-radius: 0 6px 6px 0; font-size: .82rem; }
+.mock .lbl { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.ok { color: var(--a); font-weight: 700; }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">Matura 2027 <small>kolory</small></a>
+    <nav class="subjects"><a href="./">Start</a><a href="matematyka/">Matematyka</a><a href="polski/">Polski</a><a href="angielski/">Angielski</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Palety Sanzo Wady</h1>
+  <p class="lead">Sanzo Wada, <i>配色総鑑 (Haishoku Sōkan)</i>, 1933–34 – po angielsku <i>A Dictionary of Color Combinations</i>: 159 kolorów i 348 sprawdzonych zestawień po 2–4 kolory. Każda paleta poniżej to <b>jedno zestawienie z książki</b> przełożone na kolory strony.</p>
+
+  <h2>Jak powstały</h2>
+  <ol>
+    <li><b>Dane:</b> otwarty zbiór kolorów i zestawień z książki (<a href="https://github.com/mattdesl/dictionary-of-colour-combinations">mattdesl/dictionary-of-colour-combinations</a>, licencja MIT), wartości z druku przeliczone na RGB/Lab.</li>
+    <li><b>Wybór zestawień:</b> szukałem takich, które mają <b>3 wyraźnie różne kolory „średnie”</b> (na polski, angielski i matematykę – odległość w przestrzeni Lab co najmniej ~30, żeby przedmioty się nie myliły) i najlepiej <b>jeden jasny kolor</b> na delikatne tło. Z 348 zestawień pasuje kilkanaście; wybrałem 6 o różnym nastroju.</li>
+    <li><b>Czytelność:</b> kolor z książki zostaje jako próbka i wypełnienie. Do tekstu i przycisków ten sam odcień jest przyciemniany (tryb jasny) albo rozjaśniany (tryb ciemny) tylko w jasności Lab – aż kontrast z tłem wynosi co najmniej <b>4,5 : 1</b> (norma WCAG AA). Barwa i nasycenie zostają jak w książce.</li>
+    <li><b>Tło:</b> jasny kolor zestawienia wmieszany 5–10% w biel; tryb ciemny – najciemniejszy kolor zestawienia przyciemniony do granatu/grafitu.</li>
+  </ol>
+  <p class="note">Domyślnie strona używa palety <b>Pastel</b> w trybie <b>ciemnym</b>. Wypróbuj inne na prawdziwej stronie: przycisk <b>🎨</b> w prawym dolnym rogu (wybór zapisuje się w tej przeglądarce; jest też Jasny / Ciemny / Auto).</p>
+
+  <div id="list"></div>
+  <p class="small muted">Skrypt: <code>scripts/wada_palettes.py</code> → <code>shared/palettes.css</code>, <code>shared/palettes.js</code>.</p>
+</main>
+<footer class="site"><div class="wrap">Kolory: Sanzo Wada, <i>A Dictionary of Color Combinations</i> (1933–34); dane: mattdesl (MIT).</div></footer>
+<script src="shared/palettes.js"></script>
+<script src="shared/site.js"></script>
+<script>
+(function () {
+  const esc = M27.esc, vars = (d) => Object.entries(d).map(([k, v]) => `--${k}:${v}`).join(";");
+  const roleName = { pol: "polski", ang: "angielski", mat: "matematyka", accent: "akcent (przyciski, linki)", paper: "tło", ink: "tekst" };
+  const mock = (d, mode) => `<div class="mock" style="${vars(d)}">
+      <div class="mh"><b>Matura 2027</b><span>Start</span><span class="on">Polski</span><span>Angielski</span></div>
+      <div class="mb"><div class="lbl">${mode}</div>
+        <div class="subj"><span style="border-color:var(--pol);color:var(--pol)">Polski</span><span style="border-color:var(--ang);color:var(--ang)">Angielski</span><span style="border-color:var(--mat);color:var(--mat)">Matematyka</span></div>
+        <div class="mc"><b>Lalka – Bolesław Prus</b><p>pozytywizm · powieść realistyczna</p></div>
+        <div class="mnote">Zasada: teza + 2 argumenty + kontekst.</div>
+        <div><span class="mbtn">Kopiuj polecenie dla AI</span> <a href="#" style="color:var(--accent)" onclick="return false">link</a></div>
+      </div></div>`;
+  const ctab = (c) => `<div class="tbl"><table><thead><tr><th>Kontrast z tłem karty</th><th class="num">tekst</th><th class="num">szary</th><th class="num">akcent</th><th class="num">polski</th><th class="num">angielski</th><th class="num">matma</th></tr></thead><tbody>
+    ${["light", "dark"].map((m) => `<tr><td>${m === "light" ? "jasny" : "ciemny"}</td>${["fg", "muted", "accent", "pol", "ang", "mat"].map((k) => `<td class="num ${c[m][k] >= 4.5 ? "ok" : ""}">${c[m][k].toFixed(1)}</td>`).join("")}</tr>`).join("")}
+    </tbody></table></div>`;
+  document.getElementById("list").innerHTML = M27_PALETTES.map((p) => `
+    <section class="pal" id="${p.id}">
+      <h2>${esc(p.label)} <span class="muted small">– Wada, zestawienie nr ${p.combo}</span></h2>
+      <div class="book">${p.book.map((c) => {
+        const role = Object.entries(p.roles).filter(([, n]) => n === c.name).map(([r]) => roleName[r]).join(", ");
+        return `<figure><div class="chip" style="background:${c.hex}"></div><figcaption><b>${esc(c.name)}</b><br><code>${c.hex}</code>${role ? `<br>${role}` : ""}</figcaption></figure>`;
+      }).join("")}</div>
+      <div class="mocks">${mock(p.light, "tryb jasny")}${mock(p.dark, "tryb ciemny")}</div>
+      ${ctab(p.contrast)}
+      <button type="button" class="btn small" data-try="${p.id}">Włącz na stronie</button>
+    </section>`).join("");
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-try]"); if (!b) return;
+    M27.store.set("palette", b.dataset.try); document.documentElement.dataset.palette = b.dataset.try;
+    b.textContent = "Włączona ✓";
+  });
+  M27.init();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="pl" data-palette="pastel" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matura 2027 – język polski</title>
+<meta name="description" content="Język polski na maturze 2027 (PP + ustny): wypracowanie krok po kroku, wszystkie tematy CKE, karty lektur, notatka syntetyzująca, test historycznoliteracki, 76 pytań jawnych z konspektami i sprawdzanie z AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/palettes.css">
+<script>(function(){var r=document.documentElement,p="pastel",t="dark";try{var sp=localStorage.getItem("m27:palette"),st=localStorage.getItem("m27:theme");if(sp!==null)p=JSON.parse(sp);if(st!==null)t=JSON.parse(st)}catch(e){}if(p)r.dataset.palette=p;else r.removeAttribute("data-palette");if(t)r.dataset.theme=t;else r.removeAttribute("data-theme")})();</script>
+<style>
+/* page-local styles (polski) */
+.subjects a[aria-current="page"] { background: var(--pol); }
+.topic { font-weight: 700; font-size: 1.05rem; }
+.srctext { white-space: pre-wrap; font-size: .93rem; line-height: 1.55; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; max-height: 70vh; overflow-y: auto; overflow-wrap: anywhere; }
+details.sub { margin: 8px 0; background: var(--bg); }
+details.sub > summary { font-weight: 400; font-size: .93rem; padding: 7px 12px 7px 30px; }
+details.sub > summary::before { left: 12px; top: 7px; }
+details.sub > .body { padding: 0 12px 10px; }
+details > summary > span:first-child { overflow-wrap: anywhere; }
+.links { display: flex; flex-direction: column; gap: 4px; font-size: .92rem; }
+.plan { background: var(--bg); border-radius: 8px; padding: 8px 12px; margin: 8px 0; }
+.plan p, .plan li { font-size: .95rem; }
+h3.lekgroup { margin-top: 30px; border-bottom: 2px solid var(--line); padding-bottom: 4px; }
+.tbl table { min-width: 0; }
+.tbl td, .tbl th { overflow-wrap: break-word; hyphens: auto; }
+.steps li { margin: 8px 0; }
+.ex { border-left: 4px solid var(--pol); padding: 8px 12px; background: var(--surface); border-radius: 0 8px 8px 0; margin: 10px 0; }
+.ex p { margin: 6px 0; }
+.ai .count { margin-left: 0; }
+/* full papers (data/rok.js) */
+.task .sheet { padding: 8px; }
+.task .sheet a { display: block; }
+.task .sheet + .sheet { border-top: 1px dashed var(--line); }
+.task.intro { border-style: dashed; }
+.task-extra { margin: 0 16px 14px; }
+.task-extra.sub > .body { padding: 0 8px 8px; }
+.task-extra .ai { margin: 8px 0 0; }
+.timer.over { color: var(--bad); }
+.essay-topic .topic { margin-top: 0; }
+.jump a { font-weight: 700; }
+.view .task, .view .part-title { scroll-margin-top: 200px; }
+.exam-bar .prog { margin-left: auto; }
+@media (max-width: 520px) { .task .sheet { padding: 3px; } .task-extra { margin: 0 8px 12px; } }
+@media (max-width: 520px) { .tbl table { font-size: .88rem; } th, td { padding: 6px 6px; } }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">Matura 2027 <small>materiały do nauki</small></a>
+    <nav class="subjects">
+      <a href="../">Start</a>
+      <a href="../matematyka/">Matematyka</a>
+      <a href="./" aria-current="page">Polski</a>
+      <a href="../angielski/">Angielski</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ============================ START ============================ -->
+<!-- ============================ START › JAK SIĘ UCZYĆ ============================ -->
+<section class="view" id="v-start">
+  <h1>Język polski – jak się uczyć</h1>
+  <p class="lead">Poziom podstawowy (pisemny, obowiązkowy) + część ustna. Wszystko, czego potrzebujesz: metoda, oficjalne kryteria CKE, karty lektur, wszystkie tematy i notatki z arkuszy CKE oraz konspekty do 76 pytań jawnych.</p>
+  <p class="muted">Pisemny: <b>wtorek 4 maja 2027, 9:00</b> (240 min). Ustny: w szkole, w jeden z dni 7–29 maja. Zostało: <b id="countdown">…</b></p>
+
+  <h2 id="co">Co tu jest</h2>
+  <p>Dział ma pięć części – tak samo jak <a href="../angielski/">angielski</a>. Menu jest po lewej (na telefonie pod przyciskiem ☰).</p>
+  <ul>
+    <li><b>Start</b> – ta strona, <a href="#egzamin">Jak wygląda egzamin</a> (za co są punkty, ile jest czasu, co jest oceniane) i <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a> (co zabrać, spóźnienie, choroba, dostosowania, wgląd do pracy).</li>
+    <li><b>Zadania wg typów</b> – prawdziwe zadania z arkuszy CKE pogrupowane według typu: <a href="#wypracowanie">14 tematów wypracowań</a>, <a href="#notatki">7 notatek syntetyzujących</a>, <a href="#ustny">76 pytań jawnych na ustny</a> (+ zadania niejawne). Przy każdym ramka „Sprawdź z AI” i pole „zrobione”.</li>
+    <li><b>Stare arkusze</b> – pełne arkusze z kolejnych lat (zegar, rozwiązania, ramki AI) i <a href="#arkusze">lista arkuszy z PDF-ami</a>.</li>
+    <li><b>Porady i triki</b> – <a href="#porady-wypracowanie">jak napisać wypracowanie</a>, <a href="#porady-test">jak rozwiązywać test</a>, <a href="#porady-ustny">jak przygotować ustny</a>, <a href="#bledy">najczęstsze błędy</a>, <a href="#nauka">jak się uczyć i stres</a>.</li>
+    <li><b>Ściągi i zasady</b> – <a href="#lektury">karty lektur</a>, <a href="#epoki">epoki i środki stylistyczne</a>, <a href="#zasady">zasady oceniania w pigułce</a>.</li>
+  </ul>
+  <div class="note"><p><b>Sprawdzanie z AI:</b> przy każdym zadaniu wpisujesz odpowiedź, klikasz „Kopiuj polecenie dla AI” i wklejasz w ChatGPT / Claude / Gemini. Polecenie zawiera zadanie, teksty i <b>oficjalne kryteria CKE</b>. AI też się myli – zwłaszcza w szczegółach lektur – więc gdy coś ci się nie zgadza z kartą lektury, sprawdź w tekście lub zapytaj polonistę.</p></div>
+
+  <h2 id="jak">Od czego zacząć</h2>
+  <ol class="steps">
+    <li><b>Najpierw <a href="#egzamin">Jak wygląda egzamin</a></b> (10 min) – żebyś wiedział, za co są punkty i czego nie wolno (np. mniej niż 300 wyrazów, lektura spoza listy).</li>
+    <li><b>Potem wypracowanie</b> – to 35 z 60 punktów. Naucz się <a href="#porady-wypracowanie">metody</a> i <a href="#zasady/kryteria">kryteriów</a>, a potem pisz <a href="#wypracowanie">tematy z prawdziwych arkuszy</a> (każdy ma ramkę „Sprawdź z AI”).</li>
+    <li><b><a href="#lektury">Karty lektur</a> – od grupy A.</b> Siedem lektur (Lalka, Dziady III, Przedwiośnie, Zbrodnia i kara, Wesele, Dżuma, Rok 1984) wystarcza do każdego tematu wypracowania i pokrywa połowę pytań ustnych. Karty to ściąga do powtórki, nie zamiennik lektury: <b>książki, na których oprzesz wypracowanie, przeczytaj w całości</b> (zacznij od 2–3). Streszczenie wystarczy do powtórki i do testu, ale nie do argumentacji – pomylenie fabuły to 0 pkt za całą pracę (<a href="#bledy/bl-wyp">dlaczego</a>).</li>
+    <li><b><a href="#porady-test">Test</a></b> – <a href="#notatki">notatka syntetyzująca</a> (4 pkt, co roku, najsłabiej robione zadanie) + <a href="#epoki">epoki, środki stylistyczne, Kochanowski</a>.</li>
+    <li><b><a href="#ustny">Ustny</a></b> – od grudnia 3–4 zadania jawne tygodniowo razem z lekturami, tak żeby do końca kwietnia mieć konspekt do wszystkich 76 (<a href="#porady-ustny">jak się przygotować</a>).</li>
+    <li><b><a href="#arkusze">Stare arkusze</a></b> – pełne próbne matury na czas według kalendarza niżej.</li>
+    <li><b><a href="#nauka">Jak się uczyć i stres</a></b> i <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a> – raz teraz, drugi raz w kwietniu.</li>
+  </ol>
+  <h3 id="minmax">Minimum i maksimum</h3>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th>Minimum – żeby zdać (18/60 pisemny, 9/30 ustny)</th><th>Maksimum – 85–100%</th></tr></thead>
+    <tbody>
+      <tr><td>Lektury</td><td>2 lektury-klucze przeczytane w całości + karty; fabuła pozostałych ze streszczeń pod test</td><td>4 lektury-klucze perfekcyjnie, fabuła wszystkich obowiązkowych, epoki i środki w fiszkach</td></tr>
+      <tr><td>Wypracowanie</td><td>bezpieczne: lektura z listy, ≥ 300 wyrazów, teza, 2 argumenty, 2 konteksty, zero błędów kardynalnych – tylko to, co pewne</td><td>400–500 wyrazów, kilka argumentów z jednej lektury + powiązany kontekst, zakończenie z uogólnieniem, ≤ 1 błąd ortograficzny</td></tr>
+      <tr><td>Test</td><td>zamknięte i krótkie otwarte bez pustych pól, notatka choćby z jednym trafnym zestawieniem</td><td>pełne zdania z rozstrzygnięciem i uzasadnieniem, terminy nazwane, notatka 4/4</td></tr>
+      <tr><td>Ustny</td><td>konspekty do zadań z lektur A (39 z 76), zawsze z kontekstem</td><td>konspekt do każdego z 76, trening zadania 2. i rozmowy, pełna kompozycja</td></tr>
+    </tbody>
+  </table></div>
+  <p class="src">[CKE – progi i zasady oceniania; egzaminator/nauczyciel – I. Kasperek; CKE – sprawozdanie 2026, wnioski pkt 4]</p>
+  <h2 id="plan">Plan grudzień → maj</h2>
+  <p>Założenie: ok. <b>4–5 godzin tygodniowo</b> na polski (w kwietniu więcej).</p>
+  <details><summary><span>Grudzień 2026 – start i fundament</span></summary><div class="body"><ul>
+    <li>Tydzień 1: pełny arkusz <b>maj 2023</b> na czas (diagnoza). Przeczytaj w tym dziale <a href="#egzamin">Jak wygląda egzamin</a> i <a href="#zasady/kryteria">kryteria wypracowania</a>.</li>
+    <li>Tygodnie 2–4: <a href="#lektury/lalka">Lalka</a> i <a href="#lektury/dzuma">Dżuma</a> – przeczytaj całe (to twoje główne lektury do wypracowania), kartę traktuj jako powtórkę.</li>
+    <li>Pierwsze wypracowanie bez limitu czasu: <a href="#wypracowanie/w-2024-05-1">„Bunt i jego konsekwencje dla człowieka”</a>.</li>
+    <li>Ustny: pierwsze konspekty z przeczytanych lektur – Lalka 30–35, Dżuma 62–65 (<b>10 zadań</b>, ok. 3 tygodniowo).</li>
+    <li>Załóż <a href="#bledy/bl-orto">listę własnych błędów ortograficznych</a> i fiszki (<a href="#nauka/nk-przedmiot">jak</a>).</li>
+    <li><b>17 grudnia, 9:00</b> – CKE publikuje nowy arkusz próbny z polskiego: rozwiąż go na czas (240 min), jeśli szkoła go nie organizuje.</li>
+  </ul></div></details>
+  <details><summary><span>Styczeń 2027 – lektury A + wypracowanie</span></summary><div class="body"><ul>
+    <li><a href="#lektury/rok-1984">Rok 1984</a>, <a href="#lektury/dziady-3">Dziady cz. III</a>, <a href="#lektury/biblia">Biblia</a> i <a href="#lektury/mitologia">Mitologia</a> (bank kontekstów).</li>
+    <li>1 wypracowanie na tydzień (tematy w <a href="#wypracowanie">Wypracowaniach</a>), jedno w 75 minut.</li>
+    <li>Ustny: Rok 1984 66–69, Biblia 1–3, Mitologia 4–6, Dziady 21–25 (<b>15 zadań</b>, ok. 4 tygodniowo).</li>
+    <li>Jeśli masz dysleksję, bardzo nieczytelne pismo albo inną udokumentowaną trudność – <b>teraz</b> zapytaj w szkole o <a href="#dzien-egzaminu/dz-dostosowania">dostosowanie warunków</a> (dokumenty oddaje się z deklaracją do 7 lutego).</li>
+    <li>Połowa stycznia: próbny <b>grudzień 2023</b>.</li>
+  </ul></div></details>
+  <details><summary><span>Luty 2027 – lektury A + test historycznoliteracki</span></summary><div class="body"><ul>
+    <li><a href="#lektury/wesele">Wesele</a>, <a href="#lektury/przedwiosnie">Przedwiośnie</a>, <a href="#lektury/zbrodnia-i-kara">Zbrodnia i kara</a>.</li>
+    <li>Test: <a href="#epoki/kochanowski-test">Kochanowski i wiersze z informatora</a>, <a href="#epoki">epoki</a>, <a href="#epoki/srodki">środki stylistyczne</a>.</li>
+    <li>Ustny: Dziady 26–29, Wesele 42–46, Przedwiośnie 48–53 (<b>15 zadań</b>, ok. 4 tygodniowo).</li>
+    <li>Do 7 (8) lutego – ostateczna deklaracja maturalna (razem z dokumentami do dostosowań). Do 10 lutego szkoła informuje o przyznanych dostosowaniach, do 15 lutego potwierdzasz, czy z nich korzystasz. Połowa lutego: próbny <b>maj 2024</b>.</li>
+  </ul></div></details>
+  <details><summary><span>Marzec 2027 – lektury B + część 1 testu</span></summary><div class="body"><ul>
+    <li>Antygona, Makbet, Tango, Zdążyć przed Panem Bogiem, Inny świat, Ferdydurke, Skąpiec (<a href="#lektury/tier-b">grupa B</a>).</li>
+    <li>Notatki syntetyzujące z arkuszy (<a href="#notatki">lista</a>) – cel: zawsze stanowisko obu autorów + zestawienie, 60–90 wyrazów.</li>
+    <li>Ustny: Zbrodnia i kara 37–41 + grupa B: Antygona 8–9, Makbet 13–15, Skąpiec 16–17, Ferdydurke 54–55, Inny świat 57–58, Krall 59–61, Tango 70–72 (<b>22 zadania</b>, ok. 5 tygodniowo – konspekty grupy B są krótsze).</li>
+    <li>Początek marca: próbny <b>grudzień 2024</b>; koniec marca: <b>marzec 2026</b>. Zapytaj wychowawcę o dzień egzaminu ustnego.</li>
+  </ul></div></details>
+  <details><summary><span>Kwiecień 2027 – lektury C, ustny na głos, generalne próby</span></summary><div class="body"><ul>
+    <li><a href="#lektury/tier-c">Lektury C</a> – ostatnie <b>14 zadań jawnych</b> (Iliada 7, średniowiecze 10–12, Krasicki 18, Mickiewicz 19–20, Potop 36, Chłopi 47, Borowski 56, 73–76). <b>Do 30 kwietnia masz konspekt do wszystkich 76.</b></li>
+    <li>Ustny 3× w tygodniu: losujesz pytanie jawne + zadanie 2., 15 min przygotowania, 10 min mówienia z minutnikiem (najlepiej przed kimś, kto zada 2 pytania).</li>
+    <li>Próbne: <b>maj 2025</b> (połowa kwietnia), <b>maj 2026</b> (pn 26 kwietnia – generalna próba).</li>
+    <li>Ostatni tydzień kwietnia: tylko powtórka kart lektur A i szablonów wstępu/zakończenia. Ostatni duży trening – generalna próba 26 kwietnia.</li>
+  </ul></div></details>
+  <details><summary><span>Maj 2027</span></summary><div class="body"><ul>
+    <li>1–3 maja (majówka): <b>odpoczynek</b> i zmiana otoczenia, sen; najwyżej krótkie przejrzenie kart A1–A7. <a href="#nauka/nk-ostatnie">Ostatnie dni i dzień egzaminu</a>.</li>
+    <li>4 maja: pisemny. Potem codziennie 2–3 pytania jawne na głos aż do dnia ustnego.</li>
+    <li><b>Plan awaryjny</b>, jeśli z ustnym zostałeś w tyle: w ostatnich tygodniach przed ustnym 10 zadań jawnych + 2 niejawne dziennie – najpierw odpowiedź hasłami na kartce, potem na głos. <span class="src">[uczniowie – r/PolskaNaLuzie, osoba ze 100% z ustnego]</span></li>
+  </ul></div></details>
+  <p class="small muted">Plan na podstawie naszego planu przygotowań (PLAN.md) i harmonogramu CKE na 2027 r. Ustny: 10 + 15 + 15 + 22 + 14 = 76 zadań jawnych do końca kwietnia. Wypracowanie: od stycznia <b>1 w tygodniu</b>. Jak się uczyć, żeby zostało: <a href="#nauka">Jak się uczyć i stres</a>.</p>
+
+  <h3 id="tydzien">Typowy tydzień (luty–marzec)</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Dzień</th><th>Co (ok. 45–60 min)</th></tr></thead>
+    <tbody>
+      <tr><td>pon.</td><td>Karta lektury: przeczytaj, zakryj, wypisz z pamięci 5 motywów ze scenami.</td></tr>
+      <tr><td>wt.</td><td>Konspekt wypracowania (15 min) + wstęp i jeden akapit argumentacyjny.</td></tr>
+      <tr><td>śr.</td><td>Test: notatka syntetyzująca albo 1 część 2. z arkusza.</td></tr>
+      <tr><td>czw.</td><td>2 pytania jawne na głos (nagraj się telefonem).</td></tr>
+      <tr><td>weekend</td><td>Całe wypracowanie ręcznie na czas (ok. 90 min) → sprawdź z AI, popraw najsłabszy akapit.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="probne">Kalendarz próbnych matur</h2>
+  <p>Pełny egzamin = arkusz 1 + arkusz 2 razem w <b>240 min</b>, na papierze, ręcznie, rano. Potem ocena według zasad CKE (zob. <a href="#arkusze/samoocena">jak się samemu ocenić</a>).</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Kiedy</th><th>Arkusz</th><th>Po co</th></tr></thead>
+    <tbody>
+      <tr><td>do 6 grudnia</td><td><a href="#rok-2023">maj 2023</a></td><td>diagnoza startowa (najwyższa średnia krajowa: 66%)</td></tr>
+      <tr><td><b>17 grudnia</b></td><td>nowy arkusz próbny CKE (publikacja 9:00; zasady oceniania 18.12, 10:00)</td><td>najświeższy materiał CKE; test kolejności – <a href="#egzamin/kolejnosc">wariant A</a></td></tr>
+      <tr><td>poł. stycznia</td><td><a href="#rok-2023-12">grudzień 2023</a></td><td>pierwszy pełny egzamin po lekturach A; <a href="#egzamin/kolejnosc">wariant B</a> kolejności</td></tr>
+      <tr><td>poł. lutego</td><td><a href="#rok-2024">maj 2024</a></td><td>po romantyzmie i pozytywizmie</td></tr>
+      <tr><td>pocz. marca</td><td><a href="#rok-2024-12">grudzień 2024</a></td><td>pierwszy z listą lektur wg podstawy 2024</td></tr>
+      <tr><td>koniec marca</td><td><a href="#rok-2026-03">marzec 2026</a></td><td>najnowszy arkusz poza majowymi</td></tr>
+      <tr><td>poł. kwietnia</td><td><a href="#rok-2025">maj 2025</a></td><td>warunki jak na maturze</td></tr>
+      <tr><td>pn 26 kwietnia</td><td><a href="#rok-2026">maj 2026</a></td><td>generalna próba (potem wt matematyka, czw–pt angielski)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Źródło dat: komunikat dyrektora CKE o harmonogramie egzaminów w 2027 r.; informacja dyrektora CKE z 30.09.2026 o arkuszach próbnych (polski PP: 17.12.2026, 9:00).</p>
+  <h2 id="postep">Twój postęp</h2>
+  <div class="kpi">
+    <div class="card"><b data-progress="pol:lektury:"></b><span class="small muted">lektur opanowanych</span></div>
+    <div class="card"><b data-progress="pol:wyp:"></b><span class="small muted">wypracowań</span></div>
+    <div class="card"><b data-progress="pol:notatka:"></b><span class="small muted">notatek</span></div>
+    <div class="card"><b data-progress="pol:ustny:"></b><span class="small muted">pytań jawnych</span></div>
+    <div class="card"><b data-progress="pol:arkusz:"></b><span class="small muted">próbnych matur</span></div>
+  </div>
+  <p class="small muted">Postęp zapisuje się tylko w tej przeglądarce (na tym telefonie / komputerze).</p>
+</section>
+
+<!-- ============================ START › JAK WYGLĄDA EGZAMIN ============================ -->
+<section class="view" id="v-egzamin" hidden>
+  <h1>Jak wygląda egzamin</h1>
+  <p class="lead">Część pisemna (60 pkt, 240 min) i ustna (30 pkt): układ arkuszy, punkty, próg zdania, co jest oceniane i wyniki z lat 2023–2026.</p>
+
+  <h2 id="pisemny">Część pisemna – 4 maja 2027, 9:00</h2>
+  <p>Dwa arkusze rozdawane razem, <b>240 minut łącznie</b> – sam decydujesz o kolejności i podziale czasu. Razem <b>60 punktów</b>, zdajesz od <b>30% (18 pkt)</b>.</p>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th>Co</th><th class="num">Pkt</th></tr></thead>
+    <tbody>
+      <tr><td>Arkusz 1, część 1</td><td><b>Język polski w użyciu</b>: 2 teksty popularnonaukowe/publicystyczne na wspólny temat (ok. 1000 wyrazów), 5–7 zadań, w tym <b>notatka syntetyzująca</b> (4 pkt)</td><td class="num">10</td></tr>
+      <tr><td>Arkusz 1, część 2</td><td><b>Test historycznoliteracki</b>: fragmenty lektur, wiersze, teksty krytyczne, plakaty/obrazy (do 1500 wyrazów), 6–15 zadań; max 7 pkt za epoki antyk–pozytywizm i 8 pkt za Młodą Polskę–współczesność</td><td class="num">15</td></tr>
+      <tr><td>Arkusz 2</td><td><b>Wypracowanie</b>: 1 z 2 tematów, min. 300 wyrazów</td><td class="num">35</td></tr>
+    </tbody>
+  </table></div>
+  <p>W teście co najmniej 50% (cz. 1) i 70% (cz. 2) punktów to zadania otwarte – trzeba pisać, zgadywanie niewiele da.</p>
+  <h3 id="czas">Podział czasu</h3>
+  <ul>
+    <li><b>Na początku 10 min:</b> wybierz temat wypracowania i zapisz w brudnopisie konspekt – będzie „dojrzewał” podczas testu.</li>
+    <li><b>Test ok. 90–100 min:</b> część 1 ok. 40 min (w tym notatka ok. 15 min), część 2 ok. 50 min.</li>
+    <li><b>Wypracowanie ok. 110–120 min:</b> pisanie 90–100 min + 10–15 min na korektę i policzenie wyrazów.</li>
+  </ul>
+  <p class="small muted">CKE nie narzuca podziału – to nasza propozycja; sprawdź ją na próbnych arkuszach.</p>
+  <h3 id="kolejnosc">Kolejność: dwie szkoły egzaminatorek</h3>
+  <p>Egzaminatorki się tu różnią – i obie są równie wiarygodne:</p>
+  <ul class="tips">
+    <li><b>Wariant A – wypracowanie najpierw:</b> „pierwsze rób to, co jest dla ciebie najdłuższe do zrobienia”. <span class="src">[egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li><b>Wariant B – najpierw cały arkusz 1, potem wypracowanie:</b> „warto zrobić wszystkie zadania… i dopiero wtedy przejść do wypracowania”; „nie polecam… skakania pomiędzy arkuszami”. <span class="src">[egzaminator/nauczyciel – W. Trześniowska-Wołowiec]</span></li>
+    <li>Nasza propozycja wyżej (10 min na temat i konspekt, potem test, potem wypracowanie) to wariant B z jednym krótkim skokiem na początku.</li>
+  </ul>
+  <div class="note"><p><b>Jak wybrać:</b> próbny arkusz CKE 17 grudnia napisz wariantem A, kolejną próbną (grudzień 2023, w styczniu) – wariantem B. Porównaj punkty za wypracowanie i to, jak się czułeś w 3. godzinie, i zostań przy lepszym. Wspólne dla obu: na egzaminie <b>nie skacz w kółko</b> między arkuszami i daj wypracowaniu najwięcej świeżej głowy. <span class="src">[zdrowy rozsądek, na podstawie obu egzaminatorek]</span></p></div>
+  <h3 id="taktyka">Taktyka na sali</h3>
+  <ul class="tips">
+    <li><b>Utknąłeś w teście?</b> Zaznacz zadanie w brudnopisie, przejdź do następnego i wróć na końcu – nie trać ciągłości pracy. <span class="src">[egzaminator/nauczyciel – W. Trześniowska-Wołowiec]</span></li>
+    <li><b>Żadnego zadania otwartego nie zostawiaj pustego</b> – nawet częściowa odpowiedź może dać punkt, a za złą nie ma minusów. <span class="src">[zdrowy rozsądek]</span></li>
+    <li><b>Polecenie czytaj do końca</b> i po odpowiedzi odhacz każdą jego część. <span class="src">[egzaminator/nauczyciel – I. Kasperek; CKE – sprawozdanie 2026, wnioski pkt 2]</span></li>
+    <li><b>Na 10 minut przed końcem przewodniczący poda pozostały czas.</b> Wtedy wypracowanie ma być już przepisane z brudnopisu (brudnopis nie jest oceniany) – ostatnie minuty to korekta i liczenie wyrazów. <span class="src">[CKE – Informacja o EM 2027, pkt 16.3.48; instrukcja w arkuszu]</span></li>
+    <li><b>Nie wychodź wcześniej.</b> Zostały czas przeznacz na przeczytanie całego wypracowania (imiona, cudzysłowy, przecinki), policzenie wyrazów i drugi rzut oka na test. <span class="src">[zdrowy rozsądek; egzaminator/nauczyciel – I. Kasperek: „przeczytaj to, co napisałeś”]</span></li>
+  </ul>
+  <p class="small">Procedury na sali (spóźnienie, kompletność arkusza, choroba): <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a>.</p>
+
+  <h2 id="ocena">Na sali i jak oceniają</h2>
+  <p>Procedury krok po kroku (spóźnienie, kompletność arkusza, komunikat 10 min przed końcem, choroba, wgląd do pracy): <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a>. Co zabrać, jak pisać (czarny długopis, bez korektora, czytelnie) i pisownia w latach 2026–2030: <a href="#zasady/zabrac">Zasady → Zapis odpowiedzi i pisownia</a>. Błędy, które zerują pracę: <a href="#zasady/pulapki">Automatyczne straty</a>.</p>
+  <ul>
+    <li><b>Test</b> – według klucza (zasady oceniania), w którym są przykłady odpowiedzi akceptowanych i nieakceptowanych. Odpowiedź merytorycznie poprawna, a nieprzewidziana w kluczu, też dostaje punkty.</li>
+    <li><b>Notatka</b> – 3 pkt za treść (stanowisko każdego autora, zestawienie, spójność, 60–90 wyrazów) + 1 pkt za poprawność (max 2 błędy). <a href="#porady-test/notatka">Szczegóły</a>.</li>
+    <li><b>Wypracowanie</b> – 4 kryteria: warunki formalne (1), kompetencje literackie i kulturowe (16), kompozycja (7), język (11). <a href="#zasady/kryteria">Szczegóły</a>.</li>
+  </ul>
+
+  <h2 id="ustny-skrot">Część ustna – maj 2027, w szkole</h2>
+  <p>Dni egzaminu ustnego ustala szkoła spośród: <b>7–8, 10–13, 17–22, 24–26, 28 i 29 maja</b>. Zapytaj wychowawcę w marcu.</p>
+  <ul>
+    <li>Losujesz zestaw: <b>zadanie 1. jawne</b> (z listy 76 zadań CKE – lektura + kontekst) i <b>zadanie 2. niejawne</b> (tekst literacki, nieliteracki albo obraz + drugi tekst kultury lub własne doświadczenia).</li>
+    <li><b>15 min</b> przygotowania (notatki na kartce ze szkoły) → <b>do 10 min</b> monologu (oba zadania, dowolna kolejność) → <b>do 5 min</b> rozmowy z komisją (1–3 pytania, co najmniej jedno o twoje zdanie; nie pytają o drobne szczegóły fabuły).</li>
+    <li><b>30 pkt, zdajesz od 9 pkt (30%).</b> Wynik ustnego nie liczy się w rekrutacji, ale trzeba go zdać, żeby mieć maturę. W 2026 r. ustny zdało 99,1% osób.</li>
+  </ul>
+  <p>Szczegóły: <a href="#porady-ustny">Jak przygotować ustny</a> · <a href="#zasady/kryteria-ustny">kryteria</a> · <a href="#ustny">76 pytań jawnych</a>.</p>
+
+  <h2 id="wyniki">Wyniki w kraju 2023–2026</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Rok</th><th class="num">Zdających</th><th class="num">Średnia</th><th class="num">Zdało (maj)</th></tr></thead>
+    <tbody>
+      <tr><td>2023</td><td class="num">151 727</td><td class="num">66%</td><td class="num">98%</td></tr>
+      <tr><td>2024</td><td class="num">248 060</td><td class="num">61%</td><td class="num">95%</td></tr>
+      <tr><td>2025</td><td class="num">258 433</td><td class="num">59%</td><td class="num">94%</td></tr>
+      <tr><td>2026</td><td class="num">324 468</td><td class="num">59%</td><td class="num">94%</td></tr>
+    </tbody>
+  </table></div>
+  <p>Gdzie tracono punkty w wypracowaniu (poziom wykonania, % maks. punktów):</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Kryterium</th><th class="num">2023</th><th class="num">2024</th><th class="num">2025</th><th class="num">2026</th></tr></thead>
+    <tbody>
+      <tr><td>Warunki formalne (1)</td><td class="num">99</td><td class="num">99</td><td class="num">98</td><td class="num">98</td></tr>
+      <tr><td><b>Kompetencje literackie i kulturowe (16)</b></td><td class="num">66</td><td class="num">64</td><td class="num">56</td><td class="num"><b>52</b></td></tr>
+      <tr><td>Struktura (3)</td><td class="num">77</td><td class="num">68</td><td class="num">75</td><td class="num">76</td></tr>
+      <tr><td>Spójność (3)</td><td class="num">81</td><td class="num">74</td><td class="num">79</td><td class="num">77</td></tr>
+      <tr><td>Styl (1)</td><td class="num">97</td><td class="num">96</td><td class="num">95</td><td class="num">95</td></tr>
+      <tr><td><b>Zakres i poprawność języka (7)</b></td><td class="num">44</td><td class="num">42</td><td class="num">45</td><td class="num"><b>45</b></td></tr>
+      <tr><td>Ortografia (2)</td><td class="num">62</td><td class="num">53</td><td class="num">47</td><td class="num">52</td></tr>
+      <tr><td>Interpunkcja (2)</td><td class="num">63</td><td class="num">54</td><td class="num">54</td><td class="num">47</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Wniosek:</b> warunki formalne spełnia prawie każdy, a punkty uciekają na argumentacji i kontekstach (KLiK) oraz na języku. <b>Notatka syntetyzująca</b> była najsłabiej rozwiązywanym zadaniem testu: 39% / 42% / 46% / 47% (2023–2026) – a jest co roku za 4 pkt.</p>
+  <p class="small muted">Źródło: sprawozdania CKE z egzaminu maturalnego z języka polskiego 2023–2026 (tabele 4–5); informacja CKE o wynikach 2026 (zdawalność ustnego 99,1%, pisemnego PP 95,3% po wszystkich terminach).</p>
+</section>
+
+<!-- ============================ START › DZIEŃ EGZAMINU I PROCEDURY ============================ -->
+<section class="view" id="v-dzien-egzaminu" hidden>
+  <h1>Dzień egzaminu i procedury</h1>
+  <p class="lead">Terminy, co zabrać, co dzieje się na sali krok po kroku, co zrobić w razie choroby, jak dostać dostosowanie warunków i co możesz zrobić po wynikach. Każda zasada ma źródło w dokumentach CKE na rok 2027.</p>
+  <p class="see">Zobacz też: <a href="#egzamin">Jak wygląda egzamin</a> · <a href="#egzamin/taktyka">Taktyka na sali</a> · <a href="#zasady/zabrac">Zapis odpowiedzi i pisownia</a> · <a href="#nauka/nk-ostatnie">Ostatnie dni przed egzaminem</a></p>
+  <p class="small muted">Skróty w nawiasach: <b>Informacja</b> = <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820%20EM%202027%20Informacja%20fin%20p3_261009.pdf" target="_blank" rel="noopener">Informacja o sposobie organizacji i przeprowadzania egzaminu maturalnego w roku szkolnym 2026/2027</a> (CKE, 20.08.2026, aktualizacja 5.10.2026), numer = sekcja.punkt; <b>Przybory</b>, <b>Harmonogram</b>, <b>Dostosowania</b> = komunikaty dyrektora CKE z 20.08.2026 (linki na dole).</p>
+
+  <h2 id="dz-terminy">Terminy 2026/2027</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Kiedy</th><th>Co</th><th>Źródło</th></tr></thead>
+    <tbody>
+      <tr><td><b>do 7 lutego 2027</b> (można też 8.02, bo 7.02 to niedziela)</td><td>Ostateczna deklaracja: przedmioty i poziomy. Potem zmian już nie ma. Razem z nią – jeśli szkoła ich nie ma – oddajesz dokumenty do dostosowań (opinia poradni, zaświadczenie lekarskie).</td><td class="small">Informacja 7.1.3–7.1.5</td></tr>
+      <tr><td><b>do 10 lutego 2027</b></td><td>Szkoła informuje cię na piśmie, jakie dostosowania warunków ci przyznano.</td><td class="small">Informacja 8.1.22; Dostosowania pkt 19</td></tr>
+      <tr><td>do 15 lutego 2027</td><td>Oświadczasz, czy z tych dostosowań korzystasz.</td><td class="small">Informacja 8.1.23; Dostosowania pkt 20</td></tr>
+      <tr><td><b>wt 4 maja 2027, 9:00</b></td><td>Pisemny polski PP – 240 min.</td><td class="small">Harmonogram</td></tr>
+      <tr><td>7–8, 10–13, 17–22, 24–26, 28–29 maja</td><td>Ustny polski – dzień i godzinę ustala szkoła.</td><td class="small">Harmonogram</td></tr>
+      <tr><td>wt 1 czerwca 2027, 9:00; ustne 7–9 czerwca</td><td>Termin dodatkowy (tylko za zgodą dyrektora OKE – zob. <a href="#dzien-egzaminu/dz-choroba">choroba</a>).</td><td class="small">Harmonogram; Informacja 13.3.6–7</td></tr>
+      <tr><td><b>9 lipca 2027</b></td><td>Wyniki, świadectwa (wyniki także w ZIU – ziu.gov.pl).</td><td class="small">Harmonogram; Informacja 32.1</td></tr>
+      <tr><td>do 16 lipca 2027</td><td>Oświadczenie o przystąpieniu do poprawki (7 dni od wyników).</td><td class="small">Informacja 13.4.2</td></tr>
+      <tr><td>23 sierpnia (pisemny), 24 sierpnia (ustny)</td><td>Poprawka; wyniki 10 września.</td><td class="small">Harmonogram</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="dz-zabrac">Co zabrać (i czego nie)</h2>
+  <ul class="tips">
+    <li><b>Dokument ze zdjęciem</b> (legitymacja, dowód osobisty). Na salę wchodzisz pojedynczo, okazujesz go i losujesz numer stolika. Możesz pokazać mDowód w mObywatelu, ale telefon potem i tak musi zostać poza salą. <span class="src">[CKE – Informacja 16.2.4 i „Ważne!” pod nim]</span></li>
+    <li><b>2–3 długopisy lub pióra z czarnym tuszem.</b> Długopisy zmazywalne/ścieralne są zakazane; korektora nie używasz – błędy wyraźnie przekreślasz. <span class="src">[CKE – Przybory, Formuła 2023 pkt 1 i przypis 6; instrukcja w arkuszu]</span></li>
+    <li><b>Na polskim nie ma żadnych słowników</b> – ani na pisemnym, ani na ustnym. W Formule 2023 słownik języka polskiego i słownik wyrazów obcych dostają tylko osoby niesłyszące (dostosowanie). <span class="src">[CKE – Informacja 14.1.1 lit. b (pisemny) i 20.5.5 (ustny); Przybory, Formuła 2023 pkt 2–3]</span></li>
+    <li><b>Butelka wody</b> – może stać na podłodze przy nodze stolika. <span class="src">[CKE – Informacja 16.2.3]</span></li>
+    <li><b>Leki i sprzęt medyczny</b> – możesz z nich korzystać, jeśli zgłosisz to dyrektorowi szkoły (przewodniczącemu zespołu egzaminacyjnego) <b>przed</b> egzaminem. <span class="src">[CKE – Informacja 16.2.11; Przybory pkt 4]</span></li>
+    <li><b>Telefon, smartwatch, słuchawki i każde urządzenie z łącznością zostają poza salą.</b> Wniesienie albo użycie niedozwolonych urządzeń lub materiałów to podstawa do unieważnienia egzaminu. <span class="src">[CKE – Informacja 16.2.1, 16.3.1, 16.3.31 ppkt 5]</span></li>
+    <li>Przyjdź z zapasem (np. ok. 30 min przed godziną wejścia podaną przez szkołę) i jedź znaną drogą. <span class="src">[zdrowy rozsądek; egzaminator/nauczyciel – I. Kasperek]</span></li>
+  </ul>
+
+  <h2 id="dz-sala">Na sali krok po kroku</h2>
+  <ol class="steps">
+    <li><b>Spóźnienie.</b> Po rozdaniu arkuszy spóźnieni nie są wpuszczani. Wyjątkowo przewodniczący zespołu nadzorującego może wpuścić spóźnionego – najpóźniej do chwili zapisania na tablicy godziny rozpoczęcia i zakończenia – ale taka osoba kończy o tej samej godzinie co wszyscy. <span class="src">[CKE – Informacja 16.3.33]</span></li>
+    <li><b>Sprawdź, czy masz właściwe arkusze</b> – na polskim dwa zeszyty: 1 (testy) i 2 (wypracowanie), Formuła 2023, poziom podstawowy, symbol arkusza zgodny z naklejką. Banderole rozrywasz dopiero na polecenie. <span class="src">[CKE – Informacja 16.3.14, 16.3.16; strona tytułowa arkusza]</span></li>
+    <li><b>Sprawdź naklejki z numerem PESEL</b>, a po rozerwaniu banderol – <b>czy arkusz jest kompletny</b>: liczba stron podana w instrukcji, wszystkie strony i zadania po kolei. Brak strony albo wadliwy druk zgłoś od razu – dostaniesz arkusz rezerwowy. <span class="src">[CKE – Informacja 16.3.9, 16.3.20–21; instrukcja w arkuszu, pkt 1]</span></li>
+    <li><b>Zakoduj arkusz:</b> PESEL i naklejka na stronie tytułowej i na karcie odpowiedzi. Nie podpisujesz się imieniem i nazwiskiem. <span class="src">[CKE – Informacja 16.3.24–25]</span></li>
+    <li>Zespół nadzorujący odpowiada tylko na pytania o kodowanie i instrukcję – zadań nie wyjaśnia. <span class="src">[CKE – Informacja 16.2.9]</span></li>
+    <li><b>Odpowiedzi do testu piszesz w arkuszu, przy zadaniach</b>; wypracowanie – w miejscu na nie przeznaczonym, z numerem wybranego tematu. <b>Brudnopis nie jest oceniany.</b> <span class="src">[instrukcja w arkuszach 1 i 2]</span></li>
+    <li>Wyjść z sali można tylko w uzasadnionym przypadku – po podniesieniu ręki i za zgodą; arkusz zostaje zamknięty na stoliku, czas nieobecności jest notowany. <span class="src">[CKE – Informacja 16.2.13]</span></li>
+    <li><b>Na 10 minut przed końcem przewodniczący poda, ile czasu zostało.</b> Do tego momentu wypracowanie ma być przepisane z brudnopisu; ostatnie minuty to korekta i liczenie wyrazów. <span class="src">[CKE – Informacja 16.3.48]</span></li>
+    <li>Jeśli skończysz wcześniej: podnieś rękę, zamknij arkusz, połóż go na brzegu stolika. Na polskim lepiej wykorzystać cały czas. <span class="src">[CKE – Informacja 16.3.46; zdrowy rozsądek]</span></li>
+  </ol>
+  <p class="small">Kolejność pracy, puste odpowiedzi, utknięcie w teście: <a href="#egzamin/taktyka">Jak wygląda egzamin → Taktyka na sali</a>.</p>
+
+  <h2 id="dz-ustny">Ustny – dzień egzaminu</h2>
+  <ul class="tips">
+    <li>Wchodzisz z dokumentem ze zdjęciem i losujesz numer zestawu. Masz <b>15 minut</b> przygotowania – notatki tylko na kartce od szkoły (po egzaminie ją oddajesz). W tej samej sali może w tym czasie odpowiadać ktoś inny. <span class="src">[CKE – Informacja 20.5.2, 20.5.5, 20.6.2]</span></li>
+    <li>Bez słowników i innych pomocy; komisja nie wyjaśnia zadań. <span class="src">[CKE – Informacja 20.5.5; informator, część ustna]</span></li>
+    <li>Wynik części ustnej poznajesz w dniu egzaminu. <span class="src">[CKE – Informacja 32.1, tabela, pkt 12]</span></li>
+    <li>Jeśli w dniu wyznaczonym przez szkołę nie możesz, inny termin w ramach harmonogramu CKE możesz uzgodnić z dyrektorem szkoły. <span class="src">[CKE – Informacja 13.3.5]</span></li>
+  </ul>
+
+  <h2 id="dz-choroba">Choroba albo wypadek</h2>
+  <ul class="tips">
+    <li>Jeśli choroba albo zdarzenie losowe nie pozwala ci przystąpić do egzaminu, możesz zdawać w <b>terminie dodatkowym</b> (pisemny polski 1 czerwca 2027, ustne 7–9 czerwca). Zgodę daje dyrektor OKE na <b>udokumentowany wniosek</b> (formularz – załącznik 6 do Informacji, np. z zaświadczeniem lekarskim). <span class="src">[CKE – Informacja 13.3.1, 13.3.6–7; Harmonogram]</span></li>
+    <li><b>Wniosek składasz (a jeśli jesteś niepełnoletni – rodzice) do dyrektora swojej szkoły nie później niż w dniu, w którym odbywa się egzamin z tego przedmiotu.</b> Najlepiej od razu rano zadzwoń do szkoły. Dyrektor OKE rozpatruje wniosek w ciągu 2 dni; jego decyzja jest ostateczna. <span class="src">[CKE – Informacja 13.3.2–3]</span></li>
+    <li>Jeśli źle się poczujesz w trakcie i przerwiesz egzamin, dyrektor OKE zdecyduje (w porozumieniu z tobą), czy praca idzie do oceny, czy dostajesz termin dodatkowy – ale wniosek trzeba złożyć <b>w dniu egzaminu</b>. Samo przerwanie nie daje automatycznie prawa do terminu dodatkowego, a jeśli wrócisz do pisania, czasu się nie przedłuża. <span class="src">[CKE – Informacja 24.2.1, 24.2.3]</span></li>
+    <li>Poprawka w sierpniu to co innego: jest dla osób, które przystąpiły do wszystkich egzaminów obowiązkowych i do jednego przedmiotu rozszerzonego, a nie zdały tylko jednego obowiązkowego. <span class="src">[CKE – Informacja 13.4.1]</span></li>
+  </ul>
+
+  <h2 id="dz-dostosowania">Dostosowania warunków – termin 10 lutego 2027</h2>
+  <ul class="tips">
+    <li>Dostosowanie to np. dłuższy czas, pisanie na komputerze, oddzielna sala, zasady oceniania dla osób ze specyficznymi trudnościami w uczeniu się (np. dysleksją), przerwy na lek. <span class="src">[CKE – Informacja 8.1 („Ważne!”); Dostosowania, część A pkt 2]</span></li>
+    <li>Podstawą jest dokument: orzeczenie, zaświadczenie lekarskie, <b>opinia poradni psychologiczno-pedagogicznej o specyficznych trudnościach w uczeniu się</b> albo opinia rady pedagogicznej (np. przy trudnościach adaptacyjnych, zaburzeniach komunikacji językowej, sytuacji kryzysowej). Sama opinia o objęciu pomocą psychologiczno-pedagogiczną (np. tylko z powodu ADHD) nie wystarcza. <span class="src">[CKE – Informacja 8.1.7 i „Ważne!” pod nim]</span></li>
+    <li><b>Dokumenty oddajesz razem z deklaracją – do 7 (8) lutego.</b> Rada pedagogiczna wybiera sposób dostosowania, szkoła <b>do 10 lutego</b> informuje cię na piśmie, a ty <b>do 15 lutego</b> oświadczasz, czy korzystasz. Opinię poradni może dostać też uczeń szkoły średniej (wniosek przez dyrektora szkoły) – ale to trwa, więc nie zwlekaj. <span class="src">[CKE – Informacja 7.1.5, 8.1.8 (przypis 24), 8.1.22–23; Dostosowania pkt 19–20]</span></li>
+    <li>CKE w sprawozdaniu za 2026 r. prosi szkoły, by „trafnie diagnozować sytuacje”, w których uczeń powinien korzystać z dostosowań (np. pisać na komputerze). Jeśli masz bardzo nieczytelne pismo, dysleksję, trudności z mówieniem albo inną udokumentowaną trudność – zapytaj wychowawcę lub pedagoga <b>w grudniu–styczniu</b>. <span class="src">[CKE – sprawozdanie PL 2026, wnioski pkt 6; zdrowy rozsądek]</span></li>
+    <li>Nagła sytuacja po 10 lutego (np. złamana ręka): szkoła ustala dostosowanie niezwłocznie, a zaświadczenie lekarskie możesz donieść później. <span class="src">[CKE – Dostosowania pkt 21; Informacja 8.1.14]</span></li>
+  </ul>
+
+  <h2 id="dz-wyniki">Po egzaminie i po wynikach</h2>
+  <ul class="tips">
+    <li><b>Zastrzeżenia do przebiegu egzaminu</b> (np. naruszenie przepisów, hałas, który przeszkadzał): w ciągu <b>2 dni roboczych</b> od egzaminu, z uzasadnieniem, do dyrektora OKE (formularz – załącznik 22a). OKE odpowiada w 7 dni; od jej decyzji można się odwołać do dyrektora CKE w 3 dni robocze. <span class="src">[CKE – Informacja 28.3.1–4]</span></li>
+    <li><b>Wyniki: 9 lipca 2027</b> – w szkole (świadectwo) i w ZIU (ziu.gov.pl), także punkty za każde zadanie. <span class="src">[CKE – Harmonogram; Informacja 32.1, tabela, pkt 16]</span></li>
+    <li><b>Wgląd do pracy:</b> w ciągu 6 miesięcy od wydania świadectw możesz obejrzeć swoją ocenioną pracę w OKE (wniosek – załącznik 25a, także przez ZIU). OKE wyznacza termin w ciągu 7 dni roboczych; wgląd trwa co najmniej 30 minut, możesz robić zdjęcia telefonem, dostajesz do wglądu zasady oceniania. Wnioski są rozpatrywane według kolejności – złóż go od razu po wynikach. <span class="src">[CKE – Informacja 29.1.1–6, 29.1.11]</span></li>
+    <li><b>Weryfikacja sumy punktów:</b> wniosek z uzasadnieniem w ciągu <b>2 dni roboczych od wglądu</b> (załącznik 25b). Odpowiedź w 14 dni; przy zastrzeżeniach merytorycznych pracę ocenia inny egzaminator. Od wyniku weryfikacji możesz w 7 dni odwołać się do Kolegium Arbitrażu Egzaminacyjnego (tylko zadania otwarte). Warto, gdy brakuje ci kilku punktów do progu rekrutacji. <span class="src">[CKE – Informacja 29.1.12–17, 29.2.1–2]</span></li>
+    <li><b>Poprawka:</b> jeśli nie zdasz tylko jednego przedmiotu obowiązkowego (części ustnej albo pisemnej), w ciągu 7 dni od wyników (do 16 lipca) składasz oświadczenie; poprawka 23 sierpnia (pisemna) lub 24 sierpnia (ustna). Uwaga: praca unieważniona za niesamodzielność wyklucza poprawkę w tym roku. <span class="src">[CKE – Informacja 13.4.1–6; zasady oceniania 2026, arkusz 2, uwaga 12]</span></li>
+  </ul>
+  <p class="small muted">Źródła (CKE, wszystkie z 20.08.2026): <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820%20EM%202027%20Informacja%20fin%20p3_261009.pdf" target="_blank" rel="noopener">Informacja o sposobie organizacji i przeprowadzania EM 2027</a> (akt. 5.10.2026) · <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820_E8_EM_Komunikat_o_harmonogramie_2027_fin.pdf" target="_blank" rel="noopener">Komunikat o harmonogramie 2027</a> · <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820_E8_EM_Komunikat_o_przyborach_2027_fin.pdf" target="_blank" rel="noopener">Komunikat o przyborach 2027</a> · <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820_EM_Komunikat_o_dostosowaniach_2027_fin.pdf" target="_blank" rel="noopener">Komunikat o dostosowaniach 2027</a> · formularze (deklaracja, wnioski, wgląd): <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/harmonogram-komunikaty-i-informacje/rok-szkolny-2026-2027/" target="_blank" rel="noopener">cke.gov.pl → rok szkolny 2026/2027</a>. Sprawdzone 29.11.2026; w razie wątpliwości decyduje dyrektor szkoły i aktualny dokument CKE.</p>
+</section>
+
+<!-- ============================ ZADANIA › WYPRACOWANIA ============================ -->
+<section class="view" id="v-wypracowanie" hidden>
+  <h1>Wypracowania – 14 tematów z arkuszy CKE</h1>
+  <p class="lead">Wszystkie tematy wypracowań z arkuszy CKE w formule 2023 – każdy z uszczegółowieniami CKE, pomysłami na lektury i ramką „Sprawdź z AI”.</p>
+  <p class="see">Zobacz też: <a href="#porady-wypracowanie">Jak napisać wypracowanie</a> · <a href="#zasady/kryteria">Kryteria wypracowania</a> · <a href="#lektury">Karty lektur</a></p>
+  <p id="tematy">Każdy temat ma uszczegółowienia CKE (co trzeba omówić, żeby utwór był „w pełni funkcjonalny”), nasze pomysły na lektury i ramkę do sprawdzenia z AI. Postęp: <span class="progress" data-progress="pol:wyp:"></span></p>
+  <div id="essay-list"></div>
+</section>
+
+<!-- ============================ ZADANIA › NOTATKI ============================ -->
+<section class="view" id="v-notatki" hidden>
+  <h1>Notatki syntetyzujące – 7 z arkuszy CKE</h1>
+  <p class="lead">Wszystkie notatki syntetyzujące z arkuszy CKE: oba teksty, ramka „Sprawdź z AI” z kryteriami CKE i wskazówki z klucza.</p>
+  <p class="see">Zobacz też: <a href="#porady-test/notatka">Notatka – metoda</a> · <a href="#zasady/kryteria-notatka">Kryteria notatki</a> · <a href="#porady-test">Jak rozwiązywać test</a></p>
+  <p>Oba teksty są w środku (oczyszczone z PDF; w razie wątpliwości otwórz arkusz). Najpierw przeczytaj teksty i napisz notatkę, potem sprawdź z AI, a na końcu zajrzyj do wskazówek z klucza. Postęp: <span class="progress" data-progress="pol:notatka:"></span></p>
+  <div id="notatki-list"></div>
+</section>
+
+<!-- ============================ ZADANIA › USTNY ============================ -->
+<section class="view" id="v-ustny" hidden>
+  <h1>Ustny – 76 pytań jawnych i zadania niejawne</h1>
+  <p class="lead">Wszystkie 76 zadań jawnych z listy CKE na lata 2026–2028 z konspektami oraz przykłady zadania 2. (niejawnego) – każde z ramką „Sprawdź z AI”.</p>
+  <p class="see">Zobacz też: <a href="#porady-ustny">Jak przygotować ustny</a> · <a href="#zasady/kryteria-ustny">Kryteria ustnego</a> · <a href="#lektury">Karty lektur</a></p>
+  <h2 id="jawne">76 zadań jawnych (lista CKE 2026–2028)</h2>
+  <p>Dokładne brzmienie z komunikatu dyrektora CKE z 30.08.2024. Każde ma konspekt i ramkę AI. Postęp: <span class="progress" data-progress="pol:ustny:"></span> · <a href="pdf/ustny-jawne-zadania-2026-2028.pdf" target="_blank" rel="noopener">lista CKE (PDF)</a></p>
+  <div id="jawne-list"></div>
+
+  <h2 id="niejawne">Zadanie 2. – przykłady do ćwiczeń</h2>
+  <p>Zadania ze zbioru CKE (część literacka i językowa). W zbiorze są też zadania z obrazami (ikoniczne) – <a href="pdf/ustny-zbior-zadan-materialy-dodatkowe.pdf" target="_blank" rel="noopener">otwórz zbiór CKE (PDF)</a>; przy każdym są dwa przykładowe konspekty CKE.</p>
+  <div id="niejawne-list"></div>
+</section>
+
+<!-- ============================ STARE ARKUSZE › LISTA (widoki rok po roku: data/rok.js) ============================ -->
+<section class="view" id="v-arkusze" hidden>
+  <h1>Lista arkuszy CKE + PDF</h1>
+  <p class="lead">Wszystkie oficjalne arkusze w formule 2023 (poziom podstawowy) z zasadami oceniania. Rozwiązuj na papierze, ręcznie, na czas (240 min na oba arkusze).</p>
+  <div id="arkusze-list"></div>
+  <div class="note"><p><b>17 grudnia 2026, 9:00</b> CKE opublikuje nowy arkusz próbny z polskiego na stronie <a href="https://cke.gov.pl" target="_blank" rel="noopener">cke.gov.pl</a> (materiały dodatkowe). Zasady oceniania będą dzień później, <b>18 grudnia o 10:00</b> – napisz arkusz na czas, zanim je zobaczysz. Dodamy go tutaj. <span class="src">[CKE – informacja dyrektora CKE z 30.09.2026 o arkuszach weryfikujących]</span></p></div>
+
+  <h2 id="samoocena">Jak sprawdzić próbną maturę</h2>
+  <ol class="steps">
+    <li><b>Test:</b> sprawdź z zasadami oceniania (zasady-cz1). Czytaj też „odpowiedzi nieakceptowane” – pokazują typowe błędy. Odpowiedź uznawaj tylko, jeśli zawiera to, co w kluczu (nie „mniej więcej”).</li>
+    <li><b>Notatka:</b> sprawdź, czy masz stanowisko <b>każdego</b> autora i zestawienie; policz wyrazy. Możesz wkleić ją w ramkę AI w <a href="#notatki">Notatkach syntetyzujących</a>.</li>
+    <li><b>Wypracowanie:</b> przepisz/podyktuj je do ramki AI przy właściwym temacie (<a href="#wypracowanie">Wypracowania – 14 tematów</a>) – dostaniesz ocenę według kryteriów i uszczegółowień CKE. Raz na kilka tygodni daj pracę nauczycielowi.</li>
+    <li><b>Zapisz wynik</b> w trzech liczbach: część 1 (/10), część 2 (/15), wypracowanie (/35) oraz osobno KLiK (/16) i język 4a (/7) – tam zwykle uciekają punkty.</li>
+    <li><b>Zeszyt błędów:</b> każdy błąd zapisz według typu zadania i przez 2 tygodnie ćwicz ten typ.</li>
+  </ol>
+  <p>Orientacyjny cel: maj 2023 – punkt startowy; po grudniu 2024 ≥ 50%; po maju 2026 ≥ 60% (średnia krajowa ok. 59%).</p>
+
+  <h2 id="inne">Inne materiały CKE</h2>
+  <ul>
+    <li><a href="pdf/ustny-jawne-zadania-2026-2028.pdf" target="_blank" rel="noopener">Lista 76 zadań jawnych na ustny 2026–2028 (PDF)</a></li>
+    <li><a href="pdf/ustny-zbior-zadan-materialy-dodatkowe.pdf" target="_blank" rel="noopener">Zbiór zadań 2. do części ustnej (PDF)</a></li>
+    <li>Informator o egzaminie z języka polskiego od 2024/2025 (część ustna i pisemna PP) i sprawozdania z przykładowymi wypracowaniami: <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/" target="_blank" rel="noopener">cke.gov.pl → egzamin maturalny w formule 2023</a></li>
+  </ul>
+  <p class="small muted">Wszystkie arkusze, zasady oceniania, informatory i zbiory zadań: © Centralna Komisja Egzaminacyjna (<a href="https://cke.gov.pl" target="_blank" rel="noopener">cke.gov.pl</a>). Karty lektur, konspekty i metody to własne opracowanie, nie stanowisko CKE.</p>
+</section>
+
+<!-- ============================ PORADY › WYPRACOWANIE ============================ -->
+<section class="view" id="v-porady-wypracowanie" hidden>
+  <h1>Jak napisać wypracowanie</h1>
+  <p class="lead">Metoda krok po kroku, co znaczy „funkcjonalnie”, jak działają konteksty, przykładowy konspekt i przydatne zwroty.</p>
+  <p class="see">Zobacz też: <a href="#wypracowanie">Wypracowania – 14 tematów</a> · <a href="#zasady/kryteria">Kryteria wypracowania</a> · <a href="#bledy">Najczęstsze błędy</a></p>
+  <p>Tematy są ogólne („bunt”, „nadzieja”, „praca”) i nie wskazują lektury. Nie da się ich przewidzieć – ale da się mieć 4–6 lektur przygotowanych „pod każdy temat” i jedną metodę pisania.</p>
+
+  <h2 id="metoda">Metoda krok po kroku</h2>
+  <ol class="steps">
+    <li><b>Wybór tematu (3 min).</b> Wybierz ten, do którego od razu widzisz 2 sceny z lektury, którą znasz najlepiej. Sprawdź, czy lektura jest na liście w arkuszu (s. 3–4).</li>
+    <li><b>Rozbierz temat na części.</b> CKE ocenia „pełną funkcjonalność” utworu – zwykle trzeba omówić <b>oba człony</b> tematu (np. bunt ORAZ jego konsekwencje; jak inni postrzegają człowieka ORAZ kiedy jest to dla niego ważne). Zobacz „uszczegółowienia” przy każdym temacie niżej.</li>
+    <li><b>Teza (1 zdanie)</b> – twoja odpowiedź na pytanie z tematu. Np. „Bunt bywa konieczny, ale zawsze ma cenę – płaci ją buntownik i jego bliscy”.</li>
+    <li><b>Konspekt (10 min)</b> w brudnopisie:
+      <ul>
+        <li>argument 1: <b>twierdzenie → konkretna scena z lektury obowiązkowej → wniosek</b> („to pokazuje, że…”);</li>
+        <li>argument 2: twierdzenie → scena z <b>innego utworu</b> (może być inna lektura albo wiersz) → wniosek;</li>
+        <li><b>2 konteksty</b> (mogą być tego samego typu) – wpleć je w argumenty, nie doklejaj na końcu;</li>
+        <li>zakończenie – powrót do tezy, uogólnienie, własne zdanie.</li>
+      </ul></li>
+    <li><b>Głębia zamiast wyliczanki (ćwiczenie zalecane przez CKE).</b> Raz w tygodniu weź jedną tezę i udowodnij ją <b>trzema argumentami z jednej lektury</b> (trzy różne sceny) plus <b>kontekstem związanym właśnie z tą lekturą</b> (np. Lalka: kariera Wokulskiego, Zasławek, licytacja kamienicy + pozytywistyczny program pracy organicznej). W 2026 r. CKE pisze, że zdający „bardzo często” przywoływali utwory powierzchownie, a w pracach przeważało streszczenie albo „niefunkcjonalna faktografia” – KLiK (16 pkt) to najsłabsze kryterium (52%). <span class="src">[CKE – sprawozdanie PL 2026, wnioski pkt 4]</span></li>
+    <li><b>Pisz problemowo, nie „utwór po utworze”.</b> Każdy akapit to jeden aspekt problemu (to daje 3/3 za strukturę), a nie streszczenie kolejnej książki.</li>
+    <li><b>Długość: 400–500 wyrazów.</b> Minimum CKE to 300, ale poniżej tracisz do 18 pkt, a bufor chroni przed błędnym liczeniem. Więcej niż ~550 to więcej okazji do błędów językowych. <b>Nie lej wody i nie pisz „profesorsko”:</b> trudne słowa bez argumentacji nie dają punktów – prosty, poprawny język z konkretną sceną jest oceniany wyżej, a długą pracę bez argumentacji egzaminator rozpoznaje od razu. <span class="src">[egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li><b>Korekta (10 min):</b> policz wyrazy (np. linijki × średnia w linijce), sprawdź imiona bohaterów, cudzysłowy w tytułach, przecinki przed „że, który, ponieważ”, powtórzenia. Sprawdź też <b>styl</b>: język pisany, bez potocznych słów – CKE wymienia dostosowanie języka do sytuacji wśród najczęstszych trudności. <span class="src">[CKE – sprawozdanie PL 2026, wnioski pkt 6]</span></li>
+  </ol>
+  <p class="small">Czego unikać (błędy rzeczowe, niepewne cytaty, zmyślone tytuły, „woda”): <a href="#bledy/bl-wyp">Najczęstsze błędy</a>.</p>
+  <div class="note"><p><b>Ucz się na cudzych pracach:</b> raz w miesiącu przeczytaj 2–3 wypracowania z komentarzem egzaminatora w sprawozdaniach CKE (2023–2026, <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/wyniki-sprawozdania/" target="_blank" rel="noopener">cke.gov.pl → wyniki i sprawozdania</a>) i porównaj ze swoim: za co dano punkty, czego zabrakło. <span class="src">[CKE – sprawozdania z egzaminu maturalnego z języka polskiego]</span></p></div>
+  <div class="note"><p><b>Wskazówka z informatora:</b> informator CKE opisuje lekturę obowiązkową w wypracowaniu jako „utwór epicki albo dramatyczny” (w 2023 r. było to wprost w poleceniu; w arkuszach 2024–2026 już nie). Bezpieczniej wybierać powieść lub dramat jako główną lekturę, a wiersz (np. Kochanowskiego) jako „inny utwór”.</p></div>
+
+  <h2 id="funkcjonalnie">Co to znaczy „funkcjonalnie”?</h2>
+  <ul>
+    <li><b>Utwór w pełni funkcjonalny:</b> przywołujesz konkretne zdarzenie lub sens utworu, który odpowiada na <b>cały</b> temat, i wyciągasz wniosek. Np. temat „bunt i konsekwencje”: Antygona grzebie brata wbrew Kreonowi (bunt) → zostaje skazana, ginie, a za nią Hajmon i Eurydyka (konsekwencje).</li>
+    <li><b>Częściowo funkcjonalny:</b> omawiasz tylko połowę tematu (np. sam bunt, bez skutków).</li>
+    <li><b>Niefunkcjonalny:</b> streszczasz fabułę bez wniosku.</li>
+  </ul>
+
+  <h2 id="konteksty">Jak działają konteksty</h2>
+  <p>Kontekst to odwołanie do czegoś spoza omawianego utworu, co <b>pomaga zrozumieć problem głębiej</b>. Rodzaje (lista CKE): inny utwór literacki, historia literatury, teoria literatury, charakter epoki, biografia autora, film/spektakl, muzyka/plastyka, mitologia, Biblia, religia, historia, filozofia, kwestie polityczne i społeczne.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Częściowo funkcjonalny (tylko informacja)</th><th>Funkcjonalny (pogłębia)</th></tr></thead>
+    <tbody>
+      <tr><td>„Lalka powstała w pozytywizmie, gdy ceniono pracę.”</td><td>„Wokulski realizuje pozytywistyczny ideał pracy i nauki, a mimo to przegrywa, bo kieruje nim romantyczna miłość – Prus pokazuje, że hasła epoki nie wystarczą, by dać człowiekowi szczęście.”</td></tr>
+      <tr><td>„Dżuma może symbolizować II wojnę światową.”</td><td>„Jeśli czytać dżumę jako okupację, oddziały sanitarne Tarrou przypominają ruch oporu, a Cottard – kolaboranta; pytanie o postawę wobec zła staje się pytaniem o odpowiedzialność każdego obywatela.”</td></tr>
+      <tr><td>„Hiob też cierpiał.”</td><td>„Podobnie jak Hiob, który nie przyjmuje tłumaczenia przyjaciół, że cierpi za grzechy, Rieux odrzuca kazanie Paneloux o karze – obaj nie godzą się na uproszczone wyjaśnienie cierpienia niewinnych.”</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Uniwersalne konteksty</b> (pasują do wielu tematów): Księga Hioba (cierpienie), Kohelet (przemijanie), mit o Prometeuszu (bunt, poświęcenie), mit o Syzyfie (praca, absurd), historia XIX–XX w. (zabory, wojny, totalitaryzmy), egzystencjalizm (wybór, odpowiedzialność). Każda karta lektury ma 2 gotowe konteksty z wyjaśnieniem „dlaczego pasuje”.</p>
+
+  <h2 id="przyklad">Przykład konspektu</h2>
+  <div class="ex">
+    <p><b>Temat (maj 2024):</b> Bunt i jego konsekwencje dla człowieka.</p>
+    <p><b>Wstęp:</b> kontekst biblijny – nieposłuszeństwo Adama i Ewy w Księdze Rodzaju sprowadziło na ludzi wygnanie z raju. <b>Teza:</b> bunt bywa wyrazem wierności własnym wartościom, ale zawsze ma cenę – płaci ją buntownik i ludzie wokół niego.</p>
+    <p><b>Argument 1 (lektura obowiązkowa – „Antygona”):</b> Antygona grzebie Polinejkesa wbrew zakazowi Kreona, bo prawa bogów stawia wyżej niż rozkaz władcy → zostaje skazana na zamurowanie w grocie i odbiera sobie życie; konsekwencje dotykają też Kreona (samobójstwo Hajmona i Eurydyki). <i>Wniosek:</i> bunt w imię sumienia może być słuszny, a jednak niszczy buntownika i jego bliskich.</p>
+    <p><b>Argument 2 (inny utwór – „Dziady cz. III”):</b> w Wielkiej Improwizacji Konrad buntuje się przeciw Bogu w imię cierpiącego narodu → mdleje, zostaje opętany, potrzebne są egzorcyzmy ks. Piotra. <i>Kontekst 2 (mitologia):</i> Konrad jak Prometeusz chce ulżyć ludziom wbrew bogu i ponosi karę. <i>Wniosek:</i> bunt zrodzony z pychy obraca się przeciw buntownikowi.</p>
+    <p><b>Zakończenie:</b> oba utwory pokazują, że buntu nie można oceniać tylko po skutkach – liczy się jego źródło; ja uważam, że warto się buntować w imię sumienia (Antygona), ale nie w imię pychy (Konrad).</p>
+  </div>
+  <details><summary><span>Przykład jednego akapitu argumentacyjnego</span></summary><div class="body">
+    <p class="ex">Bunt w obronie wartości bywa słuszny, ale niesie tragiczne skutki nie tylko dla buntownika. Pokazuje to „Antygona” Sofoklesa. Tytułowa bohaterka wbrew zakazowi Kreona grzebie ciało brata, Polinejkesa, ponieważ uważa, że niepisane prawa bogów są ważniejsze od rozkazu władcy. Za ten czyn zostaje skazana na zamurowanie w skalnej grocie i odbiera sobie życie. Konsekwencje jej buntu – a właściwie uporu Kreona – dotykają jednak także innych: Hajmon, syn króla i narzeczony Antygony, przebija się mieczem, a królowa Eurydyka popełnia samobójstwo. Sofokles pokazuje więc, że bunt jednostki rzadko pozostaje sprawą prywatną – uruchamia łańcuch zdarzeń, który niszczy całą rodzinę.</p>
+    <p class="small muted">Zwróć uwagę: twierdzenie → scena → wniosek; imiona poprawne; brak cytatu, którego nie jesteśmy pewni.</p>
+  </div></details>
+
+  <h2 id="szablony">Przydatne zwroty</h2>
+  <ul class="small">
+    <li><b>Teza:</b> Uważam, że… · Moim zdaniem odpowiedź nie jest jednoznaczna: … · Literatura pokazuje, że…</li>
+    <li><b>Przejście do argumentu:</b> Słuszność tego stanowiska potwierdza… · Najlepiej ilustruje to scena, w której… · Inną stronę problemu ukazuje…</li>
+    <li><b>Wniosek:</b> Ta scena dowodzi, że… · Autor przekonuje w ten sposób, że… · Z losów bohatera wynika, że…</li>
+    <li><b>Kontekst:</b> Podobną myśl odnajdziemy w… · Zachowanie bohatera łatwiej zrozumieć, jeśli przypomnimy… · Nie przypadkiem utwór powstał w czasach…</li>
+    <li><b>Zakończenie:</b> Przywołane utwory pokazują, że… · Rozważania prowadzą do wniosku… · Sądzę, że problem ten jest aktualny również dziś, ponieważ…</li>
+  </ul>
+</section>
+
+<!-- ============================ PORADY › TEST ============================ -->
+<section class="view" id="v-porady-test" hidden>
+  <h1>Jak rozwiązywać test</h1>
+  <p class="lead">Część 1. (język polski w użyciu, z notatką syntetyzującą) i część 2. (test historycznoliteracki): jak czytać, co się powtarza i jak odpowiadać.</p>
+  <p class="see">Zobacz też: <a href="#notatki">Notatki syntetyzujące – 7</a> · <a href="#epoki">Epoki i środki stylistyczne</a> · <a href="#arkusze">Stare arkusze</a></p>
+
+  <h2 id="czesc1">Część 1 – Język polski w użyciu (10 pkt)</h2>
+  <p>Dwa teksty popularnonaukowe lub publicystyczne na jeden temat (2023: masowa turystyka, 2024: człowiek wobec czasu, 2025: odkrywanie kosmosu, 2026: tradycyjne i cyfrowe nośniki informacji). Odpowiadasz <b>tylko na podstawie tekstów i własnymi słowami</b>.</p>
+  <h3>Jak czytać</h3>
+  <ol class="steps">
+    <li>Najpierw przeczytaj <b>polecenia</b> (wiesz, czego szukać), potem teksty.</li>
+    <li>Przy każdym akapicie zapisz na marginesie 2–3 słowa: o czym jest.</li>
+    <li>Pod każdym tekstem zapisz jednym zdaniem <b>stanowisko autora</b> (co sądzi o temacie) – przyda się do kilku zadań i do notatki.</li>
+    <li>Zaznacz miejsca, gdzie autorzy się zgadzają i gdzie różnią.</li>
+  </ol>
+  <h3>Typy zadań, które się powtarzają</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Typ</th><th>Jak odpowiadać</th></tr></thead>
+    <tbody>
+      <tr><td>Prawda/fałsz o obu tekstach (1–2 pkt)</td><td>Szukaj dokładnego miejsca w tekście; uważaj na „w każdym z tekstów”.</td></tr>
+      <tr><td>„Na podstawie tekstu X wyjaśnij…” (1 pkt)</td><td>Pełne zdanie, własne słowa, tylko informacje z tekstu.</td></tr>
+      <tr><td><b>„Czy w obu tekstach…? Uzasadnij, odwołując się do każdego z tekstów”</b> (1 pkt)</td><td>Rozstrzygnięcie (Tak/Nie) + osobno tekst 1 i tekst 2. Brak odwołania do któregoś tekstu = 0 pkt.</td></tr>
+      <tr><td>Środek językowy (ironia, funkcja impresywna, 1. os. l. mn., neologizm znaczeniowy…) (1 pkt)</td><td>Nazwij zjawisko i wyjaśnij jego funkcję w tym konkretnym miejscu.</td></tr>
+      <tr><td><b>Notatka syntetyzująca</b> (4 pkt)</td><td>Metoda niżej.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 id="notatka">Notatka syntetyzująca – metoda</h3>
+  <p>Notatka to zwięzłe przedstawienie <b>stanowisk obu autorów</b> wobec tematu i ich <b>zestawienie</b>. 60–90 wyrazów, tekst ciągły, własne słowa, bez własnej opinii i bez cytatów.</p>
+  <ol class="steps">
+    <li><b>Temat notatki</b> przepisz w brudnopisie i podkreśl słowo-klucz (np. „wpływ nudy na człowieka”).</li>
+    <li><b>Stanowisko A:</b> jednym zdaniem – co autor 1 <i>sądzi</i> o temacie (nie: jakie podaje przykłady). Np. „Nuda sytuacyjna może być pożyteczna, a długotrwała szkodzi”.</li>
+    <li><b>Stanowisko B:</b> to samo dla autora 2.</li>
+    <li><b>Zestawienie:</b> co ich łączy, a co dzieli (min. jeden punkt wspólny lub rozbieżny). Bez tego dostaniesz najwyżej 1/3 pkt za treść!</li>
+    <li><b>Szkic:</b> zdanie wprowadzające (o czym są oba teksty) → A → B (z łącznikiem „natomiast”, „w przeciwieństwie do”, „podobnie jak”) → zestawienie.</li>
+    <li><b>Równowaga:</b> daj obu autorom mniej więcej tyle samo miejsca (przy 75 wyrazach to ok. 25–30 na każdego, reszta na zestawienie). Notatka zdominowana przez jednego autora to typowy błąd; CKE zaleca ćwiczenie „porównywania poglądów wyrażanych przez autorów różnych tekstów”. <span class="src">[egzaminator/nauczyciel – W. Trześniowska-Wołowiec; CKE – sprawozdanie PL 2026, wnioski pkt 1]</span></li>
+    <li><b>Policz wyrazy</b> (każdy wyraz, także „i”, „w”). Poza 60–90 → treść niżej o jeden poziom.</li>
+    <li><b>Sprawdź błędy</b> – przy 3 błędach (językowych, ortograficznych, interpunkcyjnych łącznie) tracisz punkt za poprawność.</li>
+  </ol>
+  <div class="ex">
+    <p><b>Przykład (nasz, temat z maja 2026: tradycyjne a cyfrowe sposoby przechowywania informacji):</b></p>
+    <p>Stanowisko A (Krzemińska): warto nadal korzystać z tradycyjnych nośników, bo mają zalety, których nie mają cyfrowe, choć technologii cyfrowych nie unikniemy. Stanowisko B (Szewczyk): cyfrowe sposoby przechowywania są lepsze od tradycyjnych. Wspólne: rozwój nośników łączy się z postępem; cyfrowe są nieuniknione. Różnica: ocena papieru.</p>
+    <p><i>Notatka:</i> Oboje autorzy łączą rozwój nośników informacji z postępem cywilizacji i uznają, że korzystanie z technologii cyfrowych jest nieuniknione. Różnią się jednak oceną dawnych form zapisu. Agnieszka Krzemińska przekonuje, że warto nadal sięgać po papier, ponieważ jest trwały, prosty w użyciu, trudny do podrobienia i nie zależy od prądu, a nośniki cyfrowe bywają zawodne. Olaf Szewczyk uważa natomiast cyfrowe sposoby przechowywania danych za lepsze, gdyż pozwalają gromadzić ogromne zasoby wiedzy, chronić je kopiami i błyskawicznie przeszukiwać. <span class="muted">[75 wyrazów]</span></p>
+  </div>
+
+  <h2 id="czesc2">Część 2 – Test historycznoliteracki (15 pkt)</h2>
+  <h3 id="powtarza">Co się powtarza (7 arkuszy CKE)</h3>
+  <ul>
+    <li><b>Kochanowski – we wszystkich 7 arkuszach</b> (Pieśń IX, Tren X, Pieśń 14, pieśni a stoicyzm, Tren IX…).</li>
+    <li><b>Tekst ikoniczny za 2 pkt:</b> plakat lub okładka – „wybierz dwa elementy graficzne i wyjaśnij ich sens w kontekście utworu” (2023 Wesele, 2024 Kordian, 2025 Rok 1984, 2026 Antygona); często też obraz zestawiony z tekstem.</li>
+    <li><b>Wesele</b> (5/7 arkuszy), <b>Rok 1984</b> (4/7), romantyzm (Dziady III, Kordian, Oda do młodości), barok (Morsztyn, Naborowski), Biblia, średniowiecze, mitologia, literatura wojny (Krall, Borowski, Herling, Baczyński).</li>
+    <li><b>Zestawienie dwóch tekstów:</b> „czym różni się postawa…”, „czy postawa jest podobna – uzasadnij, odwołując się do obu”.</li>
+    <li><b>Epoka/prąd:</b> przypisz fragment do epoki, wykaż zgodność ze światopoglądem (np. stoicyzm, dekadentyzm).</li>
+    <li><b>Nazwij środek stylistyczny</b> w cytacie – najtrudniejsze zadania (37–40% wykonania).</li>
+    <li><b>Fragment lektury + wiedza o całości</b> (sens tytułu części Przedwiośnia, symbol Rycerza w Weselu, cel nowomowy).</li>
+  </ul>
+  <h3>Technika odpowiedzi</h3>
+  <ul>
+    <li>Pełne zdanie: najpierw rozstrzygnięcie („Tak.”, „Postawa jest odmienna.”), potem uzasadnienie z odwołaniem do tekstu.</li>
+    <li>Termin trzeba <b>nazwać</b> (np. „apostrofa”), a nie opisać.</li>
+    <li>Czytaj czasowniki: „wyjaśnij” (dlaczego), „wykaż” (udowodnij przykładem), „uzasadnij, odwołując się do obu” (dwa odwołania), „podaj dwa” (dokładnie dwa).</li>
+    <li><b>Odpowiedz na obie części polecenia.</b> Polecenia w teście historycznoliterackim często mają dwa człony („określ… i uzasadnij…”, „nazwij… i wyjaśnij jego funkcję”). Po napisaniu odpowiedzi wróć do polecenia i odhacz każdą część – egzaminatorka mówi, że w tej części testu uczniowie wciąż nie „doczytują poleceń”. <span class="src">[egzaminator/nauczyciel – I. Kasperek; CKE – sprawozdanie PL 2026, wnioski pkt 2]</span></li>
+    <li>Plakat: nazwij element (kolor, postać, przedmiot) i powiąż z konkretnym sensem utworu.</li>
+  </ul>
+
+  <p>Do testu przydają się też lektury ze szkoły podstawowej (bajki Krasickiego, Dziady cz. II, Pan Tadeusz, Zemsta, Balladyna) – mają krótkie <a href="#lektury/tier-c">karty w grupie C</a>.</p>
+</section>
+
+<!-- ============================ PORADY › USTNY ============================ -->
+<section class="view" id="v-porady-ustny" hidden>
+  <h1>Jak przygotować ustny</h1>
+  <p class="lead">Jak przebiega egzamin ustny, jak trenować i szablon wypowiedzi na 4–5 minut.</p>
+  <p class="see">Zobacz też: <a href="#ustny">Ustny – 76 pytań jawnych</a> · <a href="#zasady/kryteria-ustny">Kryteria ustnego</a> · <a href="#lektury">Karty lektur</a></p>
+
+  <h2 id="przebieg">Przebieg</h2>
+  <ol class="steps">
+    <li>Losujesz zestaw z dwoma zadaniami: <b>1. jawne</b> (jedno z 76 poniżej) i <b>2. niejawne</b> (tekst/obraz + zagadnienie).</li>
+    <li><b>15 minut przygotowania</b> – notatki tylko na kartce od szkoły. Zadanie 1. masz w głowie – więcej czasu daj zadaniu 2.</li>
+    <li><b>Do 10 minut monologu</b> – oba zadania, w dowolnej kolejności (ok. 4–5 min na każde). Komisja nie przerywa.</li>
+    <li><b>Do 5 minut rozmowy</b> – 1–3 pytania; co najmniej jedno o twoje zdanie („Czy postawa Konrada jest dla ciebie przekonująca? Uzasadnij.”). Nie pytają o drobne fakty z fabuły.</li>
+  </ol>
+  <h2 id="trening">Jak trenować</h2>
+  <ul>
+    <li><b>Konspekty robi się lekturami</b>: jedna karta lektury obsługuje kilka pytań (np. Dziady III – 9 pytań).</li>
+    <li>Przeczytaj konspekt → zamknij → mów 4 minuty z minutnikiem → <b>nagraj się</b> telefonem → wpisz w ramkę AI to, co powiedziałeś (albo podyktuj).</li>
+    <li>Od kwietnia: pełna symulacja – losuj pytanie jawne (np. kostką/losowaniem liczby 1–76) + zadanie 2. ze zbioru CKE; 15 min przygotowania, 10 min mówienia, ktoś zadaje 2 pytania.</li>
+    <li>W rozmowie odpowiadaj pełnymi zdaniami i rozwijaj myśl („Tak, ponieważ… Przykładem jest…”). Odpowiedzi zdawkowe tracą punkty.</li>
+    <li><b>Kartka hasłami, nie zdaniami.</b> W całości zapisz tylko tezę; resztę hasłami: 2–3 hasła do wstępu, argumenty z lekturą i sceną, kontekst, podsumowanie. Pełne zdania zabierają 15 minut, których potrzebujesz na zadanie 2. (Konspekty na tej stronie są pełnymi zdaniami, żeby dało się z nich uczyć – przy ćwiczeniu zamieniaj je na hasła.) <span class="src">[egzaminator/nauczyciel – U. Mojkowska-Kuklińska; uczniowie/korepetytorka – r/Polska]</span></li>
+    <li><b>Ćwicz przygotowanie w hałasie</b> – przy włączonym telewizorze albo muzyce. Na egzaminie przygotowujesz się w sali, w której ktoś inny właśnie odpowiada. <span class="src">[uczniowie/korepetytorka – r/Polska; CKE – Informacja o EM 2027, pkt 20.5.2: w sali może przebywać zdający i osoba przygotowująca się]</span></li>
+    <li><b>Mów przed kimś</b> (rodzina, znajomi), kto zada ci 2 pytania – praktyka jest tu ważniejsza niż teoria. <span class="src">[egzaminator/nauczyciel – U. Mojkowska-Kuklińska; uczniowie – r/Polska]</span></li>
+    <li><b>Zobacz, jak to wygląda:</b> CKE opublikowało filmy z przykładowymi nagraniami egzaminu ustnego (to materiał ilustracyjny, nie wzorcowe wypowiedzi) – <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/materialy-dodatkowe/jezyk-polski-czesc-ustna/" target="_blank" rel="noopener">cke.gov.pl → materiały dodatkowe → język polski, część ustna</a>. W <a href="pdf/ustny-zbior-zadan-materialy-dodatkowe.pdf" target="_blank" rel="noopener">zbiorze zadań 2. (PDF)</a> przy każdym zadaniu są dwa przykładowe konspekty CKE – porównuj z nimi swoje. <span class="src">[CKE – materiały dodatkowe]</span></li>
+    <li><b>Wzory budowy argumentu na YouTube:</b> opracowania zadań jawnych na kanałach <a href="https://www.youtube.com/@wiedzazwami" target="_blank" rel="noopener">Wiedza z wami</a> (egzaminatorka I. Kasperek) i <a href="https://www.youtube.com/@GabinetPolonistyczny" target="_blank" rel="noopener">Gabinet Polonistyczny dr Izy Skabek</a> (seria „Pytania jawne”). Oglądaj po swojej próbie, nie zamiast niej. <span class="src">[uczniowie – r/PolskaNaLuzie; kanały sprawdzone, treści filmów nie weryfikowaliśmy]</span></li>
+  </ul>
+  <h2 id="szablon">Szablon wypowiedzi (4–5 minut)</h2>
+  <div class="ex">
+    <p><b>1. Wstęp (ok. 30 s):</b> „Zagadnienie, które wylosowałem, dotyczy… W mojej wypowiedzi chcę wykazać, że… [teza].”</p>
+    <p><b>2. Argument 1 (ok. 1 min):</b> „Najlepiej widać to w scenie, w której… To pokazuje, że…”</p>
+    <p><b>3. Argument 2 (ok. 1 min):</b> „Inny aspekt problemu ukazuje… Dzięki temu rozumiemy, że…”</p>
+    <p><b>4. Kontekst (ok. 1 min):</b> „Warto przywołać tu [historię / inny utwór / Biblię…], ponieważ…”</p>
+    <p><b>5. Zakończenie (ok. 30 s):</b> „Podsumowując, … [powrót do tezy]. Moim zdaniem problem ten jest aktualny również dziś, bo…”</p>
+  </div>
+  <p class="small">Zadanie 2.: <b>co widzę/czytam</b> (temat, nastrój, środki) → <b>jak to się ma do zagadnienia</b> → <b>drugi tekst kultury</b> (lektura z karty!) albo własne doświadczenie → <b>wniosek</b>.</p>
+
+  <h2 id="na-egzaminie">Na egzaminie – technika występu</h2>
+  <ul class="tips">
+    <li><b>Mów strukturę na głos:</b> „Moja teza…”, „Po pierwsze…”, „Drugim argumentem…”, „Podsumowując…”. Po wstępie zrób krótką pauzę – komisja słyszy, że masz plan (kompozycja to 4 pkt). <span class="src">[egzaminator/nauczyciel – U. Mojkowska-Kuklińska; CKE – kryteria]</span></li>
+    <li><b>Cisza nie jest błędem.</b> Zamiast „yyy” po prostu zamilknij na chwilę i spójrz na kartkę. <span class="src">[egzaminator/nauczyciel – U. Mojkowska-Kuklińska]</span></li>
+    <li><b>Patrz na jedną osobę z komisji</b> albo w punkt tuż nad nią – łatwiej się skupić. <span class="src">[egzaminator/nauczyciel – U. Mojkowska-Kuklińska]</span></li>
+    <li><b>Trzymaj się tematu</b> – wypowiedź „nie musi być tak idealna, jak ta pisemna”; jeśli czegoś zabraknie, komisja dopyta w rozmowie. <span class="src">[egzaminator/nauczyciel – U. Mojkowska-Kuklińska]</span></li>
+    <li><b>Nie pomijaj zakończenia</b> w żadnym z dwóch monologów – nawet jedno zdanie wracające do tezy. <span class="src">[CKE – kryteria (kompozycja); uczniowie/korepetytorka – r/Polska]</span></li>
+    <li>Komisja nie pyta o drobne szczegóły fabuły, tylko o problem i twoje zdanie; na egzaminie nie ma słowników ani innych pomocy. <span class="src">[CKE – Informacja o EM 2027, pkt 20.5]</span></li>
+    <li>W 2026 r. ustny zdało 99,1% osób – „żeby nie zdać, trzeba się chyba po prostu nie odezwać”. <span class="src">[CKE – informacja o wynikach 2026; uczniowie – r/Polska]</span></li>
+  </ul>
+  <p class="small">Zestresowany? Ćwiczenia oddechowe i co robić z pustką w głowie: <a href="#nauka/nk-sala">Jak się uczyć i stres</a>. Masz trudność z mówieniem (np. jąkanie) albo inną udokumentowaną trudność? Zapytaj w szkole o <a href="#dzien-egzaminu/dz-dostosowania">dostosowanie warunków</a> – dokumenty oddaje się razem z deklaracją, do 7 (8) lutego.</p>
+</section>
+
+<!-- ============================ PORADY › NAJCZĘSTSZE BŁĘDY ============================ -->
+<section class="view" id="v-bledy" hidden>
+  <h1>Najczęstsze błędy</h1>
+  <p class="lead">Błędy, które na maturze z polskiego kosztują najwięcej – ze sprawozdań CKE i z zasad oceniania.</p>
+  <p class="see">Zobacz też: <a href="#wypracowanie">Wypracowania</a> · <a href="#notatki">Notatki</a> · <a href="#ustny">Ustny</a> · <a href="#zasady/pulapki">Automatyczne straty</a></p>
+  <p>Błędy, które zerują całą pracę albo dużą część punktów (brak lektury z listy, błąd kardynalny, mniej niż 300 wyrazów, ustny bez kontekstu…), są zebrane w <a href="#zasady/pulapki">Zasady → Automatyczne straty</a>.</p>
+
+  <h2 id="bl-wyp">Wypracowanie: pisz tylko to, co wiesz na pewno</h2>
+  <div class="note warn"><p><b>Pisz tylko to, co wiesz na pewno.</b> Każdy błąd rzeczowy to −1 pkt, a pomylenie fabuły lektury czytanej w całości to 0 za całą pracę. Lepiej 2 pewne sceny niż 5 niepewnych. Cytaty w cudzysłowie tylko dosłowne – inaczej parafrazuj bez cudzysłowu.</p></div>
+  <ul class="tips">
+    <li><b>Główną lekturę bierz tylko taką, którą przeczytałeś w całości.</b> Streszczenie wystarczy do powtórki i do testu, ale nie do argumentacji: egzaminatorka radzi nie pisać o książkach „w opracowaniu, które się ledwo pamięta”. Błąd kardynalny to „falsyfikacja” utworu wynikająca z nieznajomości jego głównych wątków albo losów głównych bohaterów (np. łączenie biografii różnych postaci) – i dotyczy też lektury przywołanej tylko jako kontekst. <span class="src">[CKE – zasady oceniania 2026, arkusz 2, wyjaśnienia do kryterium 1 i uwaga 8; egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li><b>Nie wymyślaj tytułów książek, filmów ani autorów jako kontekstów</b> – „my to zawsze sprawdzamy”. <span class="src">[egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li><b>„Interpretacja dowolna” to mit.</b> Interpretujesz w granicach utworu; dopisanie zdarzenia, którego w nim nie ma, to błąd rzeczowy (−1 pkt), a pomylenie głównych wątków – błąd kardynalny (0 pkt). <span class="src">[CKE – zasady oceniania 2026, wyjaśnienia 1 i 11; egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li><b>Samo streszczenie nie jest argumentem.</b> Każda scena musi prowadzić do wniosku „to pokazuje, że…”. <span class="src">[CKE – zasady oceniania 2026, uwaga 3]</span></li>
+    <li><b>Nie ucz się na pamięć gotowych wypracowań</b> (z internetu, od AI, od starszych roczników). Praca z fragmentami odtworzonymi z podręcznika lub innego źródła oznacza unieważnienie egzaminu – nie zdajesz i nie możesz pisać poprawki w sierpniu. <span class="src">[CKE – zasady oceniania 2026, uwaga 12]</span></li>
+  </ul>
+
+  <h2 id="bl-jezyk">Wypracowanie: prosty, poprawny język i zero „wody”</h2>
+  <ul class="tips">
+    <li><b>Trudne słowa bez argumentacji nie dają punktów.</b> Prosty, poprawny język z konkretną sceną jest oceniany wyżej niż „profesorski” styl. Długą pracę bez argumentacji egzaminator rozpoznaje od razu – każde zdanie ma służyć tezie. <span class="src">[egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li><b>Dopasuj język do sytuacji:</b> styl pisany, bez potocznych słów („spoko”, „no i”, „ogarnąć”). CKE wymienia poprawność języka i dostosowanie środków językowych do sytuacji komunikacyjnej wśród głównych trudności 2026 r. (zakres i poprawność języka – 45%). <span class="src">[CKE – sprawozdanie PL 2026, wnioski pkt 6; tabela wyników kryteriów]</span></li>
+    <li><b>Pismo to twój obowiązek:</b> „troska o komunikatywność językową i graficzną jest obowiązkiem nadawcy”. Tekst całkowicie nieczytelny = 0 pkt. Jeśli piszesz bardzo nieczytelnie, zapytaj w szkole o <a href="#dzien-egzaminu/dz-dostosowania">dostosowanie (np. komputer)</a>. <span class="src">[CKE – sprawozdanie PL 2026, wnioski pkt 6; zasady oceniania 2026, uwaga 9]</span></li>
+    <li><b>Po napisaniu przeczytaj całość</b> – egzaminatorka wspomina wpadkę „Wokulski położył się <i>pod</i> tory”. <span class="src">[egzaminator/nauczyciel – I. Kasperek]</span></li>
+  </ul>
+
+  <h2 id="bl-test">Test: najczęstsze straty</h2>
+  <ul class="tips">
+    <li><b>Odpowiedź nieadekwatna do polecenia albo niezgodna z tekstem</b> – główna przyczyna straconych punktów w zadaniach otwartych w 2026 r. Czytaj czasowniki operacyjne. <span class="src">[CKE – sprawozdanie PL 2026, wnioski pkt 2]</span></li>
+    <li><b>Pominięta druga część polecenia.</b> W teście historycznoliterackim polecenia często mają dwie części („określ… i uzasadnij…”, „wyjaśnij… odwołując się do obu tekstów”). Po napisaniu wróć do polecenia i odhacz każdą część. <span class="src">[egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li><b>Termin opisany zamiast nazwany</b> (np. „powtórzenie na początku wersów” zamiast „anafora”) – CKE pisze o „braku umiejętności poprawnego operowania pojęciami”. <span class="src">[CKE – sprawozdanie PL 2026, wnioski pkt 3]</span></li>
+    <li><b>Notatka:</b> stanowiska autorów przepisane jako przykłady zamiast uogólnienia, brak zestawienia, jeden autor dominuje, więcej niż 90 wyrazów. <span class="src">[CKE – sprawozdanie PL 2026, wnioski pkt 1; egzaminator/nauczyciel – W. Trześniowska-Wołowiec]</span></li>
+    <li><b>Puste pole w zadaniu otwartym.</b> Nawet częściowa odpowiedź może dać punkt – nic nie zostawiaj pustego. <span class="src">[zdrowy rozsądek]</span></li>
+  </ul>
+
+  <h2 id="bl-ustny">Ustny: najczęstsze straty</h2>
+  <ul class="tips">
+    <li><b>Brak kontekstu w zadaniu 1.</b> → najwyżej 4 z 8 pkt. <span class="src">[CKE – informator, kryteria części ustnej]</span></li>
+    <li><b>Brak zakończenia</b> – kompozycja to 4 pkt (wstęp, rozwinięcie, zakończenie w obu monologach). <span class="src">[CKE – informator]</span></li>
+    <li><b>Zdawkowe odpowiedzi w rozmowie</b> – rozmowa to 6 pkt; komisja pyta o twoje zdanie, odpowiadaj pełnymi zdaniami z uzasadnieniem. <span class="src">[CKE – informator]</span></li>
+    <li>Technika występu (hasła zamiast zdań, pauza zamiast „yyy”): <a href="#porady-ustny/na-egzaminie">Jak przygotować ustny → Na egzaminie</a>.</li>
+  </ul>
+
+  <h2 id="bl-2026">Prawdziwe błędy z matury 2026 (sprawozdanie CKE)</h2>
+  <ul class="small">
+    <li>„Wokulski jest skąpcem” – błąd kardynalny: Wokulski był bardzo hojny (pomagał Węgiełkowi, Mariannie, Ochockiemu, przepłacił za kamienicę Łęckich).</li>
+    <li>„Wokulski dorobił się majątku, pomagając innym” – nie: majątek zdobył na dostawach dla wojska w czasie wojny rosyjsko-tureckiej i wcześniej dzięki małżeństwu z Małgorzatą Minclową.</li>
+    <li>„Doktor O’Brien” – O’Brien nie jest lekarzem, tylko członkiem Partii Wewnętrznej.</li>
+    <li>„Winston powiedział, że za zdradą stoi Julia” – w Pokoju 101 Winston krzyczy, by kara spadła na Julię, ale nie oskarża jej o spisek.</li>
+    <li>Edelman „trafił do obozu i ratował ludzi przed komorami gazowymi” – pomieszanie z innym utworem; Edelman był w getcie warszawskim.</li>
+    <li>„Powieść tragiczna Sofoklesa pt. Antygona” – Antygona to tragedia (dramat).</li>
+  </ul>
+
+  <h2 id="bl-zeszyt">Zeszyt błędów</h2>
+  <p>Każdy błąd z próbnej matury zapisz według typu zadania i przez 2 tygodnie ćwicz ten typ – zob. <a href="#arkusze/samoocena">Jak sprawdzić próbną maturę</a>. Wróć do zadań: <a href="#wypracowanie">wypracowania</a> · <a href="#notatki">notatki</a> · <a href="#ustny">ustny</a>.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Zadanie</th><th>Co zrobiłem</th><th>Jak powinno być</th><th>Reguła / wniosek</th></tr></thead>
+    <tbody>
+      <tr><td>test, próbna</td><td>opisałem środek zamiast go nazwać</td><td>„apostrofa”</td><td>termin trzeba nazwać, potem wyjaśnić funkcję</td></tr>
+      <tr><td>notatka, próbna</td><td>101 wyrazów</td><td>60–90</td><td>poza limitem treść niżej o poziom – liczyć przed przepisaniem</td></tr>
+      <tr><td>wypracowanie</td><td>kontekst: „Lalka powstała w pozytywizmie”</td><td>kontekst, który coś wyjaśnia</td><td>kontekst ma pogłębiać problem (<a href="#porady-wypracowanie/konteksty">przykłady</a>)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Przykładowe wpisy – nasze, do pokazania formatu.</p>
+  <ul class="tips">
+    <li><b>Raz w tygodniu</b> zasłoń kolumnę „Jak powinno być” i sprawdź się z całego zeszytu. Błąd, który zrobiłeś drugi raz, przenieś do fiszek. <span class="src">[badania – Dunlosky i in. 2013 (testowanie się); zdrowy rozsądek]</span></li>
+  </ul>
+
+  <h3 id="bl-orto">Osobna strona: twoje błędy ortograficzne i interpunkcyjne</h3>
+  <p>Na maturze z polskiego <b>nie ma słowników</b>, a ortografia i interpunkcja to w wypracowaniu 4 pkt (w 2026 r. wykonanie 52% i 47%) plus punkt za poprawność notatki. Dlatego prowadź od grudnia osobną listę.</p>
+  <ul class="tips">
+    <li>Z każdego sprawdzonego wypracowania i notatki wypisz <b>błędną formę → poprawną → regułę</b> (np. <i>nie prawda → nieprawda</i>: „nie” z rzeczownikami piszemy łącznie; brak przecinka przed „że”, „który”, „ponieważ”).</li>
+    <li>Przeglądaj listę co tydzień; słowa pomylone dwa razy wpisz do fiszek.</li>
+    <li>Do 2030 r. możesz pisać według starych albo nowych zasad (reforma od 1.01.2026), byle konsekwentnie w jednej pracy – zapisz, której wersji się trzymasz. <a href="#zasady/zabrac">Szczegóły</a>.</li>
+  </ul>
+  <p class="src">[CKE – Komunikat o przyborach 2027 (brak słowników w F2023); sprawozdanie PL 2026, tabela kryteriów; komunikat CKE o ortografii; zdrowy rozsądek]</p>
+</section>
+
+<!-- ============================ PORADY › JAK SIĘ UCZYĆ I STRES ============================ -->
+<section class="view" id="v-nauka" hidden>
+  <h1>Jak się uczyć i stres</h1>
+  <p class="lead">Jak uczyć się tak, żeby zostało w głowie, jak (nie) używać AI, sen i nerwy, ostatnie dni przed 4 maja, poranek egzaminu i co zrobić, gdy na sali pojawi się pustka w głowie.</p>
+  <p class="see">Zobacz też: <a href="#start/plan">Plan grudzień → maj</a> · <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a> · <a href="#bledy/bl-zeszyt">Zeszyt błędów</a></p>
+  <p class="small muted">Przy każdej radzie jest źródło w nawiasie: <b>[CKE]</b> – dokument CKE; <b>[badania]</b> – praca naukowa; <b>[egzaminator/nauczyciel]</b> – imiennie wskazany egzaminator, nauczyciel albo psycholog; <b>[uczniowie]</b> – rady maturzystów z forów (anegdota, niższa wiarygodność); <b>[zdrowy rozsądek]</b> – nasz wniosek bez osobnego źródła.</p>
+
+  <h2 id="nk-metoda">Metoda: sprawdzaj się zamiast czytać</h2>
+  <ul class="tips">
+    <li><b>Najlepiej działają dwie techniki:</b> <b>sprawdzanie się</b> (arkusze, fiszki, wypisywanie z pamięci) i <b>rozkładanie powtórek w czasie</b> (wracasz do materiału po dniu, po tygodniu, po miesiącu). Podkreślanie i ponowne czytanie dają niewiele. <span class="src">[badania – Dunlosky i in. 2013, <i>Psychological Science in the Public Interest</i>]</span></li>
+    <li><b>Ucz się blokami:</b> ok. 25 min nauki + 5 min przerwy (albo najwyżej 45 min i krótka przerwa); w przerwie wstań, zmień pozycję, rusz się. <span class="src">[egzaminator/nauczyciel – E. Opalko, psycholog (RMF24); dr A. Mościcka-Teske, SWPS; CKE – poradnik „Stres egzaminacyjny” (M. Majorczyk): optymalnie do 45 min]</span></li>
+    <li><b>Plan na tydzień, ale bez perfekcjonizmu:</b> jeden zawalony dzień to nie porażka – wróć do planu następnego dnia. Gdy nie możesz zacząć, wyznacz sobie krótki, określony czas na zadanie albo zrób tylko jedną małą rzecz na start. <span class="src">[egzaminator/nauczyciel – dr A. Mościcka-Teske, SWPS; CKE – poradnik „Stres egzaminacyjny”]</span></li>
+    <li><b>Zeszyt błędów</b> po każdym arkuszu: błąd → poprawnie → reguła; raz w tygodniu sprawdzaj się z całości. <a href="#bledy/bl-zeszyt">Jak go prowadzić</a>. <span class="src">[badania – Dunlosky i in. 2013; zdrowy rozsądek]</span></li>
+    <li><b>Ucz się czasem z kimś</b> (grupa, komunikator) – to pomaga utrzymać nawyk, a tłumaczenie komuś to też sprawdzanie się. <span class="src">[egzaminator/nauczyciel – SWPS]</span></li>
+    <li><b>Bez rozpraszaczy:</b> telefon w innym pokoju, na biurku tylko materiały do jednego przedmiotu. <span class="src">[CKE – poradnik „Stres egzaminacyjny”]</span></li>
+  </ul>
+
+  <h2 id="nk-przedmiot">Na polskim w praktyce</h2>
+  <ul class="tips">
+    <li><b>Karty lektur jako fiszki:</b> zakryj kartę, wypisz z pamięci 8 motywów <i>Lalki</i> ze scenami, dopiero potem sprawdź. Na fiszki (Anki – <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">apps.ankiweb.net</a> – albo kartoniki) przenieś: lektura → motyw → scena, bohaterowie i ich losy, konteksty. 15–20 min dziennie. <span class="src">[badania – Dunlosky i in. 2013; zdrowy rozsądek]</span></li>
+    <li><b>Środki stylistyczne i epoki w fiszkach</b> (środek → definicja → przykład z lektury) – nazwanie środka to najsłabiej robione zadania testu. <a href="#epoki/srodki">Tabela środków</a>. <span class="src">[CKE – sprawozdanie PL 2026, wnioski pkt 3]</span></li>
+    <li><b>Lista własnych błędów ortograficznych</b> – na sali nie będzie słownika. <a href="#bledy/bl-orto">Jak ją prowadzić</a>. <span class="src">[CKE – Komunikat o przyborach 2027]</span></li>
+    <li><b>Konspekty ustne mów bez kartki</b>, z minutnikiem, i nagrywaj się. <a href="#porady-ustny/trening">Jak trenować</a>. <span class="src">[uczniowie/korepetytorka – r/Polska; zdrowy rozsądek]</span></li>
+    <li><b>Mapy motywów w grupie:</b> duży arkusz papieru, motyw w środku (np. „wina i kara”), dookoła lektury, sceny, konteksty i numery pytań jawnych. Jedna mapa obsługuje wypracowanie i kilka zadań ustnych. <span class="src">[uczniowie – r/Polska; egzaminator/nauczyciel – SWPS (nauka z rówieśnikami)]</span></li>
+    <li><b>Wypracowanie co tydzień</b> od stycznia, ręcznie i na czas – sam schemat trzeba wyćwiczyć. <span class="src">[uczniowie – r/studia; zdrowy rozsądek]</span></li>
+  </ul>
+
+  <h2 id="nk-ai">AI: tylko do sprawdzania własnej pracy</h2>
+  <ul class="tips">
+    <li><b>Wklejaj swoją odpowiedź razem z oficjalnymi kryteriami CKE</b> – ramki „Sprawdź z AI” na tej stronie robią to za ciebie. Ocenę traktuj jako wskazówkę: AI myli się zwłaszcza w szczegółach lektur, więc sprawdzaj w tekście (wolnelektury.pl), a raz na kilka tygodni daj pracę nauczycielowi. <span class="src">[uczniowie – r/PolskaNaLuzie; zdrowy rozsądek]</span></li>
+    <li><b>Nie ucz się na pamięć tekstów wygenerowanych przez AI ani gotowych wypracowań.</b> Egzaminatorzy rozpoznają składnię tekstów AI, a praca z fragmentami odtworzonymi z innego źródła oznacza unieważnienie egzaminu (bez prawa do poprawki w sierpniu). Ucz się scen, argumentów i zwrotów – nie całych tekstów. <span class="src">[egzaminator/nauczyciel – I. Kasperek; CKE – zasady oceniania 2026, arkusz 2, uwaga 12]</span></li>
+  </ul>
+
+  <h2 id="nk-zdrowie">Sen, ruch, jedzenie, pomoc</h2>
+  <ul class="tips">
+    <li><b>Sen utrwala to, czego uczyłeś się w ciągu dnia</b> – niewyspany gorzej się skupiasz i zapamiętujesz. Nie zarywaj nocy, szczególnie przed egzaminem. <span class="src">[CKE – poradnik „Stres egzaminacyjny” (M. Majorczyk)]</span></li>
+    <li><b>Codziennie choć 30 minut ruchu</b>, regularne posiłki, woda; każdego dnia chwila na coś przyjemnego. <span class="src">[CKE – poradnik „Stres egzaminacyjny”]</span></li>
+    <li>Udawanie, że „w ogóle się nie stresuję”, i odkładanie nauki może skończyć się lawiną napięcia pod koniec – lepiej mały krok codziennie. <span class="src">[egzaminator/nauczyciel – SWPS]</span></li>
+    <li><b>Panika, bezsenność, „wszystko wylatuje z głowy”</b> – to sygnał, żeby odpocząć i porozmawiać z psychologiem lub pedagogiem szkolnym. Prośba o pomoc to dobra strategia, nie słabość. <span class="src">[egzaminator/nauczyciel – SWPS; CKE – poradnik „Stres egzaminacyjny”]</span></li>
+    <li>CKE ma bezpłatne materiały o stresie egzaminacyjnym: poradnik i „narzędziownik” z ćwiczeniami (oddech, relaksacja, kwestionariusz poziomu stresu) – <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/materialy-dodatkowe/stres-egzaminacyjny-materialy-dla-uczniow-rodzicow-i-nauczycieli/" target="_blank" rel="noopener">cke.gov.pl → materiały dodatkowe → stres egzaminacyjny</a>. <span class="src">[CKE]</span></li>
+  </ul>
+
+  <h2 id="nk-ostatnie">Ostatnie dni i poranek egzaminu</h2>
+  <ul class="tips">
+    <li><b>Ostatni duży trening do 30 kwietnia</b> (generalna próba 26.04). Majówkę 1–3 maja przeznacz na odpoczynek i zmianę otoczenia – polski jest zaraz po niej, 4 maja. Nauka „do ostatniej chwili” przy silnym napięciu niewiele daje. <span class="src">[egzaminator/nauczyciel – E. Opalko (RMF24); zdrowy rozsądek]</span></li>
+    <li><b>Ostatni tydzień bez nowego materiału:</b> karty lektur A, szablony wstępu i zakończenia, lista błędów. <span class="src">[egzaminator/nauczyciel – E. Opalko, I. Kasperek]</span></li>
+    <li><b>Dzień przed (3 maja):</b> „wypocznij, obejrzyj komedię”, spacer, wcześniej spać. Nie jedz nic, czego wcześniej nie jadłeś; nie bierz „wspomagaczy pamięci” ani syropów na etanolu – egzaminatorka pamięta zdających, którzy po syropie z lecytyną „nie wiedzieli, jak się nazywają”. Odetnij się od mediów społecznościowych i „przewidywanych tematów” – co roku krążą fałszywe przecieki. <span class="src">[egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li>Wieczorem przygotuj dokument ze zdjęciem, 2–3 czarne długopisy, wodę (<a href="#dzien-egzaminu/dz-zabrac">lista</a>). Przed snem ćwiczenie oddechowe, np. oddychanie przeponą albo 4-7-8. <span class="src">[CKE – „Narzędziownik”, ćwiczenia oddechowe nr 3 i 7]</span></li>
+    <li><b>Rano:</b> dobre, znane śniadanie; oddychanie przeponą; myśl o „zebraniu się”, nie o strachu; ta sama, znana droga do szkoły. <span class="src">[egzaminator/nauczyciel – E. Opalko; I. Kasperek]</span></li>
+    <li>Kawa w zwykłej dla ciebie ilości, bez energetyków i bez „dopalania się” przed wejściem. <span class="src">[zdrowy rozsądek – wypowiedzi psychologa o kofeinie nie udało się zweryfikować u źródła]</span></li>
+    <li><b>Najwięcej stresu jest przed pierwszym egzaminem i w pierwszych minutach</b> – a polski jest pierwszy. Potem idzie łatwiej. <span class="src">[CKE – poradnik „Stres egzaminacyjny”: najwyższy lęk na początku egzaminu; uczniowie – r/Polska]</span></li>
+    <li><b>Ustny</b> (dzień ustala szkoła, 7–29 maja): dzień wcześniej 2–3 konspekty na głos, nie cała lista; wyśpij się.</li>
+  </ul>
+
+  <h2 id="nk-sala">Pustka w głowie na sali</h2>
+  <ul class="tips">
+    <li><b>Przekieruj uwagę na coś prostego:</b> policz coś (np. wyrazy w poleceniu), zrób „skan ciała” od stóp do głowy, poklep się naprzemiennie po udach. Przećwicz to wcześniej, w domu. <span class="src">[egzaminator/nauczyciel – dr A. Mościcka-Teske, SWPS]</span></li>
+    <li><b>Oddech „1-2-3 / 4-5-6-7”:</b> w myślach „1, 2, 3” – wdech nosem; „4, 5, 6, 7” – wydech nosem; kilka razy, aż złapiesz wolny rytm. To ćwiczenie z narzędziownika CKE, które można robić na sali. <span class="src">[CKE – „Narzędziownik”, ćwiczenie oddechowe nr 5]</span></li>
+    <li><b>Zamień czarną myśl na polecenie:</b> „Nie mogę sobie nic przypomnieć” → „Zwolnij, przypomnij sobie, co możesz; jeśli nic – przejdź do następnego zadania”. „Zaczyna mi brakować czasu” → „Czas płynie jak zwykle, rób po kolei to, co możesz”. „Wychodzę” → „Skup się na kolejnym pytaniu”. <span class="src">[CKE – poradnik „Stres egzaminacyjny”, tabela 2 (technika „STOP”)]</span></li>
+    <li><b>W teście:</b> utknąłeś – zaznacz zadanie, idź dalej, wróć na końcu; nic nie zostawiaj pustego. <a href="#egzamin/taktyka">Taktyka na sali</a>.</li>
+    <li><b>Na ustnym:</b> cisza nie jest błędem – zamiast „yyy” zrób pauzę i spójrz na kartkę. <a href="#porady-ustny/na-egzaminie">Technika występu</a>. <span class="src">[egzaminator/nauczyciel – U. Mojkowska-Kuklińska]</span></li>
+  </ul>
+  <p class="small muted">Źródła: Dunlosky J. i in. (2013), <a href="https://www.psychologicalscience.org/publications/journals/pspi/learning-techniques.html" target="_blank" rel="noopener">Improving Students' Learning With Effective Learning Techniques</a>; CKE – <a href="https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/materialy-dodatkowe/stres-egzaminacyjny-materialy-dla-uczniow-rodzicow-i-nauczycieli/" target="_blank" rel="noopener">Stres egzaminacyjny: poradnik i narzędziownik dla ósmoklasistów i maturzystów</a> (oprac. dr M. Majorczyk); E. Opalko – <a href="https://www.rmf24.pl/fakty/news-jak-sie-odstresowac-tuz-przed-matura-ekspertka-zdradza-sposo,nId,7951106" target="_blank" rel="noopener">RMF24</a>; dr A. Mościcka-Teske – <a href="https://www.swps.pl/images/MATURA/notatki-2024-2025/Jak-nie-panikowac-na-100-dni-przed-matura-Uniwersytet-SWPS.pdf" target="_blank" rel="noopener">SWPS, „Jak nie panikować na 100 dni przed maturą”</a>; I. Kasperek – <a href="https://www.ansleszno.pl/DATA/Podcast%20I.%20Kasperek.pdf" target="_blank" rel="noopener">podcast ANS Leszno (transkrypcja)</a>; U. Mojkowska-Kuklińska – <a href="https://wydarzenia.interia.pl/matura/news-matura-ustna-z-polskiego-przed-toba-polonistka-rzuca-kola-ra,nId,6766799" target="_blank" rel="noopener">Interia</a>.</p>
+</section>
+
+<!-- ============================ ŚCIĄGI › KARTY LEKTUR ============================ -->
+<section class="view" id="v-lektury" hidden>
+  <h1>Karty lektur</h1>
+  <p class="lead">Karta = streszczenie, bohaterowie, 8–10 motywów z konkretną sceną, 2 konteksty, pytania jawne i tematy, do których pasuje. Postęp: <span class="progress" data-progress="pol:lektury:"></span></p>
+  <p class="see">Zobacz też: <a href="#wypracowanie">Wypracowania – 14 tematów</a> · <a href="#ustny">Ustny – 76 pytań jawnych</a> · <a href="#porady-wypracowanie/konteksty">Jak działają konteksty</a></p>
+  <div class="note warn"><p><b>Zasada bezpieczeństwa:</b> karty zawierają tylko pewne, dobrze znane fakty. Cytaty w cudzysłowie są sprawdzone w pełnym tekście; reszta to parafrazy. Lektury oznaczone „w całości” grożą błędem kardynalnym. Te, na których oprzesz wypracowanie, przeczytaj w całości, a kartę traktuj jako powtórkę; streszczenie wystarczy do powtórki i do testu, ale nie do argumentacji. Nie dopisuj zdarzeń, których w utworze nie ma. Pełne teksty wielu lektur: <a href="https://wolnelektury.pl" target="_blank" rel="noopener">wolnelektury.pl</a>.</p></div>
+  <p class="small">Grupy: <a href="#lektury/tier-a">A</a> (wypracowanie + ustny + test) · <a href="#lektury/tier-b">B</a> · <a href="#lektury/tier-c">C</a>. Priorytet wynika z liczby pytań jawnych, obecności w teście i tego, po co sięgali zdający w latach 2025–2026.</p>
+  <ul class="tips small">
+    <li><b>Lalkę opanuj najlepiej</b> – egzaminatorka nazywa ją lekturą, w której „wszystko jest”: miłość i małżeństwo, pieniądze, praca, społeczeństwo, psychologia. Pasuje do niemal każdego tematu. <span class="src">[egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li>Do wypracowania wystarczą 3–4 lektury-klucze, ale <b>test historycznoliteracki może sięgnąć po każdą lekturę obowiązkową</b> – także Moliera, Szekspira, barok i Krasickiego. Przejrzyj przynajmniej fabułę, główne wydarzenia i postaci wszystkich (grupy B i C). <span class="src">[egzaminator/nauczyciel – I. Kasperek]</span></li>
+    <li>Karty to też gotowe fiszki: zakryj kartę i wypisz z pamięci motywy ze scenami, potem sprawdź (<a href="#nauka/nk-przedmiot">jak</a>).</li>
+  </ul>
+  <h2 id="tier-a">Grupa A – znać bardzo dobrze</h2>
+  <div id="lek-A"></div>
+  <h2 id="tier-b">Grupa B – znać dobrze</h2>
+  <div id="lek-B"></div>
+  <h2 id="tier-c">Grupa C – fabuła i jedno zagadnienie</h2>
+  <div id="lek-C"></div>
+</section>
+
+<!-- ============================ ŚCIĄGI › EPOKI I ŚRODKI ============================ -->
+<section class="view" id="v-epoki" hidden>
+  <h1>Epoki i środki stylistyczne</h1>
+  <p class="lead">Ściągi do części 2. testu: epoki, 20 środków stylistycznych i utwory poetyckie wymienione w informatorze.</p>
+  <p class="see">Zobacz też: <a href="#porady-test/czesc2">Jak rozwiązywać test – część 2.</a> · <a href="#lektury">Karty lektur</a></p>
+  <div class="note"><p><b>Zrób z tych tabel fiszki</b> (środek → definicja → przykład z lektury; epoka → 3 cechy → 2 utwory) i powtarzaj codziennie po kilka minut. Nazwanie środka stylistycznego to najsłabiej rozwiązywane zadania testu (37–40%), a CKE w 2026 r. pisze o „braku umiejętności poprawnego operowania pojęciami” historycznoliterackimi i teoretycznoliterackimi. <span class="src">[CKE – sprawozdanie PL 2026, wnioski pkt 3; badania – Dunlosky i in. 2013; zdrowy rozsądek]</span></p></div>
+  <h2 id="epoki">Ściąga z epok</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Epoka</th><th>Cechy</th><th>Przykłady</th></tr></thead>
+    <tbody>
+      <tr><td><b>Antyk</b></td><td>mimesis (naśladowanie), harmonia, kalokagatia, fatum, gatunki: epos, tragedia; Biblia – źródło motywów</td><td>Homer, Iliada; Sofokles, Antygona</td></tr>
+      <tr><td><b>Średniowiecze</b> (V–XV w.)</td><td>teocentryzm, uniwersalizm, memento mori, danse macabre, wzorce osobowe (rycerz, święty, władca), anonimowość</td><td>Bogurodzica; Lament świętokrzyski; Pieśń o Rolandzie; Rozmowa Mistrza Polikarpa ze Śmiercią</td></tr>
+      <tr><td><b>Renesans</b> (w Polsce XVI w.)</td><td>humanizm, antropocentryzm, powrót do antyku, stoicyzm i epikureizm, harmonia</td><td>J. Kochanowski, Pieśni, Treny; W. Szekspir, Makbet</td></tr>
+      <tr><td><b>Barok</b> (XVII w.)</td><td>kontrast, niepokój, vanitas, koncept, marinizm, zaskakujące metafory</td><td>J. A. Morsztyn (np. Do trupa); D. Naborowski, Krótkość żywota; Molier, Skąpiec (klasycyzm francuski)</td></tr>
+      <tr><td><b>Oświecenie</b> (w Polsce 1764–1822)</td><td>rozum, dydaktyzm, krytyka wad, klasycyzm, sentymentalizm, satyra, bajka</td><td>I. Krasicki, Satyry, Bajki, Hymn do miłości ojczyzny</td></tr>
+      <tr><td><b>Romantyzm</b> (1822–1863)</td><td>uczucie i wiara ponad rozum, ludowość, bohater romantyczny (samotny buntownik), mesjanizm, prometeizm, dramat romantyczny</td><td>A. Mickiewicz, Romantyczność, Dziady cz. III, Pan Tadeusz; J. Słowacki, Kordian, Testament mój</td></tr>
+      <tr><td><b>Pozytywizm</b> (1864–ok. 1890)</td><td>scjentyzm, praca organiczna i u podstaw, utylitaryzm, realizm, powieść</td><td>B. Prus, Lalka; H. Sienkiewicz, Potop; (realizm rosyjski) F. Dostojewski, Zbrodnia i kara</td></tr>
+      <tr><td><b>Młoda Polska</b> (1890–1918)</td><td>dekadentyzm, pesymizm (Schopenhauer), symbolizm, impresjonizm, sztuka dla sztuki, chłopomania</td><td>K. Przerwa-Tetmajer (np. Koniec wieku XIX); S. Wyspiański, Wesele; W. S. Reymont, Chłopi</td></tr>
+      <tr><td><b>Dwudziestolecie</b> (1918–1939)</td><td>radość z niepodległości i rozczarowanie, awangarda, groteska, katastrofizm</td><td>S. Żeromski, Przedwiośnie; W. Gombrowicz, Ferdydurke</td></tr>
+      <tr><td><b>Wojna i okupacja</b></td><td>pokolenie Kolumbów, literatura obozowa i świadectwa, katastrofizm, behawioryzm</td><td>T. Borowski, Proszę państwa do gazu; K. K. Baczyński (liryki)</td></tr>
+      <tr><td><b>Po 1945 / PRL i emigracja</b></td><td>rozrachunek z wojną, totalitaryzm, literatura faktu, groteska polityczna, parabola</td><td>G. Herling-Grudziński, Inny świat; H. Krall, Zdążyć przed Panem Bogiem; S. Mrożek, Tango; (świat.) A. Camus, Dżuma; G. Orwell, Rok 1984</td></tr>
+      <tr><td><b>Po 1989</b></td><td>transformacja, pamięć miejsc, pogranicze, reportaż</td><td>A. Stasiuk, Miejsce; O. Tokarczuk, Profesor Andrews w Warszawie; M. Nowakowski, Górą „Edek”; R. Kapuściński, Podróże z Herodotem</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="srodki">Środki stylistyczne (20)</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Środek</th><th>Na czym polega</th><th>Przykład</th></tr></thead>
+    <tbody>
+      <tr><td>epitet</td><td>określenie rzeczownika (zwykle przymiotnik)</td><td>„Orszulo moja <i>wdzięczna</i>” (Tren X)</td></tr>
+      <tr><td>porównanie</td><td>zestawienie dwóch rzeczy przez „jak”, „niby”, „jakby”</td><td>„Jak kamienie, przez Boga rzucane na szaniec!” (Słowacki, Testament mój)</td></tr>
+      <tr><td>metafora (przenośnia)</td><td>połączenie słów dające nowe, przenośne znaczenie</td><td>„szkieletów ludy” – ludzie bez ducha (Oda do młodości)</td></tr>
+      <tr><td>personifikacja (uosobienie)</td><td>nadanie cech ludzkich zwierzętom, rzeczom, pojęciom</td><td>Śmierć rozmawiająca z Polikarpem</td></tr>
+      <tr><td>ożywienie (animizacja)</td><td>nadanie rzeczom cech istot żywych</td><td>„Wyje ogień” (Białoszewski)</td></tr>
+      <tr><td>apostrofa</td><td>bezpośredni, uroczysty zwrot do kogoś/czegoś</td><td>„Święta miłości kochanej ojczyzny” (Krasicki); „Szkoda, Polaku” (Pieśń V ks. II)</td></tr>
+      <tr><td>pytanie retoryczne</td><td>pytanie, na które nie oczekuje się odpowiedzi</td><td>„Chcemy sobie być radzi?” (Pieśń IX)</td></tr>
+      <tr><td>wykrzyknienie</td><td>zdanie wykrzyknikowe wyrażające emocje</td><td>„Hu ha, hu ha!” (W. Pol, Sygnał)</td></tr>
+      <tr><td>anafora</td><td>powtórzenie tego samego słowa na początku wersów/zdań</td><td>„obejrzyj się / obejrzyj siebie” (Pasierb)</td></tr>
+      <tr><td>wyliczenie</td><td>szereg wyrazów lub zdań wymienionych po kolei</td><td>„zatrzymaj się / obejrzyj się / … / zobacz… / powąchaj… / dotknij…” (Pasierb)</td></tr>
+      <tr><td>oksymoron</td><td>połączenie słów o przeciwstawnych znaczeniach</td><td>„żywy trup”, „wymowne milczenie”</td></tr>
+      <tr><td>antyteza (kontrast)</td><td>przeciwstawienie dwóch myśli</td><td>„Czucie i wiara” wobec „mędrca szkiełko i oko” (Romantyczność)</td></tr>
+      <tr><td>hiperbola</td><td>celowa przesada</td><td>„morze łez”, „czekam całą wieczność”</td></tr>
+      <tr><td>ironia</td><td>wypowiedź, której prawdziwy sens jest odwrotny do dosłownego</td><td>Do króla Krasickiego – „zarzuty”, które są pochwałą</td></tr>
+      <tr><td>peryfraza (omówienie)</td><td>opisowe nazwanie czegoś zamiast nazwy</td><td>„mędrca szkiełko i oko” = nauka, rozum</td></tr>
+      <tr><td>symbol</td><td>znak o wielu, nieostrych znaczeniach</td><td>złoty róg, Chochoł (Wesele)</td></tr>
+      <tr><td>alegoria</td><td>obraz o jednym, umownym znaczeniu</td><td>zwierzęta w bajkach Krasickiego = ludzkie wady</td></tr>
+      <tr><td>neologizm</td><td>nowo utworzony wyraz (lub nowe znaczenie starego)</td><td>„nowomowa”; „chmura” jako miejsce przechowywania danych (neologizm znaczeniowy – matura 2026)</td></tr>
+      <tr><td>archaizm</td><td>wyraz lub forma dawna</td><td>„Bogurodzica dziewica, Bogiem sławiena Maryja”</td></tr>
+      <tr><td>równoważnik zdania / elipsa</td><td>wypowiedzenie bez orzeczenia, pominięcie wyrazu</td><td>„Lecimy. Boso. Ogrodową. Barykada.” (Białoszewski)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Cytaty w tabeli sprawdzone w pełnych tekstach (wolnelektury.pl) lub w zbiorze zadań CKE; przykłady bez autora to zwroty ogólne.</p>
+
+  <h2 id="kochanowski-test">Utwory poetyckie wymienione w informatorze (trzeba je znać)</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Utwór</th><th>Co trzeba wiedzieć</th></tr></thead>
+    <tbody>
+      <tr><td><b>Bogurodzica</b></td><td>Najstarsza polska pieśń religijna (średniowiecze), śpiewana przez rycerstwo; prośba do Maryi i Jana Chrzciciela o wstawiennictwo u Chrystusa (układ deesis); archaizmy: „Bogurodzica dziewica, Bogiem sławiena Maryja”.</td></tr>
+      <tr><td><b>Pieśń IX ks. I</b> (Kochanowski)</td><td>„Chcemy sobie być radzi?” – epikurejska radość chwili + stoicki spokój wobec Fortuny („Jakoby umiał szczęście i nieszczęście znosić”).</td></tr>
+      <tr><td><b>Pieśń V ks. II</b> (Kochanowski)</td><td>O spustoszeniu Podola przez Tatarów: „Wieczna sromota i nienagrodzona / Szkoda, Polaku” – wyrzut wobec szlachty, wezwanie do obrony ojczyzny.</td></tr>
+      <tr><td><b>Tren IX</b></td><td>„Kupić by cię, mądrości, za drogie pieniądze” – rozczarowanie filozofią (stoicyzmem), która nie chroni przed bólem.</td></tr>
+      <tr><td><b>Tren X</b></td><td>„Orszulo moja wdzięczna, gdzieś mi się podziała?” – ojciec pyta, gdzie jest zmarła córka (niebo, raj, wyspy szczęśliwe); zwątpienie.</td></tr>
+      <tr><td><b>Tren XI</b></td><td>„«Fraszka cnota», powiedział Brutus porażony” – kryzys wartości: cnota i rozum nie chronią przed nieszczęściem.</td></tr>
+      <tr><td><b>Hymn do miłości ojczyzny</b> (Krasicki)</td><td>„Święta miłości kochanej ojczyzny, / Czują cię tylko umysły poczciwe!” – miłość ojczyzny jako wartość, dla której warto cierpieć i umrzeć (oświecenie).</td></tr>
+      <tr><td><b>Oda do młodości</b> (Mickiewicz)</td><td>Manifest młodości i czynu, kontrast młodych i starych („Bez serc, bez ducha, — to szkieletów ludy!”), wezwanie do wspólnego działania; przełom klasycyzmu i romantyzmu.</td></tr>
+      <tr><td><b>Testament mój</b> (Słowacki)</td><td>Poeta żegna się z przyjaciółmi („Żyłem z wami, cierpiałem i płakałem z wami”), wzywa do poświęcenia: „Lecz zaklinam: niech żywi nie tracą nadziei” – idea ofiary dla ojczyzny („Jak kamienie, przez Boga rzucane na szaniec!”).</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Źródło listy: Informator CKE od 2024/2025, tabela 6. Cytaty sprawdzone na wolnelektury.pl.</p>
+
+</section>
+
+<!-- ============================ ŚCIĄGI › ZASADY OCENIANIA ============================ -->
+<section class="view" id="v-zasady" hidden>
+  <h1>Zasady oceniania w pigułce</h1>
+  <p class="lead">Limity wyrazów, automatyczne straty, zasady zapisu i kryteria CKE dla wypracowania, notatki i ustnego – w jednym miejscu.</p>
+  <p class="see">Zobacz też: <a href="#egzamin">Jak wygląda egzamin</a> · <a href="#bledy">Najczęstsze błędy</a></p>
+  <h2 id="z-limity">Limity wyrazów</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Zadanie</th><th>Limit</th><th>Co się dzieje poza limitem</th></tr></thead>
+    <tbody>
+      <tr><td><a href="#wypracowanie">Wypracowanie</a></td><td>min. 300 wyrazów (najlepiej 400–500)</td><td>mniej niż 300 → 0 pkt za kompozycję i język (tracisz do 18 pkt)</td></tr>
+      <tr><td><a href="#notatki">Notatka syntetyzująca</a></td><td>60–90 wyrazów</td><td>poza 60–90 → treść niżej o jeden poziom</td></tr>
+    </tbody>
+  </table></div>
+  <h2 id="pulapki">Automatyczne straty – czego nie wolno</h2>
+  <div class="note bad">
+    <ul>
+      <li><b>Brak lektury obowiązkowej z listy w arkuszu</b> (albo tylko informacyjna wzmianka bez zdania analitycznego) → <b>0 pkt za całe wypracowanie</b>.</li>
+      <li><b>Błąd kardynalny</b> – pomylenie głównych wątków lub losów głównych bohaterów lektury czytanej w całości (np. Lalka, Dżuma, Antygona) → <b>0 pkt</b>. Dotyczy też lektury przywołanej tylko jako kontekst.</li>
+      <li><b>Praca nie na temat, w punktach / w formie planu albo nieargumentacyjna</b> → 0 pkt.</li>
+      <li><b>Mniej niż 300 wyrazów</b> → 0 pkt za kompozycję i język (tracisz do 18 pkt).</li>
+      <li><b>Streszczanie zamiast argumentowania</b> – utwór tylko streszczony jest „niefunkcjonalny”, czyli prawie nic nie daje.</li>
+      <li><b>Każdy błąd rzeczowy −1 pkt</b> (pomylone imię bohatera, zły fakt, błędny cytat w cudzysłowie, „narrator wiersza”).</li>
+      <li>Przepisane fragmenty arkusza bez komentarza → 0 pkt; tekst odtworzony z internetu / podręcznika → unieważnienie egzaminu.</li>
+      <li><b>Ustny bez kontekstu</b> w zadaniu 1. → najwyżej 4 z 8 pkt.</li>
+    </ul>
+  </div>
+
+  <h2 id="zabrac">Zapis odpowiedzi i pisownia</h2>
+  <ul>
+    <li>Dokument ze zdjęciem, 2 długopisy z <b>czarnym</b> tuszem. Nie wolno używać korektora – błędy wyraźnie przekreślaj.</li>
+    <li><b>Na maturze z polskiego w Formule 2023 nie ma słowników</b> – ani na pisemnym, ani na ustnym. Słownik ortograficzny i słownik poprawnej polszczyzny są w komunikacie o przyborach tylko w części o starej Formule 2015; w Formule 2023 słowniki (języka polskiego i wyrazów obcych) dostają wyłącznie osoby niesłyszące w ramach dostosowania. Ortografię i interpunkcję musisz mieć w głowie – od grudnia prowadź <a href="#bledy/bl-orto">listę własnych błędów ortograficznych</a>. <span class="src">[CKE – Komunikat o przyborach 2027, „Egzamin maturalny w Formule 2023” pkt 1–3; Informacja o EM 2027, pkt 14.1.1 lit. b i 20.5]</span></li>
+    <li>Długopisy zmazywalne/ścieralne są zakazane. <span class="src">[CKE – Komunikat o przyborach 2027, przypis 6]</span></li>
+    <li>Telefon zostaje poza salą. <b>Brudnopis nie jest oceniany</b> – wypracowanie przepisz w miejsce na odpowiedź.</li>
+    <li><b>Pisz czytelnie.</b> W sprawozdaniu za 2026 r. CKE zwraca uwagę na coraz gorszą czytelność pisma; tekst całkowicie nieczytelny = 0 pkt.</li>
+    <li>W latach 2026–2030 poprawna jest pisownia według starych i nowych zasad (reforma od 1.01.2026), byle konsekwentnie w jednej pracy.</li>
+  </ul>
+  <p class="small">Cała procedura dnia egzaminu (co zabrać, spóźnienie, kompletność arkusza, komunikat 10 min przed końcem, choroba, wgląd): <a href="#dzien-egzaminu">Dzień egzaminu i procedury</a>.</p>
+  <p class="small muted">Źródła: Informator CKE od 2024/2025 (tabele 5–7); <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820_E8_EM_Komunikat_o_przyborach_2027_fin.pdf" target="_blank" rel="noopener">komunikat dyrektora CKE o przyborach 2027 (20.08.2026)</a>; <a href="https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/komunikaty/2026_2027/20260820%20EM%202027%20Informacja%20fin%20p3_261009.pdf" target="_blank" rel="noopener">Informacja o sposobie organizacji i przeprowadzania EM w 2027 r.</a>; komunikat CKE o ortografii 2026–2030.</p>
+
+  <h2 id="kryteria">Kryteria: wypracowanie</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Kryterium</th><th class="num">Pkt</th><th>Co trzeba zrobić</th></tr></thead>
+    <tbody>
+      <tr><td>1. Warunki formalne</td><td class="num">1</td><td>Lektura z listy (min. jedno zdanie analityczne o niej), bez błędu kardynalnego, na temat, argumentacja (min. jeden akapit). <b>0 tutaj = 0 za całość.</b></td></tr>
+      <tr><td>2. Kompetencje literackie i kulturowe (KLiK)</td><td class="num">16</td><td>Dwa utwory wykorzystane „w pełni funkcjonalnie” (sceny i sensy, które naprawdę dowodzą tezy), bogata argumentacja, <b>2 konteksty pogłębiające</b> problem. −1 za każdy błąd rzeczowy.</td></tr>
+      <tr><td>3a. Struktura</td><td class="num">3</td><td>Wstęp – rozwinięcie – zakończenie w dobrych proporcjach, akapity, układ problemowy.</td></tr>
+      <tr><td>3b. Spójność</td><td class="num">3</td><td>Logika, akapity wynikają z siebie, zakończenie pasuje do wstępu (max 2 usterki = 3 pkt).</td></tr>
+      <tr><td>3c. Styl</td><td class="num">1</td><td>Styl pisany, bez potocznego „no i”, „spoko”.</td></tr>
+      <tr><td>4a. Zakres i poprawność języka</td><td class="num">7</td><td>Różne konstrukcje (min. 4 typy zdań: pojedyncze, złożone, wielokrotnie złożone, imiesłowowy równoważnik, pytanie…), bogate słownictwo; do 5 błędów językowych = 7 pkt.</td></tr>
+      <tr><td>4b. Ortografia</td><td class="num">2</td><td>Max 1 błąd = 2 pkt, 2–4 błędy = 1 pkt.</td></tr>
+      <tr><td>4c. Interpunkcja</td><td class="num">2</td><td>Max 8 błędów = 2 pkt, 9–16 = 1 pkt.</td></tr>
+    </tbody>
+  </table></div>
+  <details><summary><span>Pełna treść kryteriów CKE (tak, jak trafiają do polecenia dla AI)</span></summary><div class="body"><div class="srctext" id="crit-essay-full"></div></div></details>
+
+  <h2 id="kryteria-notatka">Kryteria: notatka syntetyzująca</h2>
+  <p>3 pkt za treść (stanowisko każdego autora, zestawienie, spójność, 60–90 wyrazów) + 1 pkt za poprawność (max 2 błędy). Metoda: <a href="#porady-test/notatka">Notatka – metoda</a>.</p>
+  <details><summary><span>Kryteria CKE notatki (pełne)</span></summary><div class="body"><div class="srctext" id="crit-note-full"></div></div></details>
+
+  <h2 id="kryteria-ustny">Kryteria: ustny</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Kryterium</th><th class="num">Pkt</th></tr></thead>
+    <tbody>
+      <tr><td>Aspekt merytoryczny monologu – zadanie 1.</td><td class="num">8</td></tr>
+      <tr><td>Aspekt merytoryczny monologu – zadanie 2.</td><td class="num">8</td></tr>
+      <tr><td>Kompozycja monologów (wstęp – rozwinięcie – zakończenie; 2 + 2)</td><td class="num">4</td></tr>
+      <tr><td>Aspekt merytoryczny rozmowy</td><td class="num">6</td></tr>
+      <tr><td>Zakres i poprawność języka (monolog + rozmowa)</td><td class="num">4</td></tr>
+      <tr><td><b>Razem / próg zdania</b></td><td class="num"><b>30 / 9</b></td></tr>
+    </tbody>
+  </table></div>
+  <div class="note bad"><p><b>Najważniejsza zasada zadania 1.:</b> „temat + lektura + <b>kontekst</b>” daje pułap 8 pkt. <b>Bez kontekstu – najwyżej 4 pkt.</b> Na ustnym wystarczy kontekst „przynajmniej częściowo funkcjonalny” – trafnie przywołany fakt (historia, inny utwór, biografia, Biblia, film…). Błąd kardynalny albo 3 poważne błędy rzeczowe = 0 pkt za zadanie.</p></div>
+  <details><summary><span>Pełne kryteria CKE zadania 1. i 2.</span></summary><div class="body"><div class="srctext" id="crit-oral-full"></div></div></details>
+  <p class="small muted">Źródło: Informator CKE od roku szkolnego 2024/2025, s. 16–26.</p>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    Nieoficjalna strona do nauki. Arkusze, zasady oceniania, lista zadań jawnych i zbiór zadań ustnych: Centralna Komisja Egzaminacyjna (<a href="https://cke.gov.pl">cke.gov.pl</a>). Teksty lektur do sprawdzania: <a href="https://wolnelektury.pl">wolnelektury.pl</a>. Opracowania lektur i metody to własne materiały, nie stanowisko CKE.
+  </div>
+</footer>
+
+<script src="../shared/palettes.js"></script>
+<script src="../shared/site.js"></script>
+<script src="data/nav.js"></script>
+<script src="data/kryteria.js"></script>
+<script src="data/wypracowania.js"></script>
+<script src="data/notatki.js"></script>
+<script src="data/lektury.js"></script>
+<script src="data/jawne-lista.js"></script>
+<script src="data/ustny.js"></script>
+<script src="data/render.js"></script>
+<script src="data/arkusze.js"></script>
+<script src="data/rok.js"></script>
+<script>
+(function () {
+  "use strict";
+  /* arkusze */
+  var box = document.getElementById("arkusze-list");
+  var notes = { "2023-05": "Tematy: Człowiek – istota pełna sprzeczności / bohater dla drugiego człowieka. Notatka: masowa turystyka.",
+    "2023-12": "Tematy: idealizowanie rzeczywistości / tradycja a nowe drogi. Notatka: słowo pisane.",
+    "2024-05": "Tematy: bunt / relacja z drugą osobą. Notatka: człowiek wobec czasu.",
+    "2024-12": "Tematy: miłość do ojczyzny / decydowanie o losie. Notatka: matematyczność świata.",
+    "2025-05": "Tematy: źródło nadziei / błędna ocena sytuacji. Notatka: odkrywanie kosmosu.",
+    "2026-03": "Tematy: decyzja jednostki a społeczność / prawda jako wyzwanie. Notatka: nuda.",
+    "2026-05": "Tematy: wpływ pracy / jak postrzegają nas inni. Notatka: nośniki informacji." };
+  var views = {};
+  POL_EXAMS.forEach(function (x) { views[x.id] = x.view; });
+  box.innerHTML = POL_PAPERS.map(function (p) {
+    var f = p.file || p.id, e = M27.esc;
+    return '<div class="card" id="a-' + p.id + '"><div class="card-head"><h3>' + e(p.name) + '</h3></div>' +
+      '<p class="small muted">' + e(notes[p.id] || "") + '</p>' +
+      '<div class="files"><a href="pdf/' + f + '-arkusz-cz1.pdf" target="_blank" rel="noopener">arkusz 1 (testy)</a>' +
+      '<a href="pdf/' + f + '-zasady-cz1.pdf" target="_blank" rel="noopener">zasady 1</a>' +
+      '<a href="pdf/' + f + '-arkusz-cz2.pdf" target="_blank" rel="noopener">arkusz 2 (wypracowanie)</a>' +
+      '<a href="pdf/' + f + '-zasady-cz2.pdf" target="_blank" rel="noopener">zasady 2</a></div>' +
+      '<p class="small"><a href="#' + views[p.id] + '"><b>Pełny arkusz z rozwiązaniami i zegarem →</b></a> · <a href="#wypracowanie/arkusz-' + p.id + '">tematy z AI</a> · <a href="#notatki/n-' + p.id + '">notatka z AI</a></p>' +
+      '<label class="done-toggle"><input type="checkbox" data-done="pol:arkusz:' + p.id + '"> Zrobiony na czas</label></div>';
+  }).join("");
+  document.getElementById("crit-essay-full").textContent = POL_CRIT.essay;
+  document.getElementById("crit-note-full").textContent = POL_CRIT.notatka;
+  document.getElementById("crit-oral-full").textContent = POL_CRIT.oral1 + "\n\n" + POL_CRIT.oral2;
+  M27.init();
+  var el = document.getElementById("countdown");
+  var d = Math.ceil((new Date("2027-05-04T09:00:00+02:00") - new Date()) / 864e5);
+  el.textContent = d > 0 ? d + " dni" : "egzamin już był";
+})();
+</script>
+</body>
+</html>
