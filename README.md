@@ -19,6 +19,16 @@ język angielski PP + PR + ustny. Statyczna strona (HTML/CSS/JS, bez kroku budow
     każdym wejściu dołączana i na bieżąco aktualizowana, filtr poziomu nadal w `localStorage.filtr`;
     stare linki (`#rok-2025`, `#mapa`, `#wzory`, `#p-log`, `#m-T14`, `#wz-9`, `#z-2025-3`, `#e-zabierz` …) przekierowuje `data/app.js`.
 - `shared/` – wspólne style i skrypt (`site.js`: widoki, postęp, ćwiczenia ze sprawdzaniem, „Sprawdź z AI”)
+- `shared/game.js` + `shared/game-manifest.js` – „stadko”: nimfa w każdym dziale (widżet na górze lewego paska) i całe
+  stadko na stronie startowej (z eksportem/importem postępu). Piórka liczone są zawsze od nowa z zapisanego stanu
+  (`done`, `drill:*`, karta odpowiedzi z angielskiego), więc odznaczenie zabiera piórka i nic nie liczy się dwa razy:
+  zadanie z arkusza = punkty CKE (matematyka: poziom 3 +1, poziom 4 +2) · wypracowanie, notatka, wypowiedź pisemna,
+  zadanie ustne = 5 · lektura, pytanie jawne, temat gramatyki = 2 · ćwiczenie sprawdzone dobrze, pozycja karty odpowiedzi
+  sprawdzona dobrze, inne „Zrobione” = 1 · komplet zadań arkusza = +10 i odznaka. Progi etapów (jajko → wykluwa się →
+  pisklę → nimfa → pełne kolory) są stałe w `game.js` (`TH`). Grafika: Microsoft Fluent Emoji (MIT, `shared/game/LICENSE`).
+  **Po dodaniu nowego arkusza CKE (albo lektur, pytań, ćwiczeń) uruchom `python3 -I scripts/gen_game_manifest.py`** –
+  bez tego nowe zadania i tak dają piórka (reguła zapasowa wg prefiksu klucza, zadanie = 1), ale sumy i premia za pełny
+  arkusz ich nie znają.
 
 Lokalnie: `python3 -m http.server` w tym katalogu i otwórz http://localhost:8000/.
 
